@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+# Its middle is that of its board. It shines ahead.
+name = "Front light, Cree XQ-E (ours)"
+type = "light"
+version = 1
+model = "models/components/electrics/lights/front-light-cree-xq-e.glb"
+material = "aluminium"
+gaps = ["Weight"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 3, unit = "g", trust = "estimate", note = "its share of 11 g for both lights and the tray, by size" }
+lumens = { value = 110, unit = "lm", trust = "maker" }
+amps = { value = 0.35, unit = "A", trust = "maker" }
+
+[solid]
+box = [8.5, 14, 15]
+at = [-3.5, 0, 0.5]
+
+[[hit]]
+box = [8.5, 14, 15]
+at = [-3.5, 0, 0.5]

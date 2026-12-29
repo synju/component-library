@@ -1,0 +1,25 @@
+# Lengths without a unit of their own are in mm.
+name = "Bosch BMP581 (Adafruit 6407 breakout)"
+type = "barometer"
+version = 1
+price = "9.95"
+gaps = ["output rate at each noise setting", "breakout size and weight", "independent noise measurement"]
+source = [
+    "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp581-ds004.pdf",
+    "https://www.adafruit.com/product/6407",
+    "https://learn.adafruit.com/adafruit-bmp580-bmp581-and-bmp585-temperature-and-pressure-sensor/overview",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"pressure noise RMS" = "0.78 Pa (low power), 0.21 Pa (high resolution), 0.08 Pa (highest resolution) (maker claim)"
+"update rate, normal mode" = "0.125 to 240 Hz (maker claim)"
+"conversion time at 1x" = "1.0 ms pressure + 1.0 ms temperature (maker claim)"
+"relative accuracy" = "±0.06 hPa per 10 kPa step (maker claim)"
+"relative accuracy, 900 to 1100 hPa, 25 °C" = "±0.4 Pa (±3.3 cm); conflicts with the datasheet value above (shop claim)"
+"absolute accuracy" = "±0.5 hPa max (maker claim)"
+"interface" = "SPI, I2C or I3C (maker claim)"
+"supply voltage (chip)" = "1.71 to 3.6 V (maker claim)"
+"peak current" = "260 uA (maker claim)"
+"chip size" = "2.0 x 2.0 x 0.75 mm (maker claim)"

@@ -1,0 +1,36 @@
+# Lengths without a unit of their own are in mm.
+name = "Matek mR24-30, mLRS MAVLink 2.4 GHz (receiver, also usable as TX module or in SiKtelem mode)"
+type = "telemetry radio"
+version = 1
+model = "models/components/sensors/radios/telemetry/matek-mr24-30.glb"
+material = "plastic"
+price = "unknown"
+gaps = ["measured delay", "weight of the 20 x 20 x 6 mm heatsink (Matek recommends it at 500 mW and more)", "price"]
+source = [
+    "https://www.mateksys.com/?portfolio=mr24-30",
+    "https://raw.githubusercontent.com/olliw42/mLRS/main/README.md",
+]
+
+mass = { value = 4.5, unit = "g", trust = "maker" }
+size = { value = [28, 21, 6], unit = "mm", trust = "estimate", note = "the height is a guess" }
+
+[solid]
+box = [28, 21, 6]
+
+[[hit]]
+box = [30, 23, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "2.4 GHz ISM (maker claim)"
+"protocol" = "mLRS: serial MAVLink in both directions plus RC output as CRSF or SBUS (maker claim)"
+"packet rate" = "50 Hz, 31 Hz, 19 Hz LoRa; 111 Hz FLRC (maker claim)"
+"downlink serial rate" = "4100 bytes/s at 50 Hz, 2562 at 31 Hz, 1547 at 19 Hz, 9111 at 111 Hz FLRC (maker claim)"
+"uplink serial rate" = "3200 bytes/s at 50 Hz, 2000 at 31 Hz, 1207 at 19 Hz, 7111 at 111 Hz FLRC (maker claim)"
+"output power" = "13, 20, 24, 27 or 30 dBm (1000 mW maximum) (maker claim)"
+"sensitivity" = "-105 dBm at 50 Hz, -108 dBm at 31 Hz, -112 dBm at 19 Hz (maker claim)"
+"range estimate" = "7 km at 50 Hz, 10 km at 31 Hz, 15 km at 19 Hz, for 20 dBm, 2 dBi and 12 dB margin (mLRS project) (calculated)"
+"supply" = "4.5 to 13 V DC (maker claim)"
+"current" = "360 mA average, 900 mA peak at 5 V, 50 Hz, 30 dBm (maker claim)"
+"weight" = "4.5 g with antenna (maker claim)"
+"size" = "28 x 21 mm (maker claim)"

@@ -1,0 +1,46 @@
+# Lengths without a unit of their own are in mm.
+name = "SpeedyBee F405 V5 (30.5x30.5, STM32F405)"
+type = "flight board"
+version = 1
+model = "models/components/drones/flight-boards/speedybee-f405-v5.glb"
+material = "plastic"
+senses = ["gyro", "barometer", "battery"]
+price = "$74.99 for the stack with the OX32 55A ESC (review price); board alone unknown"
+gaps = ["price of the board alone", "independent weight measurement", "live stock status", "barometer noise"]
+source = [
+    "https://oscarliang.com/speedybee-f405-v5/",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/master/libraries/AP_HAL_ChibiOS/hwdef/speedybeef4v5/README.md",
+    "https://static.chipdip.ru/lib/617/DOC014617647.pdf",
+]
+
+mass = { value = 8.1, unit = "g", trust = "maker" }
+size = { value = [39, 39, 4.9], unit = "mm", trust = "maker" }
+draws = { value = 5, unit = "W", trust = "estimate", note = "with the radios and GPS" }
+holes = { value = 30.5, unit = "mm", trust = "maker" }
+least_cells = { value = 3, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [39, 39, 4.9]
+
+[[hit]]
+box = [41, 41, 6.9]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "STM32F405, 1024 KB flash (maker claim)"
+"IMU" = "ICM-42688-P, 1 off, SPI (maker claim)"
+"gyro noise density" = "0.0028 deg/s/sqrt(Hz) at 10 Hz (maker claim)"
+"gyro RMS noise" = "0.028 deg/s at 100 Hz bandwidth (datasheet calculates it from the noise density) (calculated)"
+"gyro range" = "up to +/-2000 deg/s (maker claim)"
+"accelerometer noise density" = "65 ug/sqrt(Hz) X and Y, 70 ug/sqrt(Hz) Z (maker claim)"
+"accelerometer range" = "up to +/-16 g (maker claim)"
+"barometer" = "SPA06-003 (maker claim)"
+"compass" = "none in the specification lists; I2C port for an external one (shop claim)"
+"UARTs" = "6 (UART1 is tied to Bluetooth) (maker claim)"
+"blackbox" = "16 MB flash (maker claim)"
+"input voltage" = "3S to 6S (maker claim)"
+"weight" = "8.1 g (maker claim)"
+"size" = "39 x 39 x 4.9 mm, 30.5 x 30.5 mm mount (maker claim)"
+"motor outputs" = "4 (maker claim)"
+"firmware" = "Betaflight, INAV, ArduPilot (speedybeef4v5). PX4 is not in the list. (maker claim)"

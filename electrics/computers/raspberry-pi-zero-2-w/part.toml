@@ -1,0 +1,35 @@
+# Lengths without a unit of their own are in mm.
+name = "Raspberry Pi Zero 2 W"
+type = "computer"
+version = 1
+model = "models/components/electrics/computers/raspberry-pi-zero-2-w.glb"
+material = "plastic"
+price = "$19.05 (Adafruit)"
+gaps = ["power at full CPU load (the source page has it, but I did not read that part)", "neural network inference time on this board"]
+source = [
+    "https://datasheets.raspberrypi.com/rpizero2/raspberry-pi-zero-2-w-product-brief.pdf",
+    "https://www.cnx-software.com/2021/12/09/raspberry-pi-zero-2-w-power-consumption/",
+    "https://www.adafruit.com/product/5291",
+]
+
+mass = { value = 10, unit = "g", trust = "maker" }
+size = { value = [65, 30, 5.3], unit = "mm", trust = "maker" }
+draws = { value = 6, unit = "W", trust = "estimate", note = "with its depth camera" }
+
+[solid]
+box = [65, 30, 5.3]
+
+[[hit]]
+box = [67, 32, 7.3]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "4x Cortex-A53, 1 GHz (maker claim)"
+"compute" = "CPU only; no NPU in the specification list (maker claim)"
+"RAM" = "512 MB LPDDR2 (maker claim)"
+"weight" = "10.0 g (shop claim)"
+"idle power" = "0.6 W (120 mA at 5 V) (measured)"
+"recommended supply" = "5 V, 2.5 A (maker claim)"
+"size" = "65 x 30 mm (5.3 mm high per Adafruit) (maker claim)"
+"bench row 01" = "Otii Arc, Raspberry Pi OS Lite Bullseye, idle: 120 mA at 5 V = 0.6 W"
+"bench row 02" = "2.4 GHz WiFi connected: +11 mA; with iperf traffic: +187 mA average"

@@ -1,0 +1,16 @@
+# Lengths without a unit of their own are in mm.
+name = "XT60 plug and leads"
+type = "leads"
+version = 1
+model = "models/components/electrics/leads/xt60-plug-and-leads.glb"
+material = "plastic"
+source = []
+
+mass = { value = 14, unit = "g", trust = "estimate" }
+ohms = { value = 0.004, unit = "ohm", trust = "estimate", note = "wires and plug" }
+
+[solid]
+box = [16, 30, 9]
+
+[[hit]]
+box = [18, 32, 11]

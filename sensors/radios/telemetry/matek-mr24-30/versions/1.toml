@@ -1,0 +1,19 @@
+# Version 1: never changed again.
+type = "telemetry radio"
+material = "plastic"
+
+[numbers.mass]
+value = 4.5
+unit = "g"
+
+[numbers.size]
+value = [28.0, 21.0, 6.0]
+unit = "mm"
+
+[solid]
+box = [28.0, 21.0, 6.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [30.0, 23.0, 8.0]
+at = [0.0, 0.0, 0.0]

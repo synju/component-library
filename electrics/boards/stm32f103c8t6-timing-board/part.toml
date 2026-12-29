@@ -1,0 +1,26 @@
+# Lengths without a unit of their own are in mm.
+name = "Timing board STM32F103C8T6 (Blue Pill)"
+type = "small board"
+version = 1
+model = "models/components/electrics/boards/stm32f103c8t6-timing-board.glb"
+material = "plastic"
+gaps = ["Price"]
+source = [
+    "https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill",
+    "tinytronics.nl",
+]
+
+mass = { value = 9, unit = "g", trust = "shop" }
+size = { value = [53, 23, 10], unit = "mm", trust = "shop", note = "its height is an estimate" }
+
+[solid]
+box = [53, 23, 10]
+at = [0, 0, 2.6]
+
+[[hit]]
+box = [53, 23, 10]
+at = [0, 0, 2.6]
+
+# As the maker, shop or bench wrote it.
+[published]
+"what it does" = "gives scanner and camera the same clock"

@@ -1,0 +1,50 @@
+# Lengths without a unit of their own are in mm.
+name = "TBS Lucid 6S 4in1 60A (AM32, target AM32_TBS_6S_4IN1_F421)"
+type = "speed controller"
+version = 1
+model = "models/components/electrics/controllers/drone/tbs-lucid-6s-4in1-60a.glb"
+material = "plastic"
+price = "54.95 USD (TBS), 54.74 USD (RMRC)"
+gaps = ["PWM frequency range and default for this board", "board thickness", "MOSFET on-resistance and efficiency", "independent measurements"]
+source = [
+    "https://team-blacksheep.com/products/prod:lucid_4in1",
+    "https://team-blacksheep.com/media/download/lucid-4in1/dl-0-TgtZETdSiJKhSdCC4K6NFv31WmMdDu5k.pdf",
+    "https://www.readymaderc.com/products/details/86684-tbs-lucid-4in1-6s-60a-esc",
+    "https://raw.githubusercontent.com/am32-firmware/AM32/main/Inc/targets.h",
+    "https://raw.githubusercontent.com/am32-firmware/AM32/main/Src/main.c",
+    "https://docs.holybro.com/esc/current-sensor-scale",
+]
+
+mass = { value = 19, unit = "g", trust = "maker" }
+size = { value = [34, 44, 6], unit = "mm", trust = "estimate", note = "the height is a guess" }
+most_amps = { value = 50, unit = "A", trust = "maker", note = "per motor, all the time" }
+idle = { value = 0.055, trust = "estimate", note = "least throttle, so that propellers keep turning; the default of Betaflight" }
+delay = { value = 0.002, unit = "s", trust = "estimate", note = "from the order to the motor" }
+holes = { value = 30.5, unit = "mm", trust = "maker", note = "with the brackets that come with it" }
+least_cells = { value = 3, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [34, 44, 6]
+
+[[hit]]
+box = [40, 51, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"continuous current per motor" = "50 A (TBS manual). The TBS shop page says 60 A (maker claim)"
+"burst current per motor" = "60 A for 300 s, 70 A for 60 s (maker claim)"
+"rated cells" = "3-6S LiPo (maker claim)"
+"firmware" = "AM32, minimum version 2.18 (maker claim)"
+"protocols" = "DShot300/600, PWM, CRSF, KISS ESC telemetry (maker claim)"
+"bidirectional DShot (RPM)" = "yes, at DShot300/600 (shop claim)"
+"telemetry route" = "RPM by bidirectional DShot; KISS serial telemetry. AM32 packs temperature, voltage and current in the serial packet (maker claim)"
+"current sensor scale" = "Betaflight scale 125, offset 0 (same in INAV) (maker claim)"
+"current sensor gain" = "80 A/V (12.5 mV/A), from 10000 / Betaflight scale (calculated)"
+"BEC" = "none (maker claim)"
+"weight" = "13.81 g board only (maker claim)"
+"weight with brackets" = "19 g (shop claim)"
+"size" = "34 x 44 mm (maker claim)"
+"mount pattern" = "Gorilla 39.5 x 16 mm (M2); brackets supplied for 20x20 and 30.5x30.5 mm (maker claim)"
+"capacitor" = "470 uF supplied. The manual asks for at least 500 uF for 22-24 mm motors and leads of 1 cm or less (maker claim)"
+"dead time setting in AM32 target" = "60 (firmware units, not converted) (maker claim)"

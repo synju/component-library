@@ -1,0 +1,45 @@
+# Fields that every component has, whatever its type. SimLAB uses the files in this folder to show, filter and check components.
+# See README.md for the format.
+name = "Component"
+
+[[field]]
+key = "name"
+name = "Name"
+takes = "text"
+need = true
+
+[[field]]
+key = "material"
+name = "Material"
+takes = "material"
+help = "Affects how it slides and bounces in a collision."
+
+[[field]]
+key = "source"
+name = "Sources"
+takes = "text"
+help = "Where its numbers come from."
+
+[[field]]
+key = "gaps"
+name = "Unpublished figures"
+takes = "text"
+
+[[field]]
+key = "solid"
+name = "Shape"
+takes = "shape"
+help = "Used for weight distribution and collisions. A design places it by its centre."
+
+[[filter]]
+name = "Weight"
+unit = "g"
+of = ["mass"]
+help = "How heavy it is"
+
+[[filter]]
+name = "Voltage"
+unit = "V"
+of = ["cells", "most_cells"]
+times = 4.2
+help = "Full battery voltage. For a battery its own, for other parts the highest they can take"

@@ -1,0 +1,29 @@
+# Lengths without a unit of their own are in mm.
+# Its middle is that of the frame: put it where the frame is.
+name = "Camera bracket for the SUPER frame (ours)"
+type = "fitting"
+version = 1
+model = "models/components/drones/fittings/camera-bracket-super-280.glb"
+material = "carbon"
+gaps = ["A weight on a scale", "9 g is what drone.md calculated. The outline of our 3D model at 1.55 g/cm3 gives more"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 9, unit = "g", trust = "estimate", note = "calculated" }
+
+[solid]
+inertia = [2310.6, 3198.3, 5495.4, -1282.7, 0, 0]    # g mm2, about its middle: xx yy zz xy xz yz
+at = [87.693, 7.381, 43.5]
+
+[[hit]]
+box = [9, 52, 3]
+at = [60, 0, 43.5]
+
+[[hit]]
+box = [57, 31.5, 3]
+at = [92, 0, 43.5]
+
+[[hit]]
+box = [29, 16, 3]
+at = [111.5, 31, 43.5]

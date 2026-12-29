@@ -1,0 +1,48 @@
+# Lengths without a unit of their own are in mm.
+name = "CNHL MiniStar 1300mAh 6S 22.2V 120C"
+type = "battery"
+version = 1
+model = "models/components/electrics/batteries/lipo-6s/cnhl-ministar-1300mah-6s-22-2v-120c.glb"
+material = "plastic"
+price = "unknown in USD; 22.09 EUR at Rotorama"
+gaps = ["USD price from a page that opens", "Resistance of the leads and XT60 connector"]
+source = [
+    "https://batt.rotorama.cz/en/battery/cnhl-ministar-1300mah-6s-120c",
+    "https://batt.rotorama.cz/en/p/methodology",
+    "https://www.rotorama.com/product/cnhl-ministar-1300mah-6s-120c",
+]
+
+mass = { value = 212, unit = "g", trust = "maker" }
+size = { value = [82, 39, 36], unit = "mm", trust = "maker" }
+cells = { value = 6, trust = "maker" }
+amp_hours = { value = 1.186, unit = "Ah", trust = "independent" }
+cell_ohms = { value = 0.00499, unit = "ohm", trust = "independent" }
+cell_volts = { value = [3.34, 3.673, 3.714, 3.751, 3.783, 3.819, 3.867, 3.933, 4.001, 4.089, 4.2], unit = "V", trust = "independent", note = "with 0, 10 ... 100 % left, at a small current" }
+
+[solid]
+box = [82, 39, 36]
+
+[[hit]]
+box = [84, 41, 38]
+
+# As the maker, shop or bench wrote it.
+[published]
+"cells" = "6S LiPo, 22.2 V nominal (shop claim)"
+"capacity_claimed" = "1300 mAh (shop claim)"
+"capacity_measured" = "1186 mAh at 1C (91.2 % of label) (measured)"
+"energy" = "27.4 Wh at 1C (measured)"
+"c_rate_claimed" = "120C (shop claim)"
+"continuous_current" = "53 A (41.0C). Definition: +35 K heating over a full discharge in still air. (measured)"
+"peak_current" = "165 A (126.5C). Definition: weakest cell stays at or above 3.30 V. (measured)"
+"internal_resistance_cell_average" = "4.99 mOhm (3 s pulse, 50 % charge, from the balance connector) (measured)"
+"internal_resistance_worst_cell" = "5.14 mOhm (measured)"
+"internal_resistance_pack" = "29.9 mOhm for 6 cells (6 x 4.99), no leads or connector (calculated)"
+"flight_test_energy_loss" = "6.1 % in a simulated flight on the bench (measured)"
+"weight" = "212 g with leads and connector (measured)"
+"size" = "39 x 36 x 82 mm (measured)"
+"connector" = "XT60, balance JST-XH (shop claim)"
+"bench row 01" = "Rotorama bench, average V per cell at 90/80/70/60/50/40/30/20/10 % of delivered charge left in each run"
+"bench row 02" = "1.30 A: 4.089 4.001 3.933 3.867 3.819 3.783 3.751 3.714 3.673, end 3.341 V at 1183 mAh"
+"bench row 03" = "19.50 A: 3.942 3.861 3.789 3.734 3.690 3.655 3.629 3.602 3.564, end 3.338 V at 1177 mAh"
+"bench row 04" = "38.95 A: 3.821 3.745 3.680 3.630 3.591 3.559 3.534 3.507 3.457, end 3.053 V at 1209 mAh"
+"bench row 05" = "63.62 A: 3.625 3.566 3.526 3.491 3.463 3.439 3.417 3.390 3.338, end 2.991 V at 1219 mAh"

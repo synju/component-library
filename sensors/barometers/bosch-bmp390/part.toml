@@ -1,0 +1,24 @@
+# Lengths without a unit of their own are in mm.
+name = "Bosch BMP390 (Adafruit 4816 breakout)"
+type = "barometer"
+version = 1
+price = "10.95"
+gaps = ["max update rate not on the lines read", "breakout size and weight", "independent noise measurement"]
+source = [
+    "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp390-ds002.pdf",
+    "https://www.adafruit.com/product/4816",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"pressure noise RMS, no filter" = "3.7 Pa (1x), 2.7 (2x), 2.0 (4x), 1.6 (8x), 1.2 (16x), 0.9 (32x) (maker claim)"
+"lowest noise with filter" = "0.02 Pa RMS (maker claim)"
+"drone setting (8x, filter 2, 50 Hz)" = "11 cm RMS height noise, 570 uA (maker claim)"
+"relative accuracy" = "±3 Pa (±0.25 m), 700 to 1100 hPa, 25 to 40 °C (maker claim)"
+"absolute accuracy" = "±50 Pa typical (maker claim)"
+"interface" = "I2C or SPI (shop claim)"
+"supply voltage (chip)" = "1.65 to 3.6 V (maker claim)"
+"peak current" = "660 uA typical (maker claim)"
+"chip size" = "2.0 x 2.0 x 0.75 mm (maker claim)"
+"bench row 01" = "Datasheet noise [Pa RMS], filter off/2/4/8/16: 1x 3.7/2.0/1.2/0.8/0.4; 2x 2.7/1.5/0.9/0.5/0.3; 4x 2.0/1.1/0.7/0.4/0.3; 8x 1.6/0.9/0.6/0.3/0.2; 16x 1.2/0.6/0.4/0.2/0.1; 32x 0.9/0.5/0.3/0.2/0.1"

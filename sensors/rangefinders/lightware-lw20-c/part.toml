@@ -1,0 +1,20 @@
+# Lengths without a unit of their own are in mm.
+name = "LightWare LW20/C (100 m, IP67)"
+type = "rangefinder"
+version = 1
+price = "349.00 excluding tax"
+gaps = ["accuracy", "supply voltage and current (a search summary showed 4.5 to 5.5 V and 100 mA, page not opened)", "beam angle", "delay", "independent measurement"]
+source = [
+    "https://lightwarelidar.com/shop/lw20-c-100-m/",
+    "https://docs.px4.io/main/en/sensor/sfxx_lidar.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"range" = "0.2 to 100 m (max on 70% reflectivity) (maker claim)"
+"update rate" = "48 to 5000 readings per second (maker claim)"
+"wavelength" = "905 nm, single beam (maker claim)"
+"interface" = "UART and I2C (3.3 V, 5 V tolerant) (maker claim)"
+"size" = "30 x 20 x 43 mm (maker claim)"
+"weight" = "19.5 g (maker claim)"

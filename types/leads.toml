@@ -1,0 +1,17 @@
+type = "leads"
+name = "Leads"
+help = "Wires and plugs."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "ohms"
+name = "Resistance"
+takes = "number"
+unit = "ohm"
+help = "Wires and plug together."

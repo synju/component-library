@@ -1,0 +1,30 @@
+# Lengths without a unit of their own are in mm.
+name = "DroneBridge for ESP32 official module (ESP32-C3 or ESP32-C6), Wi-Fi or ESP-NOW telemetry"
+type = "telemetry radio"
+version = 1
+model = "models/components/sensors/radios/telemetry/dronebridge-for-esp32-official-module.glb"
+material = "plastic"
+price = "unknown"
+gaps = ["output power in dBm", "sensitivity", "size", "current draw", "measured delay (the docs only say low latency)", "price"]
+source = [
+    "https://ardupilot.org/copter/docs/common-esp32-telemetry.html",
+    "https://docs.px4.io/main/en/telemetry/esp32_wifi_module",
+]
+
+mass = { value = 8, unit = "g", trust = "maker", note = "it says less than 8 g" }
+size = { value = [25, 18, 6], unit = "mm", trust = "estimate", note = "a guess" }
+
+[solid]
+box = [25, 18, 6]
+
+[[hit]]
+box = [27, 20, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"radio" = "Wi-Fi, Wi-Fi LR, ESP-NOW or Bluetooth LE; the official antenna options are 2.4 GHz (maker claim)"
+"protocol" = "MAVLink, MSP, LTM or transparent serial (maker claim)"
+"data rate" = "about 250 kbit/s ESP-NOW, 11 Mbit/s Wi-Fi (maker claim)"
+"range" = "150 m Wi-Fi, up to 1 km ESP-NOW or Wi-Fi LR (ArduPilot page). PX4 page: about 50 to 200 m Wi-Fi, 300 m to 1 km+ ESP-NOW (maker claim)"
+"interface" = "UART to flight controller (maker claim)"
+"weight" = "less than 8 g (maker claim)"

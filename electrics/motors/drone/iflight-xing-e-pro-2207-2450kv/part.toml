@@ -1,0 +1,97 @@
+# Lengths without a unit of their own are in mm.
+name = "iFlight XING-E Pro 2207 2450KV (4S)"
+type = "motor"
+version = 1
+model = "models/components/electrics/motors/drone/iflight-xing-e-pro-2207-2450kv.glb"
+material = "aluminium"
+price = "$14.99 (shop.iflight.com and readymaderc.com)"
+gaps = ["RPM in the bench table", "no-load current of the 2450KV (one shop gives 1.2 A at 12.6 V next to the 1800KV figures)", "bench rows below 50% throttle", "number of prop blades for the 5043, 5045 and 5050 rows", "independent measurement", "torque"]
+source = [
+    "https://shop.iflight.com/xing-e-pro-2207-2-6s-fpv-nextgen-motor-pro874",
+    "https://shop.iflight.com/image/catalog/TEST%20REPORT/XING-E-Pro-2207-2450KV.png",
+    "https://www.readymaderc.com/products/details/86756-iflight-xing-e-pro-2207-2-6s-unibell-fpv-motor-2450kv",
+]
+
+mass = { value = 33.8, unit = "g", trust = "maker", note = "with wires" }
+across = { value = 28.5, unit = "mm", trust = "maker" }
+height = { value = 19.6, unit = "mm", trust = "maker", note = "without the shaft" }
+kv = { value = 2450, unit = "rpm/V", trust = "maker" }
+idle_amps = { value = 1.2, unit = "A", trust = "maker", note = "without a load" }
+winding = { value = 46.8, unit = "mohm", trust = "maker", note = "of the wire, from one lead to another" }
+turning = { value = 2e-06, unit = "kg m2", trust = "estimate", note = "the half that turns" }
+speeds_up = { value = [0.03, 0.07], unit = "s", trust = "estimate", note = "two thirds of the way takes from this to this, after RAPTOR, arXiv 2509.11481" }
+slows_down = { value = [0.04, 0.12], unit = "s", trust = "estimate", note = "as speeds_up" }
+holes = { value = 16, unit = "mm", trust = "maker" }
+most_cells = { value = 4, trust = "estimate", note = "the maker says 2 to 6 for all speeds of this motor, but tested 2450 rpm/V only with 4" }
+
+[solid]
+rod = [14.25, 19.6]
+at = [0, 0, 9.8]
+
+[[hit]]
+rod = [15.25, 19.6]
+at = [0, 0, 9.8]
+
+[[bench]]
+throttle = 0.5
+volts = 16
+grams = 457
+rpm = 17572
+watts = 122.7
+
+[[bench]]
+throttle = 0.6
+volts = 16
+grams = 619
+rpm = 20451
+watts = 174.9
+
+[[bench]]
+throttle = 0.7
+volts = 16
+grams = 765
+rpm = 22735
+watts = 244.5
+
+[[bench]]
+throttle = 0.8
+volts = 16
+grams = 982
+rpm = 25759
+watts = 341.6
+
+[[bench]]
+throttle = 0.9
+volts = 16
+grams = 1195
+rpm = 28415
+watts = 442.9
+
+[[bench]]
+throttle = 1
+volts = 16
+grams = 1398
+rpm = 30734
+watts = 567.7
+
+# As the maker, shop or bench wrote it.
+[published]
+"kv" = "2450 RPM/V (maker claim)"
+"stator size" = "2207 (from the model name) (maker claim)"
+"weight with wire" = "33.8 g (160 mm 20 AWG) (maker claim)"
+"configuration" = "12N14P (14 magnets, 7 pole pairs), N52H curved magnets (maker claim)"
+"internal resistance" = "46.8 mOhm, phase to phase (maker claim)"
+"max current" = "42.63 A (with a 6045 prop at 16 V) (maker claim)"
+"max power" = "682.1 W (with a 6045 prop at 16 V) (maker claim)"
+"rated cells" = "2-6S for the series; the 2450KV was tested at 16 V (4S) (maker claim)"
+"shaft" = "5 mm steel, hollow, protrudes 13.5 mm (maker claim)"
+"motor size" = "28.5 x 33.1 mm (maker claim)"
+"mount" = "16x16 mm, M3 (maker claim)"
+"bench row 01" = "5043 | 50% | 16 V | 457 g | 7.67 A | RPM not published | 122.7 W"
+"bench row 02" = "5043 | 60% | 16 V | 619 g | 10.93 A | RPM not published | 174.9 W"
+"bench row 03" = "5043 | 70% | 16 V | 765 g | 15.28 A | RPM not published | 244.5 W"
+"bench row 04" = "5043 | 80% | 16 V | 982 g | 21.35 A | RPM not published | 341.6 W"
+"bench row 05" = "5043 | 90% | 16 V | 1195 g | 27.68 A | RPM not published | 442.9 W"
+"bench row 06" = "5043 | 100% | 16 V | 1398 g | 35.48 A | RPM not published | 567.7 W | 58 C"
+"bench row 07" = "5.1x3.1x3 | 50% | 16 V | 483 g | 7.33 A | RPM not published | 117.3 W"
+"bench row 08" = "5.1x3.1x3 | 100% | 16 V | 1391 g | 36.68 A | RPM not published | 570.9 W | 57 C"

@@ -1,0 +1,28 @@
+# Lengths without a unit of their own are in mm.
+name = "Benewake TFmini-S"
+type = "rangefinder"
+version = 1
+price = "39.90 (dfrobot.com); 72.95 (sparkfun.com)"
+gaps = ["delay", "noise standard deviation", "independent measurement"]
+source = [
+    "https://files.waveshare.com/upload/2/26/SJ-PM-TFmini-S-01_A01_Datasheet.pdf",
+    "https://www.dfrobot.com/product-1702.html",
+    "https://www.sparkfun.com/tfmini-s-micro-lidar-module.html",
+    "https://docs.px4.io/main/en/sensor/tfmini.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"range, 90% reflectivity" = "0.1 to 12 m (also at 70 klux) (maker claim)"
+"range, 10% reflectivity" = "0.1 to 7 m (maker claim)"
+"accuracy" = "±6 cm (0.1 to 6 m); ±1% (6 to 12 m) (maker claim)"
+"resolution" = "1 cm (maker claim)"
+"update rate" = "1 to 1000 Hz, default 100 Hz (maker claim)"
+"field of view" = "2° (maker claim)"
+"interface" = "UART or I2C (shop claim)"
+"supply voltage" = "5 V ±0.1 V (maker claim)"
+"current" = "140 mA max average, 200 mA peak (maker claim)"
+"power" = "0.7 W max (maker claim)"
+"size" = "42 x 15 x 16 mm (maker claim)"
+"weight" = "5 g ±0.3 g (maker claim)"

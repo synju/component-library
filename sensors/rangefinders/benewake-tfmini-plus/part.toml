@@ -1,0 +1,27 @@
+# Lengths without a unit of their own are in mm.
+name = "Benewake TFmini Plus"
+type = "rangefinder"
+version = 1
+price = "unknown"
+gaps = ["price: a search summary showed 52 to 55 USD, pages not opened", "delay", "independent measurement", "the datasheet text read did not show the product name on the kept lines; identified by its figures, which agree with the PX4 page"]
+source = [
+    "https://en.benewake.com/uploadfiles/2024/04/20240426135842086.pdf",
+    "https://docs.px4.io/main/en/sensor/tfmini.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"range, 90% reflectivity" = "0.1 to 12 m (also at 70 klux) (maker claim)"
+"range, 10% reflectivity" = "0.1 to 4 m (maker claim)"
+"accuracy" = "±5 cm (0.1 to 5 m); ±1% (5 to 12 m) (maker claim)"
+"repeatability" = "less than 3 cm 1 sigma at 100 Hz (maker claim)"
+"resolution" = "1 cm (maker claim)"
+"update rate" = "1 to 1000 Hz, default 100 Hz (maker claim)"
+"field of view" = "3.6° (maker claim)"
+"interface" = "UART or I2C (maker claim)"
+"supply voltage" = "5 V ±0.5 V (maker claim)"
+"current" = "110 mA max average, 140 mA peak (maker claim)"
+"power" = "550 mW (maker claim)"
+"size" = "35 x 18.5 x 21 mm (maker claim)"
+"weight" = "12 g ±1 g (maker claim)"

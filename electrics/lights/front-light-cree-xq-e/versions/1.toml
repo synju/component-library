@@ -1,0 +1,23 @@
+# Version 1: never changed again.
+type = "light"
+material = "aluminium"
+
+[numbers.amps]
+value = 0.35
+unit = "A"
+
+[numbers.lumens]
+value = 110.0
+unit = "lm"
+
+[numbers.mass]
+value = 3.0
+unit = "g"
+
+[solid]
+box = [8.5, 14.0, 15.0]
+at = [-3.5, 0.0, 0.5]
+
+[[hit]]
+box = [8.5, 14.0, 15.0]
+at = [-3.5, 0.0, 0.5]

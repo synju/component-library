@@ -1,0 +1,64 @@
+# Lengths without a unit of their own are in mm.
+# Plates, legs and battery holder: Copyright (c) 2025 HKU-Mars-Lab, MIT licence. Its text is beside the 3D model.
+name = "MaRS lab SUPER frame, 280 mm (open hardware)"
+type = "frame"
+version = 1
+model = "models/components/drones/frames/super-280.glb"
+material = "carbon"
+shape_from = "the makers' CAD files: four carbon plates cut by their outlines, and the printed battery holder"
+gaps = ["Price", "A weight on a scale: every weight is calculated from the CAD files or an estimate"]
+source = [
+    "https://github.com/hku-mars/SUPER-Hardware",
+    "Science Robotics 2025, Safety-assured high-speed navigation for MAVs",
+]
+
+mass = { value = 273.8, unit = "g", trust = "estimate", note = "from the CAD volumes: main plate 119, top plate 42, battery plate 12, legs 2 x 8.9, battery holder 37 g. Estimates: posts 26 and all screws of the drone 20 g" }
+motor_places = { value = [99, -99, -99, -99, -99, 99, 99, 99], unit = "mm", trust = "maker", note = "front right, rear right, rear left, front left: x, y" }
+stack_holes = { value = [20], unit = "mm", trust = "maker" }
+motor_holes = { value = [19], unit = "mm", trust = "maker", note = "on a circle" }
+across = { value = 280, unit = "mm", trust = "maker", note = "from motor to motor, diagonally" }
+
+[solid]
+inertia = [797757.4, 948147.9, 1257554.4, -1792.9, -10869.3, -590.8]    # g mm2, about its middle: xx yy zz xy xz yz
+at = [0.718, 0.16, -0.062]
+
+# Arms, front left to rear right.
+[[hit]]
+hull = [[-92.63, -105.36, -1], [-92.63, -105.36, 8], [-105.36, -92.63, -1], [-105.36, -92.63, 8], [105.36, 92.63, -1], [105.36, 92.63, 8], [92.63, 105.36, -1], [92.63, 105.36, 8]]
+
+# Arms, front right to rear left.
+[[hit]]
+hull = [[-105.36, 92.63, -1], [-105.36, 92.63, 8], [-92.63, 105.36, -1], [-92.63, 105.36, 8], [92.63, -105.36, -1], [92.63, -105.36, 8], [105.36, -92.63, -1], [105.36, -92.63, 8]]
+
+# Top plate.
+[[hit]]
+box = [131, 125, 3]
+at = [0, 0, 46.5]
+
+# Battery plate and holder.
+[[hit]]
+box = [105, 56, 19]
+at = [0, 0, -39.5]
+
+# Feet.
+[[hit]]
+hull = [[47.5, -34.8, -35], [47.5, -26.8, -35], [51.5, -34.8, -35], [51.5, -26.8, -35], [47.5, -40.2, -97], [47.5, -32.2, -97], [51.5, -40.2, -97], [51.5, -32.2, -97]]
+
+[[hit]]
+hull = [[47.5, 26.8, -35], [47.5, 34.8, -35], [51.5, 26.8, -35], [51.5, 34.8, -35], [47.5, 32.2, -97], [47.5, 40.2, -97], [51.5, 32.2, -97], [51.5, 40.2, -97]]
+
+[[hit]]
+hull = [[-51.5, -34.8, -35], [-51.5, -26.8, -35], [-47.5, -34.8, -35], [-47.5, -26.8, -35], [-51.5, -40.2, -97], [-51.5, -32.2, -97], [-47.5, -40.2, -97], [-47.5, -32.2, -97]]
+
+[[hit]]
+hull = [[-51.5, 26.8, -35], [-51.5, 34.8, -35], [-47.5, 26.8, -35], [-47.5, 34.8, -35], [-51.5, 32.2, -97], [-51.5, 40.2, -97], [-47.5, 32.2, -97], [-47.5, 40.2, -97]]
+
+# As the maker, shop or bench wrote it.
+[published]
+"main plate" = "226 x 226 x 5 mm, 76.8 cm3, motor pads 28 mm across (CAD)"
+"top plate" = "131 x 125 x 3 mm, 27.0 cm3 (CAD)"
+"battery plate" = "105 x 56 x 2 mm, its file is called 3 mm (CAD)"
+"legs" = "two arches of 4 mm, 75 mm wide at the feet, 65 mm high (CAD)"
+"battery holder" = "printed, 95 x 56 x 17 mm (CAD), at 1.25 g/cm3"
+"posts" = "4 x 40 mm and 4 x 30 mm, M3 (CAD)"
+"carbon" = "1.55 g/cm3 for the weights (estimate)"

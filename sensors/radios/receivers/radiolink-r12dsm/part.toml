@@ -1,0 +1,29 @@
+# Lengths without a unit of their own are in mm.
+# Its model and shape are as it is mounted here, because a design cannot turn a part: faces down, its two antennas along the front arms.
+name = "Radiolink R12DSM (2.4 GHz)"
+type = "receiver"
+version = 1
+model = "models/components/sensors/radios/receivers/radiolink-r12dsm.glb"
+material = "plastic"
+gaps = ["Price", "Height"]
+source = [
+    "radiolink.com, R12DSM",
+]
+
+mass = { value = 2.5, unit = "g", trust = "maker" }
+size = { value = [15, 30, 5], unit = "mm", trust = "maker", note = "its height is an estimate" }
+draws = { value = 0.2, unit = "W", trust = "maker", note = "45 mA at 5 V" }
+
+[solid]
+box = [15, 30, 5]
+at = [0, 0, -1]
+
+[[hit]]
+box = [15, 30, 5]
+at = [0, 0, -1]
+
+# As the maker, shop or bench wrote it.
+[published]
+"input" = "4.8 to 6 V, 45 mA (maker claim)"
+"output" = "SBUS (maker claim)"
+"antennas" = "two (maker claim)"

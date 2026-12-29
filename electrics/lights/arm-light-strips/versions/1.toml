@@ -1,0 +1,11 @@
+# Version 1: never changed again.
+type = "light"
+material = "plastic"
+
+[numbers.mass]
+value = 8.0
+unit = "g"
+
+[solid]
+inertia = [43159.9, 43159.9, 86305.8, -0.0, -0.0, -0.0]
+at = [0.0, -0.0, 6.519]

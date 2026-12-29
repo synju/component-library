@@ -1,0 +1,59 @@
+# Lengths without a unit of their own are in mm.
+name = "Gemfan Hurricane 51466 V2 (3 blade, polycarbonate)"
+type = "propeller"
+version = 1
+model = "models/components/propellers/drone/gemfan-hurricane-51466-v2.glb"
+material = "polycarbonate"
+price = "GBP 2.00 per set of 4 at hobbyrc.co.uk; $2.70 (sale) for 4 pairs, holiday edition, at myfpvstore.com"
+gaps = ["Maker page not opened (gemfanhobby.com did not answer)", "True pitch: shops disagree", "Which version (V1 or V2) the bench test used", "Hub outer diameter", "No direct torque measurement", "Moment of inertia"]
+source = [
+    "https://thingbits.in/products/gemfan-51466-v2-5-inch-fpv-racing-propellers",
+    "https://www.hobbyrc.co.uk/gemfan-hurricane-51466-props-clear-grey",
+    "https://www.myfpvstore.com/19ha",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=287",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=282",
+]
+
+mass = { value = 4.2, unit = "g", trust = "maker" }
+across = { value = 131.8, unit = "mm", trust = "maker" }
+pitch = { value = 118.4, unit = "mm", trust = "maker" }
+pull = { value = 1.65e-06, unit = "g/rpm2", trust = "independent", note = "fitted to all rows of miniquadtestbench.com" }
+twist = { value = 0.012, unit = "m", trust = "independent", note = "metres of twist per newton of thrust, the most it can be" }
+turning = { value = 4e-06, unit = "kg m2", trust = "estimate", note = "4 g, about its axis" }
+
+[solid]
+rod = [39.54, 6.8]
+at = [0, 0, 3.4]
+
+# The whole disc that it sweeps.
+[[hit]]
+rod = [66.9, 10.8]
+at = [0, 0, 3.4]
+
+# The nut.
+[[hit]]
+rod = [5, 7.2]
+at = [0, 0, 10.4]
+
+# As the maker, shop or bench wrote it.
+[published]
+"diameter" = "131.8 mm disk (about 5.1 inch) (shop claim)"
+"pitch" = "CONFLICT: 3.6 inch (thingbits, myfpvstore) or 4.66 inch (hobbyrc) (shop claim)"
+"blades" = "3 (shop claim)"
+"weight" = "4.2 g (hobbyrc says 4.13 g) (shop claim)"
+"material" = "polycarbonate (shop claim)"
+"hub thickness / bore" = "6.8 mm / 5 mm (shop claim)"
+"maximum blade width" = "15 mm (shop claim)"
+"CT static (Gemfan Hurricane 5.1x4.66x3)" = "0.145 to 0.179 on Cricket motor, 0.158 to 0.167 on Headsup motor (rho assumed 1.20 kg/m3, D assumed 0.12954 m) (calculated)"
+"CQ static, upper estimate" = "0.0153 (Cricket) and 0.0179 (Headsup); losses not removed (calculated)"
+"bench row 01" = "Rows are for 'Gemfan Hurricane 5.1x4.66x3'. The page does not say V1 or V2."
+"bench row 02" = "MQTB, Five33 Headsup 2207 (tested 1845 KV), about 24 V:"
+"bench row 03" = "25%: 254 g, 3.79 A, 24.26 V, 12723 RPM, 92 W"
+"bench row 04" = "50%: 722 g, 11.15 A, 24.09 V, 21240 RPM, 269 W"
+"bench row 05" = "75%: 1291 g, 27.25 A, 23.75 V, 28992 RPM, 647 W"
+"bench row 06" = "100%: 1786 g avg max, 49.47 A, 23.43 V, 34341 RPM, 1159 W"
+"bench row 07" = "MQTB, Hypetrain Cricket 2306.6 (tested 2550 KV), about 16 V:"
+"bench row 08" = "25%: 168 g, 2.78 A, 11002 RPM"
+"bench row 09" = "50%: 514 g, 9.55 A, 17991 RPM"
+"bench row 10" = "75%: 948 g, 22.34 A, 23817 RPM"
+"bench row 11" = "100%: 1392 g avg max, 40.38 A, 15.42 V, 28474 RPM"

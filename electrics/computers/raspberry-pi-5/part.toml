@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+name = "Raspberry Pi 5 (BCM2712)"
+type = "computer"
+version = 1
+price = "List price: 1 GB $45, 2 GB $77.50, 4 GB $110, 8 GB $175, 16 GB $385"
+gaps = ["weight", "neural network inference time", "fit on a 5 inch frame: 85 x 56 mm is large and does not match a 30.5 mm mount"]
+source = [
+    "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf",
+    "https://www.jeffgeerling.com/blog/2024/new-2gb-pi-5-has-33-smaller-die-30-idle-power-savings",
+    "https://www.tomshardware.com/reviews/raspberry-pi-5",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "4x Cortex-A76, 2.4 GHz (maker claim)"
+"compute" = "CPU only; no NPU in the specification list (maker claim)"
+"RAM" = "1, 2, 4, 8 or 16 GB LPDDR4X-4267 (maker claim)"
+"idle power" = "2.4 W (2 GB board), 3.3 W (4 GB), 3.2 W (8 GB) (measured)"
+"CPU stress power" = "8.9 W (2 GB board), 9.8 W (4 GB and 8 GB) (measured)"
+"recommended supply" = "5 V, 5 A (maker claim)"
+"size" = "85 x 56 mm (shop claim)"
+"bench row 01" = "stress-ng: 2 GB D0 chip 8.9 W and 59 C; 4 GB C1 chip 9.8 W and 63 C; 8 GB C1 chip 9.8 W and 64 C"

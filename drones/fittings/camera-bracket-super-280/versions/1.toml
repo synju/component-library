@@ -1,0 +1,23 @@
+# Version 1: never changed again.
+type = "fitting"
+material = "carbon"
+
+[numbers.mass]
+value = 9.0
+unit = "g"
+
+[solid]
+inertia = [2310.6, 3198.3, 5495.4, -1282.7, 0.0, -0.0]
+at = [87.693, 7.381, 43.5]
+
+[[hit]]
+box = [9.0, 52.0, 3.0]
+at = [60.0, 0.0, 43.5]
+
+[[hit]]
+box = [57.0, 31.5, 3.0]
+at = [92.0, 0.0, 43.5]
+
+[[hit]]
+box = [29.0, 16.0, 3.0]
+at = [111.5, 31.0, 43.5]

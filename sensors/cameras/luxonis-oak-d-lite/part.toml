@@ -1,0 +1,30 @@
+# Lengths without a unit of their own are in mm.
+name = "Luxonis OAK-D Lite (stereo depth, computed on board)"
+type = "camera"
+version = 1
+price = "unknown now; 123.32 was the last SparkFun price"
+gaps = ["delay of the depth output on this model", "current price and stock"]
+source = [
+    "https://docs.luxonis.com/hardware/products/OAK-D%20Lite",
+    "https://github.com/luxonis/oak-hardware/raw/master/DM9095_OAK-D-LITE_DepthAI_USB3C/Datasheet/OAK-D-Lite_Datasheet.pdf",
+    "https://cdn.shopify.com/s/files/1/0630/8950/8583/files/OAK-D-Lite_Spec_Sheet.pdf",
+    "https://docs.luxonis.com/software/depthai/optimizing.md",
+    "https://www.sparkfun.com/luxonis-oak-d-lite.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"stereo sensors" = "640 x 480, global shutter, up to 120 Hz (maker claim)"
+"stereo field of view (D/H/V)" = "86° / 73° / 58° (maker claim)"
+"baseline" = "75 mm (maker claim)"
+"ideal depth range" = "0.8 to 12 m (docs); 0.4 to 6 m (older spec sheet) (maker claim)"
+"minimum depth" = "about 0.2 m (400P, extended disparity) (maker claim)"
+"median depth error" = "below 2% (under 4 m); below 4% (4 to 7 m); below 6% (7 to 10 m) (maker claim)"
+"mono 400P delay over USB, same platform, not depth" = "8 ms (std 0.47) at 90 Hz (measured)"
+"interface" = "USB 2 or 3 (USB-C) (maker claim)"
+"supply voltage" = "5 V nominal (maker claim)"
+"power" = "2.5 to 3 W base + up to 0.5 W stereo + up to 1 W AI (maker claim)"
+"size" = "91 x 28 x 17.5 mm (maker claim)"
+"weight" = "61 g (shop claim)"
+"bench row 01" = "Luxonis delay test, OAK over USB (frame timestamp to host, not depth): mono 400P 120 Hz 7.5 ms; mono 400P 90 Hz 8 ms std 0.47; mono 800P 120 Hz 24.5 ms; color 1080P 60 Hz 33 ms"

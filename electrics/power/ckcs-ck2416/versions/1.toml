@@ -1,0 +1,19 @@
+# Version 1: never changed again.
+type = "power module"
+material = "aluminium"
+
+[numbers.mass]
+value = 15.0
+unit = "g"
+
+[numbers.size]
+value = [24.0, 36.0, 10.0]
+unit = "mm"
+
+[solid]
+box = [24.0, 36.0, 10.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [24.0, 36.0, 12.0]
+at = [0.0, 0.0, 0.4]

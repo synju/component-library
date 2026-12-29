@@ -1,0 +1,130 @@
+# Lengths without a unit of their own are in mm.
+name = "MEPS SZ2207 V2 1950KV (6S)"
+type = "motor"
+version = 1
+model = "models/components/electrics/motors/drone/meps-sz2207-v2-1950kv.glb"
+material = "aluminium"
+price = "$13.99 sale price, $19.90 list (mepsking.shop)"
+gaps = ["motor temperature", "torque", "independent measurement", "wire gauge is doubtful: the page says 24 AWG for V2 but 20 AWG for V1", "the bench reaches 45.1 A and 1107 W, above the stated peak of 41.7 A and 1024.7 W"]
+source = [
+    "https://www.mepsking.shop/sz2207-fpv-brushless-motor-for-5inch-racing-drone.html",
+    "https://img-meps.mepsking.top/material/1/sz-2207-v2-drone-motor-data-testing-p.jpg",
+    "https://img-meps.mepsking.top/material/1/sz-2207-v2-drone-motor-size-chart-pc.jpg",
+]
+
+mass = { value = 35, unit = "g", trust = "maker", note = "with wires" }
+across = { value = 28.93, unit = "mm", trust = "maker" }
+height = { value = 18.5, unit = "mm", trust = "maker", note = "without the shaft" }
+kv = { value = 1950, unit = "rpm/V", trust = "maker" }
+idle_amps = { value = 1.5, unit = "A", trust = "maker", note = "without a load" }
+winding = { value = 64, unit = "mohm", trust = "maker", note = "of the wire" }
+turning = { value = 2e-06, unit = "kg m2", trust = "estimate", note = "the half that turns" }
+speeds_up = { value = [0.03, 0.07], unit = "s", trust = "estimate", note = "two thirds of the way takes from this to this, after RAPTOR, arXiv 2509.11481" }
+slows_down = { value = [0.04, 0.12], unit = "s", trust = "estimate", note = "as speeds_up" }
+holes = { value = 16, unit = "mm", trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+rod = [14.465, 18.5]
+at = [0, 0, 9.25]
+
+[[hit]]
+rod = [15.465, 18.5]
+at = [0, 0, 9.25]
+
+[[bench]]
+throttle = 0.1
+volts = 25.2
+grams = 34.9
+rpm = 5043
+watts = 9.4
+
+[[bench]]
+throttle = 0.2
+volts = 25.2
+grams = 143.8
+rpm = 9608
+watts = 33.9
+
+[[bench]]
+throttle = 0.3
+volts = 25.2
+grams = 324.5
+rpm = 13963
+watts = 83.1
+
+[[bench]]
+throttle = 0.4
+volts = 25.1
+grams = 532.3
+rpm = 17659
+watts = 159.3
+
+[[bench]]
+throttle = 0.5
+volts = 25.1
+grams = 755.6
+rpm = 20741
+watts = 260.2
+
+[[bench]]
+throttle = 0.6
+volts = 25
+grams = 1024.7
+rpm = 23956
+watts = 399.9
+
+[[bench]]
+throttle = 0.7
+volts = 24.9
+grams = 1279.5
+rpm = 26571
+watts = 570.4
+
+[[bench]]
+throttle = 0.8
+volts = 24.8
+grams = 1495
+rpm = 28617
+watts = 737.9
+
+[[bench]]
+throttle = 0.9
+volts = 24.7
+grams = 1655.3
+rpm = 30449
+watts = 923.4
+
+[[bench]]
+throttle = 1
+volts = 24.5
+grams = 1778.5
+rpm = 31734
+watts = 1107.3
+
+# As the maker, shop or bench wrote it.
+[published]
+"kv" = "1950 RPM/V (maker claim)"
+"stator size" = "2207 (maker claim)"
+"weight with wire" = "35 g (160 mm lead) (maker claim)"
+"configuration" = "12N14P (14 magnets, 7 pole pairs) (maker claim)"
+"internal resistance" = "64 mOhm (maker claim)"
+"no-load current" = "1.5 A at 10 V (maker claim)"
+"max current" = "41.7 A (60 s) (maker claim)"
+"max power" = "1024.7 W (maker claim)"
+"rated cells" = "6S (maker claim)"
+"shaft" = "5 mm, M5x0.8 prop thread (maker claim)"
+"motor size" = "28.93 x 32 mm (maker claim)"
+"mount" = "4 x M3 on a 16 mm circle (maker claim)"
+"bench row 01" = "SZ5145 | 10% | 25.2 V | 34.9 g | 0.4 A | 5043 RPM | 9.4 W"
+"bench row 02" = "SZ5145 | 20% | 25.2 V | 143.8 g | 1.3 A | 9608 RPM | 33.9 W"
+"bench row 03" = "SZ5145 | 30% | 25.2 V | 324.5 g | 3.3 A | 13963 RPM | 83.1 W"
+"bench row 04" = "SZ5145 | 40% | 25.1 V | 532.3 g | 6.3 A | 17659 RPM | 159.3 W"
+"bench row 05" = "SZ5145 | 50% | 25.1 V | 755.6 g | 10.4 A | 20741 RPM | 260.2 W"
+"bench row 06" = "SZ5145 | 60% | 25.0 V | 1024.7 g | 16.0 A | 23956 RPM | 399.9 W"
+"bench row 07" = "SZ5145 | 70% | 24.9 V | 1279.5 g | 22.9 A | 26571 RPM | 570.4 W"
+"bench row 08" = "SZ5145 | 80% | 24.8 V | 1495.0 g | 29.8 A | 28617 RPM | 737.9 W"
+"bench row 09" = "SZ5145 | 90% | 24.7 V | 1655.3 g | 37.4 A | 30449 RPM | 923.4 W"
+"bench row 10" = "SZ5145 | 100% | 24.5 V | 1778.5 g | 45.1 A | 31734 RPM | 1107.3 W"
+"bench row 11" = "SZ4942 | 50% | 25.1 V | 644.3 g | 9.6 A | 21153 RPM | 241.8 W"
+"bench row 12" = "SZ4942 | 100% | 24.6 V | 1617.4 g | 44.3 A | 33156 RPM | 1086.9 W"

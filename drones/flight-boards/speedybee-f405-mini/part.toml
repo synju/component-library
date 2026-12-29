@@ -1,0 +1,32 @@
+# Lengths without a unit of their own are in mm.
+name = "SpeedyBee F405 Mini (20x20, STM32F405RGT6)"
+type = "flight board"
+version = 1
+price = "unknown in USD; GBP 28.75 including VAT at HobbyRC"
+gaps = ["USD price", "current stock at US shops", "barometer noise"]
+source = [
+    "https://ardupilot.org/copter/docs/common-speedybeef405-mini.html",
+    "https://oscarliang.com/speedybee-f405-mini-fc-stack",
+    "https://www.hobbyrc.co.uk/speedybee-f405-mini-flight-controller-20mm",
+    "https://static.chipdip.ru/lib/617/DOC014617647.pdf",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "STM32F405RGT6, 168 MHz (maker claim)"
+"IMU" = "ICM-42688-P, 1 off (maker claim)"
+"gyro noise density" = "0.0028 deg/s/sqrt(Hz) at 10 Hz (maker claim)"
+"gyro range" = "up to +/-2000 deg/s (maker claim)"
+"accelerometer noise density" = "65 ug/sqrt(Hz) X and Y, 70 ug/sqrt(Hz) Z (maker claim)"
+"accelerometer range" = "up to +/-16 g (maker claim)"
+"barometer" = "DPS310 (the ArduPilot page writes DSP-310) (maker claim)"
+"compass" = "none; I2C port for an external one (maker claim)"
+"UARTs" = "5 usable, plus a 6th tied to the wireless chip (maker claim)"
+"blackbox" = "8 MB flash (maker claim)"
+"input voltage" = "3S to 6S (maker claim)"
+"weight" = "9.6 g (maker claim)"
+"stack weight, FC plus 35A ESC, no hardware" = "about 15.0 g (maker claims 13.5 g) (measured)"
+"size" = "30 x 32 x 7.8 mm, 20 x 20 mm mount (maker claim)"
+"firmware" = "Betaflight, INAV, ArduPilot (reduced features because of flash size). PX4 is not in the list. (maker claim)"
+"bench row 01" = "Stack weight: maker 13.5 g, reviewer about 15.0 g"

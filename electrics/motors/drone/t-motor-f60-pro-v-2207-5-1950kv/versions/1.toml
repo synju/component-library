@@ -1,0 +1,82 @@
+# Version 1: never changed again.
+type = "motor"
+material = "aluminium"
+
+[numbers.across]
+value = 26.8
+unit = "mm"
+
+[numbers.height]
+value = 18.2
+unit = "mm"
+
+[numbers.holes]
+value = 16.0
+unit = "mm"
+
+[numbers.idle_amps]
+value = 1.1
+unit = "A"
+
+[numbers.kv]
+value = 1950.0
+unit = "rpm/V"
+
+[numbers.mass]
+value = 33.9
+unit = "g"
+
+[numbers.most_cells]
+value = 6.0
+
+[numbers.slows_down]
+value = [0.04, 0.12]
+unit = "s"
+
+[numbers.speeds_up]
+value = [0.03, 0.07]
+unit = "s"
+
+[numbers.turning]
+value = 0.000002
+unit = "kg m2"
+
+[numbers.winding]
+value = 60.0
+unit = "mohm"
+
+[solid]
+rod = [13.4, 18.2]
+at = [0.0, 0.0, 9.1]
+
+[[hit]]
+rod = [14.4, 18.2]
+at = [0.0, 0.0, 9.1]
+
+[[bench]]
+grams = 639.2
+rpm = 19262.0
+throttle = 0.4
+volts = 25.2
+watts = 214.1
+
+[[bench]]
+grams = 981.0
+rpm = 23495.0
+throttle = 0.6
+volts = 25.1
+watts = 404.4
+
+[[bench]]
+grams = 1530.8
+rpm = 28763.0
+throttle = 0.8
+volts = 24.9
+watts = 703.0
+
+[[bench]]
+grams = 1958.3
+rpm = 33163.0
+throttle = 1.0
+volts = 24.7
+watts = 1158.9

@@ -1,0 +1,36 @@
+# Lengths without a unit of their own are in mm.
+name = "DualSky 3300mAh 6S 22.2V 50C (HED / XP-3300HED)"
+type = "battery"
+version = 1
+model = "models/components/electrics/batteries/lipo-6s/dualsky-3300mah-6s-22-2v-50c.glb"
+material = "plastic"
+gaps = ["Price", "Resistance", "Volts at each charge", "Weight of the two straps: in no figure"]
+source = [
+    "modelflight.com.au, DualSky 3300 mAh 6S HED",
+]
+
+mass = { value = 433, unit = "g", trust = "shop" }
+size = { value = [140, 44, 33], unit = "mm", trust = "shop" }
+cells = { value = 6, trust = "shop" }
+amp_hours = { value = 3.3, unit = "Ah", trust = "shop" }
+cell_ohms = { value = 0.005, unit = "ohm", trust = "estimate", note = "0.03 ohm for battery, leads and motor controller together, in six cells" }
+cell_volts = { value = [3, 3.68, 3.73, 3.77, 3.79, 3.82, 3.87, 3.92, 4, 4.08, 4.2], unit = "V", trust = "estimate", note = "with 0, 10 ... 100 % left, a usual LiPo" }
+
+[solid]
+box = [140, 44, 33]
+
+[[hit]]
+box = [145, 45, 36]
+at = [-2, 0, 0]
+
+# Its leads and plug.
+[[hit]]
+box = [45, 17, 32]
+at = [-56.5, 0, 24.5]
+
+# As the maker, shop or bench wrote it.
+[published]
+"energy" = "73.3 Wh (shop claim)"
+"current" = "50 C or 165 A (shop claim)"
+"leads" = "12 AWG, XT60 (shop claim)"
+"codes" = "the shop's code (HED) and the drone makers' (XP-3300HED) match but for the first letters"

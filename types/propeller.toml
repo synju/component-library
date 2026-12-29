@@ -1,0 +1,49 @@
+type = "propeller"
+name = "Propeller"
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "across"
+name = "Diameter"
+takes = "number"
+unit = "mm"
+need = true
+help = "Diameter of the circle it sweeps."
+
+[[field]]
+key = "pitch"
+name = "Pitch"
+takes = "number"
+unit = "mm"
+need = true
+help = "How far it would move forward in one turn, without slip."
+
+[[field]]
+key = "pull"
+name = "Thrust"
+takes = "number"
+unit = "g/rpm2"
+need = true
+help = "Per rpm, squared."
+
+[[field]]
+key = "twist"
+name = "Torque"
+takes = "number"
+unit = "m"
+need = true
+help = "Per newton of thrust."
+
+[[field]]
+key = "turning"
+name = "Inertia"
+takes = "number"
+unit = "kg m2"
+need = true
+help = "About its axis."

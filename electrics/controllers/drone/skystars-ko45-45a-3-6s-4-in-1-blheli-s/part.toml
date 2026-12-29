@@ -1,0 +1,47 @@
+# Lengths without a unit of their own are in mm.
+name = "Skystars KO45 45A 3-6S 4-in-1 BLHeli_S (BB21, 30.5x30.5)"
+type = "speed controller"
+version = 1
+model = "models/components/electrics/controllers/drone/skystars-ko45-45a-3-6s-4-in-1-blheli-s.glb"
+material = "plastic"
+price = "59.99 USD (MEPS shop, listed as sale price)"
+gaps = ["current sensor scale", "burst duration", "PWM frequency of the shipped firmware", "temperature telemetry", "MOSFET on-resistance and efficiency", "independent measurements", "maker page (skystars-rc.com returned nothing)"]
+source = [
+    "https://www.mepsking.shop/skystars-ko45-45a-3-6s-4-in-1-blheli_s-esc.html",
+    "https://www.mepsking.shop/tmotor-velox-v45a-lite-4in1-esc.html",
+    "https://raw.githubusercontent.com/bird-sanctuary/bluejay/main/README.md",
+]
+
+mass = { value = 13.3, unit = "g", trust = "maker" }
+size = { value = [41, 46, 6], unit = "mm", trust = "estimate", note = "the height is a guess" }
+most_amps = { value = 45, unit = "A", trust = "maker", note = "per motor, all the time" }
+idle = { value = 0.055, trust = "estimate", note = "least throttle, so that propellers keep turning; the default of Betaflight" }
+delay = { value = 0.002, unit = "s", trust = "estimate", note = "from the order to the motor" }
+holes = { value = 30.5, unit = "mm", trust = "shop" }
+least_cells = { value = 3, trust = "shop" }
+most_cells = { value = 6, trust = "shop" }
+
+[solid]
+box = [41, 46, 6]
+
+[[hit]]
+box = [47, 53, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"continuous current per motor" = "45 A (shop claim)"
+"burst current per motor" = "55 A class (from a comparison table on the same shop's V45A Lite page; no duration given) (shop claim)"
+"rated cells" = "3-6S LiPo (shop claim)"
+"MCU" = "EFM8 BB21, 48 MHz (shop claim)"
+"firmware as shipped" = "BLHeli_S 16.7, target Q-H-30 (shop claim)"
+"firmware option" = "Bluejay supports BB21 MCUs in general; this exact board was not confirmed as tested (calculated)"
+"protocols as shipped" = "DShot150/300/600, MultiShot, OneShot (shop claim)"
+"protocols with Bluejay" = "DShot300/600, bidirectional DShot (RPM), extended DShot telemetry (maker claim)"
+"PWM frequency with Bluejay" = "24, 48 or 96 kHz selectable (maker claim)"
+"current sensor" = "yes, onboard (shop claim)"
+"telemetry" = "Shop says voltage, RPM and current. It does not say by which route. Expect RPM only with Bluejay and bidirectional DShot; confirm on the bench (shop claim)"
+"BEC" = "none (shop claim)"
+"weight" = "13.3 g (shop claim)"
+"size" = "41 x 46 mm (shop claim)"
+"mount pattern" = "30.5 x 30.5 mm, 3 mm (shop claim)"
+"supplied capacitor" = "35 V 560 uF (shop claim)"

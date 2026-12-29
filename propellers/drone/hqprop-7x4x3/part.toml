@@ -1,0 +1,32 @@
+# Lengths without a unit of their own are in mm.
+name = "HQProp 7X4X3 (3 blade, polycarbonate, light grey)"
+type = "propeller"
+version = 1
+model = "models/components/propellers/drone/hqprop-7x4x3.glb"
+material = "polycarbonate"
+gaps = ["Price", "Turning inertia", "A torque measurement"]
+source = [
+    "https://hqprop.com, p0133",
+    "https://www.ligpower.com/product/f90-fpv-motor.html",
+]
+
+mass = { value = 9.7, unit = "g", trust = "maker" }
+across = { value = 177.8, unit = "mm", trust = "maker" }
+pitch = { value = 101.6, unit = "mm", trust = "maker" }
+pull = { value = 5.99e-06, unit = "g/rpm2", trust = "maker", note = "fitted to all rows of the bench of the T-Motor F90 with this propeller" }
+twist = { value = 0.014, unit = "m", trust = "estimate", note = "metres of twist per newton of thrust, calculated from the power and speed on that bench" }
+turning = { value = 1.4e-05, unit = "kg m2", trust = "estimate", note = "about its axis. Calculated is only 2.1e-5 for motor and propeller together, and this split is a guess" }
+
+[solid]
+rod = [53.3, 6.8]
+
+# The whole disc that it sweeps.
+[[hit]]
+rod = [88.9, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"diameter" = "7 inch (maker claim)"
+"pitch" = "4 inch (maker claim)"
+"middle" = "13.5 mm across, 6.8 mm thick, hole 5 mm (maker claim)"
+"fit" = "the shaft of the T-Motor F90 is 4 mm: a ring fills the gap"

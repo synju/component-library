@@ -1,0 +1,25 @@
+# Lengths without a unit of their own are in mm.
+name = "USB serial board CP2102"
+type = "small board"
+version = 1
+model = "models/components/electrics/boards/cp2102-usb-serial-board.glb"
+material = "plastic"
+gaps = ["Price", "Weight", "Size"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 4, unit = "g", trust = "estimate" }
+size = { value = [20, 15, 4], unit = "mm", trust = "estimate", note = "our 3D model is 22 mm long" }
+
+[solid]
+box = [22, 15, 4]
+at = [0, 0, 2]
+
+[[hit]]
+box = [22, 15, 4]
+at = [0, 0, 2]
+
+# As the maker, shop or bench wrote it.
+[published]
+"what it does" = "tells the computer the time of the timing board"

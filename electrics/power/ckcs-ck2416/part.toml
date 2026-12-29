@@ -1,0 +1,25 @@
+# Lengths without a unit of their own are in mm.
+name = "CKCS CK2416 (12 V)"
+type = "power module"
+version = 1
+model = "models/components/electrics/power/ckcs-ck2416.glb"
+material = "aluminium"
+gaps = ["Price", "Weight", "Size", "Its losses"]
+source = [
+    "The sellers of the CKCS CK2416",
+]
+
+mass = { value = 15, unit = "g", trust = "estimate" }
+size = { value = [24, 36, 10], unit = "mm", trust = "estimate" }
+
+[solid]
+box = [24, 36, 10]
+
+[[hit]]
+box = [24, 36, 12]
+at = [0, 0, 0.4]
+
+# As the maker, shop or bench wrote it.
+[published]
+"gives" = "12 V, 12 A; 16 A only at 5 V (shop claim)"
+"takes" = "up to 24 V (shop claim). A full battery of 6 cells gives 25.2 V: too much on paper"

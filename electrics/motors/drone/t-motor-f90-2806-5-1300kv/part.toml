@@ -1,0 +1,127 @@
+# Lengths without a unit of their own are in mm.
+# Its model and shape are as it is mounted here, because a design cannot turn a part: it hangs, its shaft down.
+name = "T-Motor F90 2806.5 KV1300"
+type = "motor"
+version = 1
+model = "models/components/electrics/motors/drone/t-motor-f90-2806-5-1300kv.glb"
+material = "aluminium"
+gaps = ["Price", "Height without its shaft", "Turning inertia", "Most cells"]
+source = [
+    "https://www.ligpower.com/product/f90-fpv-motor.html",
+]
+
+mass = { value = 46.6, unit = "g", trust = "maker" }
+across = { value = 33.4, unit = "mm", trust = "maker" }
+height = { value = 20.6, unit = "mm", trust = "estimate", note = "without the shaft, as in our 3D model. With it 34.7 mm, from its maker" }
+kv = { value = 1300, unit = "rpm/V", trust = "maker" }
+idle_amps = { value = 0.95, unit = "A", trust = "maker", note = "without a load, at 10 V" }
+winding = { value = 76, unit = "mohm", trust = "maker" }
+turning = { value = 7e-06, unit = "kg m2", trust = "estimate", note = "the half that turns. Calculated is only 2.1e-5 for motor and propeller together, and this split is a guess" }
+speeds_up = { value = [0.025, 0.025], unit = "s", trust = "estimate", note = "two thirds of the way, calculated from its resistance and what turns. Nobody measured it" }
+slows_down = { value = [0.025, 0.025], unit = "s", trust = "estimate", note = "as speeds_up" }
+holes = { value = 19, unit = "mm", trust = "maker" }
+
+[solid]
+rod = [16.7, 20.6]
+at = [0, 0, -10.3]
+
+[[hit]]
+rod = [16.7, 34.7]
+at = [0, 0, -17.35]
+
+[[bench]]
+throttle = 0.3
+volts = 24.24
+grams = 353.46
+rpm = 8192
+watts = 51.97
+
+[[bench]]
+throttle = 0.35
+volts = 24.22
+grams = 478.74
+rpm = 9342
+watts = 80.15
+
+[[bench]]
+throttle = 0.4
+volts = 24.19
+grams = 596.38
+rpm = 10488
+watts = 110.13
+
+[[bench]]
+throttle = 0.45
+volts = 24.15
+grams = 758.3
+rpm = 11716
+watts = 162.08
+
+[[bench]]
+throttle = 0.5
+volts = 24.1
+grams = 947.57
+rpm = 12801
+watts = 212.9
+
+[[bench]]
+throttle = 0.55
+volts = 24.06
+grams = 1131.8
+rpm = 13891
+watts = 271.71
+
+[[bench]]
+throttle = 0.6
+volts = 24.01
+grams = 1290.19
+rpm = 14807
+watts = 342.61
+
+[[bench]]
+throttle = 0.7
+volts = 23.9
+grams = 1585.74
+rpm = 16402
+watts = 493.17
+
+[[bench]]
+throttle = 0.8
+volts = 23.78
+grams = 1865.32
+rpm = 17739
+watts = 659.4
+
+[[bench]]
+throttle = 0.9
+volts = 23.63
+grams = 2210.2
+rpm = 18865
+watts = 867.82
+
+[[bench]]
+throttle = 1
+volts = 23.48
+grams = 2360.61
+rpm = 19617
+watts = 1059.16
+
+# As the maker, shop or bench wrote it.
+[published]
+"size" = "33.4 x 34.7 mm with its shaft, shaft 4 mm (maker claim)"
+"configuration" = "12N14P (maker claim)"
+"leads" = "three of 230 mm, 20 AWG (maker claim)"
+"most" = "45.1 A or 1059 W for 60 s (maker claim)"
+"heat" = "96 C after a minute of full throttle (maker claim)"
+"bench" = "HQ 7x4x3 propeller at 24 V (maker claim)"
+"bench row 01" = "30% | 353.46 g | 24.24 V | 2.14 A | 8192 RPM | 51.97 W"
+"bench row 02" = "35% | 478.74 g | 24.22 V | 3.31 A | 9342 RPM | 80.15 W"
+"bench row 03" = "40% | 596.38 g | 24.19 V | 4.55 A | 10488 RPM | 110.13 W"
+"bench row 04" = "45% | 758.30 g | 24.15 V | 6.71 A | 11716 RPM | 162.08 W"
+"bench row 05" = "50% | 947.57 g | 24.10 V | 8.83 A | 12801 RPM | 212.90 W"
+"bench row 06" = "55% | 1131.80 g | 24.06 V | 11.29 A | 13891 RPM | 271.71 W"
+"bench row 07" = "60% | 1290.19 g | 24.01 V | 14.27 A | 14807 RPM | 342.61 W"
+"bench row 08" = "70% | 1585.74 g | 23.90 V | 20.64 A | 16402 RPM | 493.17 W"
+"bench row 09" = "80% | 1865.32 g | 23.78 V | 27.73 A | 17739 RPM | 659.40 W"
+"bench row 10" = "90% | 2210.20 g | 23.63 V | 36.73 A | 18865 RPM | 867.82 W"
+"bench row 11" = "100% | 2360.61 g | 23.48 V | 45.11 A | 19617 RPM | 1059.16 W"

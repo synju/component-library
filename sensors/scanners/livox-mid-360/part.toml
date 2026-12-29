@@ -1,0 +1,54 @@
+# Lengths without a unit of their own are in mm.
+name = "Livox Mid-360"
+type = "laser scanner"
+version = 1
+model = "models/components/sensors/scanners/livox-mid-360.glb"
+material = "aluminium"
+shape_from = "our own model, made after its maker's CAD file"
+gaps = ["Price"]
+source = [
+    "https://www.livoxtech.com/mid-360/specs",
+    "Livox Mid-360 user manual, 2024-04-25",
+]
+
+mass = { value = 265, unit = "g", trust = "maker" }
+size = { value = [65, 65, 60], unit = "mm", trust = "maker", note = "73 mm long with its plug" }
+draws = { value = 6.5, unit = "W", trust = "maker", note = "18 W for the first 8 s when cold, up to 14 W when it heats itself" }
+around = { value = 360, unit = "deg", trust = "maker" }
+lowest = { value = -7, unit = "deg", trust = "maker" }
+highest = { value = 52, unit = "deg", trust = "maker" }
+reach = { value = 40, unit = "m", trust = "maker", note = "on a surface that throws back 10 %, in bright sun. 70 m on 80 %" }
+blind = { value = 0.1, unit = "m", trust = "maker", note = "0.1 to 0.2 m is not guaranteed" }
+error = { value = 0.02, unit = "m", trust = "maker", note = "1 sigma at 10 m. 0.03 m at 0.2 m" }
+points = { value = 200000, unit = "1/s", trust = "maker" }
+rounds = { value = 10, unit = "1/s", trust = "maker" }
+eye = { value = [0, 0, 39.5], unit = "mm", trust = "maker", note = "its own middle, from the middle of its bottom" }
+
+[solid]
+box = [65, 65, 60]
+at = [0, 0, 30]
+
+[[hit]]
+box = [65, 65, 34]
+at = [0, 0, 17]
+
+# The dome.
+[[hit]]
+rod = [25.5, 27]
+at = [0, 0, 46.5]
+
+# Its plug.
+[[hit]]
+box = [36, 16, 16]
+at = [-50, 0, 14.7]
+
+# As the maker, shop or bench wrote it.
+[published]
+"laser" = "905 nm, Class 1, beam 25.2 x 8 degrees (maker claim)"
+"false points" = "fewer than 1 in 10,000 (maker claim)"
+"pattern" = "never the same twice; about 32 lines in 0.1 s (maker claim)"
+"motion sensor inside" = "ICM40609, 200 a second (maker claim)"
+"input" = "9 to 27 V (maker claim)"
+"works at" = "-20 to 55 C, IP67 (maker claim)"
+"mounting" = "four M3 holes, 48 x 36 mm apart (maker claim)"
+"plug" = "M12, 12 pins, network 100BASE-TX (maker claim)"

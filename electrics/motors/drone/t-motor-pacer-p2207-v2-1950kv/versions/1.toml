@@ -1,0 +1,91 @@
+# Version 1: never changed again.
+type = "motor"
+material = "aluminium"
+
+[numbers.across]
+value = 28.1
+unit = "mm"
+
+[numbers.height]
+value = 17.5
+unit = "mm"
+
+[numbers.holes]
+value = 16.0
+unit = "mm"
+
+[numbers.idle_amps]
+value = 1.1
+unit = "A"
+
+[numbers.kv]
+value = 1950.0
+unit = "rpm/V"
+
+[numbers.mass]
+value = 33.7
+unit = "g"
+
+[numbers.most_cells]
+value = 6.0
+
+[numbers.slows_down]
+value = [0.04, 0.12]
+unit = "s"
+
+[numbers.speeds_up]
+value = [0.03, 0.07]
+unit = "s"
+
+[numbers.turning]
+value = 0.000002
+unit = "kg m2"
+
+[numbers.winding]
+value = 56.5
+unit = "mohm"
+
+[solid]
+rod = [14.05, 17.5]
+at = [0.0, 0.0, 8.75]
+
+[[hit]]
+rod = [15.05, 17.5]
+at = [0.0, 0.0, 8.75]
+
+[[bench]]
+grams = 672.86
+rpm = 19608.0
+throttle = 0.5
+volts = 23.75
+watts = 196.98
+
+[[bench]]
+grams = 812.27
+rpm = 22565.0
+throttle = 0.6
+volts = 23.54
+watts = 286.05
+
+[[bench]]
+grams = 1116.83
+rpm = 26264.0
+throttle = 0.75
+volts = 23.2
+watts = 457.98
+
+[[bench]]
+grams = 1290.41
+rpm = 28765.0
+throttle = 0.9
+volts = 22.74
+watts = 686.25
+
+[[bench]]
+air = 8.0
+celsius = 89.0
+grams = 1544.04
+rpm = 29506.0
+throttle = 1.0
+volts = 22.34
+watts = 787.74

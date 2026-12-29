@@ -1,0 +1,50 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro Tekko32 F4 Metal 4in1 65A (AM32, SKU 31097, target AM32_TEKKO32_4IN1_F421)"
+type = "speed controller"
+version = 1
+model = "models/components/electrics/controllers/drone/holybro-tekko32-f4-metal-4in1-65a.glb"
+material = "plastic"
+price = "113.71 USD (RMRC)"
+gaps = ["burst duration", "board thickness", "MOSFET on-resistance and efficiency", "independent measurements"]
+source = [
+    "https://www.readymaderc.com/products/details/87188-holybro-tekko32-f4-metal-4in1-65a-esc-am32",
+    "https://cdn.shopify.com/s/files/1/1126/9610/files/Holybro_Tekko32_F4_Metal_4in1_65A_ESC_Spec.pdf",
+    "https://docs.holybro.com/esc/current-sensor-scale",
+    "https://raw.githubusercontent.com/am32-firmware/AM32/main/Inc/targets.h",
+    "https://raw.githubusercontent.com/am32-firmware/AM32/main/README.md",
+]
+
+mass = { value = 15.8, unit = "g", trust = "maker" }
+size = { value = [43, 44, 6], unit = "mm", trust = "estimate", note = "the height is a guess" }
+most_amps = { value = 65, unit = "A", trust = "maker", note = "per motor, all the time" }
+idle = { value = 0.055, trust = "estimate", note = "least throttle, so that propellers keep turning; the default of Betaflight" }
+delay = { value = 0.002, unit = "s", trust = "estimate", note = "from the order to the motor" }
+holes = { value = 30.5, unit = "mm", trust = "maker" }
+least_cells = { value = 4, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [43, 44, 6]
+
+[[hit]]
+box = [49, 51, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"continuous current per motor" = "65 A (shop claim)"
+"burst current per motor" = "75 A, no duration given (shop claim)"
+"rated cells" = "4-6S LiPo (maker claim)"
+"MCU" = "32-bit F4, 150 MHz (shop claim)"
+"firmware" = "AM32 (older units with the same SKU shipped with BLHeli_32) (shop claim)"
+"protocols" = "DShot150/300/600/1200, ProShot, MultiShot, OneShot, PWM. The AM32 readme lists only DShot300/600 and servo PWM (shop claim)"
+"bidirectional DShot (RPM)" = "yes, as a feature of AM32 (maker claim)"
+"PWM frequency" = "16-96 kHz (shop claim)"
+"telemetry" = "serial TLM pad; analog current output. The maker's BLHeli_32 spec sheet says no current reading over TLM (maker claim)"
+"current sensor scale" = "Betaflight scale 180 for PCB V1.7 and V1.8; 168 for V1.4 to V1.6 (maker claim)"
+"current sensor gain" = "55.6 A/V (18 mV/A) at scale 180, from 10000 / Betaflight scale (calculated)"
+"BEC" = "none (maker claim)"
+"weight" = "15.8 g (maker claim)"
+"size" = "43 x 44 mm (maker claim)"
+"mount pattern" = "30.5 x 30.5 mm, M4 holes with M3 grommets (maker claim)"
+"capacitor" = "1000 uF 35 V supplied, required for 6S (maker claim)"
+"dead time setting in AM32 target" = "80 (firmware units, not converted) (maker claim)"

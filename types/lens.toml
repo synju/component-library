@@ -1,0 +1,48 @@
+type = "lens"
+name = "Lens"
+help = "Fits on a camera and sets its field of view."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+help = "Length, width and height."
+
+[[field]]
+key = "focal"
+name = "Focal length"
+takes = "number"
+unit = "mm"
+
+[[field]]
+key = "opening"
+name = "Aperture"
+takes = "numbers"
+help = "F-number, from fully open to closed."
+
+[[field]]
+key = "sees"
+name = "Field of view"
+takes = "numbers"
+unit = "deg"
+help = "Horizontal and vertical, on the camera named in its note."
+
+[[field]]
+key = "bends"
+name = "Distortion"
+takes = "number"
+unit = "%"
+
+[[field]]
+key = "nearest"
+name = "Closest focus"
+takes = "number"
+unit = "m"

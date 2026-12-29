@@ -1,0 +1,99 @@
+type = "motor"
+name = "Motor"
+help = "Turns a propeller, a wheel or a joint."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "across"
+name = "Diameter"
+takes = "number"
+unit = "mm"
+need = true
+help = "Outer diameter of the bell."
+
+[[field]]
+key = "height"
+name = "Height"
+takes = "number"
+unit = "mm"
+need = true
+help = "Without the shaft."
+
+[[field]]
+key = "kv"
+name = "KV"
+takes = "number"
+unit = "rpm/V"
+need = true
+help = "Speed per volt, without a load."
+
+[[field]]
+key = "idle_amps"
+name = "No-load current"
+takes = "number"
+unit = "A"
+need = true
+
+[[field]]
+key = "winding"
+name = "Winding resistance"
+takes = "number"
+unit = "mohm"
+need = true
+
+[[field]]
+key = "turning"
+name = "Rotor inertia"
+takes = "number"
+unit = "kg m2"
+need = true
+help = "The rotating half, about its axis."
+
+[[field]]
+key = "speeds_up"
+name = "Time to speed up"
+takes = "numbers"
+unit = "s"
+need = true
+help = "Shortest and longest time to get two thirds of the way."
+
+[[field]]
+key = "slows_down"
+name = "Time to slow down"
+takes = "numbers"
+unit = "s"
+need = true
+help = "Shortest and longest time to get two thirds of the way."
+
+[[field]]
+key = "holes"
+name = "Holes"
+takes = "number"
+unit = "mm"
+help = "Distance between hole centres."
+
+[[field]]
+key = "most_cells"
+name = "Maximum cells"
+takes = "number"
+help = "Battery cells in series."
+
+[[field]]
+key = "bench"
+name = "Test bench"
+takes = "table"
+need = true
+help = "Measured with the maker's propeller."
+columns = [
+    { key = "throttle", name = "Throttle, 0 to 1" },
+    { key = "volts", name = "Volts" },
+    { key = "grams", name = "Thrust, g" },
+    { key = "rpm", name = "Speed, rpm" },
+    { key = "watts", name = "Watts" },
+]

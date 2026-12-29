@@ -1,0 +1,27 @@
+# Lengths without a unit of their own are in mm.
+name = "Matek mR900-30, mLRS MAVLink 868/915 MHz receiver"
+type = "telemetry radio"
+version = 1
+price = "30.58 USD (readymaderc.com)"
+gaps = ["measured delay", "weight of the 20 x 20 x 6 mm heatsink"]
+source = [
+    "https://www.mateksys.com/?p=12231",
+    "https://www.mateksys.com/?portfolio=mr24-30",
+    "https://raw.githubusercontent.com/olliw42/mLRS/main/README.md",
+    "https://www.readymaderc.com/products/details/86020-mlrs-mavlink-900mhz-receiver-mr900-30",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "868 MHz or 915 MHz (maker claim)"
+"protocol" = "mLRS: serial MAVLink in both directions plus RC output as CRSF or SBUS. Does not bind with ELRS 900 MHz SX127x hardware (maker claim)"
+"packet rate" = "31 Hz or 19 Hz LoRa, 50 Hz FSK (maker claim)"
+"downlink serial rate" = "2562 bytes/s at 31 Hz, 1547 at 19 Hz, 4100 at 50 Hz FSK (maker claim)"
+"output power" = "17, 20, 24, 27 or 30 dBm (1000 mW maximum) (maker claim)"
+"sensitivity" = "-108 dBm at 31 Hz, -112 dBm at 19 Hz (maker claim)"
+"range estimate" = "26 km at 31 Hz, 42 km at 19 Hz, for 20 dBm, 2 dBi and 12 dB margin (mLRS project) (calculated)"
+"supply" = "4.5 to 13 V DC (maker claim)"
+"current" = "340 mA average, 850 mA peak at 5 V, 31 Hz, 30 dBm (maker claim)"
+"weight" = "5.3 g with antenna (maker claim)"
+"size" = "29 x 21 mm (maker claim)"

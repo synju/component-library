@@ -1,0 +1,84 @@
+type = "laser scanner"
+name = "Laser scanner"
+help = "Measures distances all around it, as many points."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+help = "Length, width and height."
+
+[[field]]
+key = "draws"
+name = "Power consumption"
+takes = "number"
+unit = "W"
+help = "In operation."
+
+[[field]]
+key = "around"
+name = "Horizontal field of view"
+takes = "number"
+unit = "deg"
+
+[[field]]
+key = "lowest"
+name = "Lowest angle"
+takes = "number"
+unit = "deg"
+help = "From horizontal. Negative is down."
+
+[[field]]
+key = "highest"
+name = "Highest angle"
+takes = "number"
+unit = "deg"
+help = "From horizontal."
+
+[[field]]
+key = "reach"
+name = "Range"
+takes = "number"
+unit = "m"
+help = "On a dark surface."
+
+[[field]]
+key = "blind"
+name = "Minimum distance"
+takes = "number"
+unit = "m"
+help = "Closer objects are not detected."
+
+[[field]]
+key = "error"
+name = "Error"
+takes = "number"
+unit = "m"
+help = "Typical error of a point."
+
+[[field]]
+key = "points"
+name = "Points"
+takes = "number"
+unit = "1/s"
+
+[[field]]
+key = "rounds"
+name = "Scans"
+takes = "number"
+unit = "1/s"
+
+[[field]]
+key = "eye"
+name = "Measuring point"
+takes = "numbers"
+unit = "mm"
+help = "Where it measures from: forward, left and up from its position on the design."

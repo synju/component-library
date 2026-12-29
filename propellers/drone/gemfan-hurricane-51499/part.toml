@@ -1,0 +1,29 @@
+# Lengths without a unit of their own are in mm.
+name = "Gemfan Hurricane 51499 (3 blade, polycarbonate, high pitch and high load)"
+type = "propeller"
+version = 1
+price = "$1.60 (sale, was $3.99) per set of 4 at myfpvstore.com; $2.99 at readymaderc.com"
+gaps = ["No 6S bench rows found", "Pitch and weight: shops disagree, weigh a real one", "Hub outer diameter", "No direct torque measurement", "Moment of inertia"]
+source = [
+    "https://myfpvstore.com/zzyy",
+    "https://thingbits.in/products/gemfan-hurricane-51499-3-5-inch-fpv-racing-propellers",
+    "https://readymaderc.com/products/details/gemfan-hurricane-durable-51499-3-blade-propeller",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=282",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"diameter" = "5.1 inch; 128.8 mm in thingbits table (shop claim)"
+"pitch" = "CONFLICT: 4.99 inch (myfpvstore) or 4.2 inch (thingbits) (shop claim)"
+"blades" = "3 (shop claim)"
+"weight" = "CONFLICT: 4.96 g (thingbits) or approx. 4.2 g (myfpvstore) (shop claim)"
+"material" = "polycarbonate (shop claim)"
+"hub thickness / bore" = "7 mm / 5 mm (shop claim)"
+"CT static" = "0.191 (10560 RPM), 0.208 (17094), 0.210 (22275), 0.216 (26549); rho assumed 1.20 kg/m3, D assumed 0.12954 m (calculated)"
+"CQ static, upper estimate" = "0.0199 (CP 0.125) at 26549 RPM; losses not removed (calculated)"
+"bench row 01" = "MQTB, Hypetrain Cricket 2306.6 (tested 2550 KV), about 16 V, prop 'Gemfan Hurricane 5.1x4.99x3':"
+"bench row 02" = "25%: 204 g, 3.19 A, 16.06 V, 10560 RPM, 51 W"
+"bench row 03" = "50%: 581 g, 11.24 A, 15.91 V, 17094 RPM, 179 W"
+"bench row 04" = "75%: 996 g, 25.18 A, 15.66 V, 22275 RPM, 394 W"
+"bench row 05" = "100%: 1455 g avg max, 45.58 A, 15.3 V, 26549 RPM, 697 W"

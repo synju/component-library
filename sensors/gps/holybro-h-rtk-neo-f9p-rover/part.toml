@@ -1,0 +1,26 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro H-RTK NEO-F9P Rover, UART (L1/L5 RTK, RM3100 compass)"
+type = "gps"
+version = 1
+price = "unknown"
+gaps = ["price: a search summary showed 189 USD at the Holybro shop, page not opened", "delay from the maker", "independent measurement", "RTK also needs a base station or a correction service and a data link"]
+source = [
+    "https://docs.holybro.com/gps-and-rtk-system/h-rtk-neo-f9p-series-rm3100-compass/specification.md",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/master/libraries/AP_GPS/AP_GPS_UBLOX.cpp",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"horizontal accuracy" = "1.5 m CEP (no correction); 1.0 m CEP (SBAS); 0.01 m + 1 ppm CEP (RTK) (maker claim)"
+"vertical accuracy" = "2.0 m R50 (no correction); 1.5 m R50 (SBAS); 0.01 m + 1 ppm R50 (RTK) (maker claim)"
+"velocity accuracy" = "0.05 m/s (maker claim)"
+"update rate, 4 constellations" = "RTK 7 Hz max; PVT 7 Hz max; raw 10 Hz (maker claim)"
+"update rate, GPS only" = "25 Hz max (maker claim)"
+"dynamics limit" = "4 g, 500 m/s (maker claim)"
+"compass" = "RM3100 (maker claim)"
+"interface" = "UART + I2C (a DroneCAN 1 Mbit/s version also exists) (maker claim)"
+"supply voltage" = "4.75 to 5.25 V (maker claim)"
+"current" = "250 mA (maker claim)"
+"size" = "61.99 mm diameter x 21 mm (maker claim)"
+"weight" = "39 g (maker claim)"

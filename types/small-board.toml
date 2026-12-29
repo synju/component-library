@@ -1,0 +1,24 @@
+type = "small board"
+name = "Small board"
+help = "A circuit board with one small job, such as timing for other parts."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+help = "Length, width and height."
+
+[[field]]
+key = "draws"
+name = "Power consumption"
+takes = "number"
+unit = "W"
+help = "In operation."

@@ -1,0 +1,18 @@
+# Lengths without a unit of their own are in mm.
+# Its middle is that of the frame: put it where the frame is.
+name = "Wires and plugs of our drone"
+type = "leads"
+version = 1
+model = "models/components/electrics/leads/drone-nn-wires-and-plugs.glb"
+material = "plastic"
+shape_from = "our 3D model, as if all of it were equally dense"
+gaps = ["Weight", "Resistance: it is counted with the battery"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 70, unit = "g", trust = "estimate", note = "all wires, plugs and cable ties but those of the battery" }
+
+[solid]
+inertia = [182871.3, 242437.2, 358338.6, -31171.5, -15766.3, -5482.2]    # g mm2, about its middle: xx yy zz xy xz yz
+at = [-5.997, -1.618, 10.182]

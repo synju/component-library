@@ -1,0 +1,10 @@
+type = "fitting"
+name = "Fitting"
+help = "Screws, straps, feet and other small things."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true

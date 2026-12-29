@@ -1,0 +1,8 @@
+# Lengths without a unit of their own are in mm.
+name = "Battery straps"
+type = "fitting"
+version = 1
+material = "plastic"
+source = []
+
+mass = { value = 10, unit = "g", trust = "estimate" }

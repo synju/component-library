@@ -1,0 +1,28 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro SiK Telemetry Radio V3, 100 mW (433 MHz or 915 MHz pair)"
+type = "telemetry radio"
+version = 1
+price = "unknown"
+gaps = ["measured delay", "price"]
+source = [
+    "https://docs.holybro.com/radio/sik-telemetry-radio-v3.md",
+    "https://www.sparkfun.com/sik-telemetry-radio-v3-915mhz-100mw.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "902 to 928 MHz or 414 to 460 MHz (maker claim)"
+"protocol" = "transparent serial or MAVLink framing, open SiK firmware, FHSS, up to 50 hop channels (maker claim)"
+"RF data rate" = "2 to 250 kbps, 64 kbps default (maker claim)"
+"serial rate" = "1.2 to 115.2 kbps, 57.6 kbps default (maker claim)"
+"max RF power" = "20 dBm (100 mW) (maker claim)"
+"sensitivity" = "-121 dBm at 2 kbps, -105 dBm at 64 kbps (maker claim)"
+"sensitivity (SparkFun listing)" = "-117 dBm, rate not given (shop claim)"
+"range" = "300 to 500 m line of sight with 2 dBi antenna (maker claim)"
+"interface" = "3.3 V UART, 6-pin JST-GH, Micro-USB, RP-SMA (maker claim)"
+"supply" = "5 V DC (maker claim)"
+"current" = "100 mA transmit at 20 dBm, 25 mA receive at 5 V (maker claim)"
+"transmit power draw" = "0.5 W (5 V x 100 mA) (calculated)"
+"weight" = "23.5 g with antenna (maker claim)"
+"size" = "28 x 53 x 10.7 mm without antenna (maker claim)"

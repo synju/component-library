@@ -1,0 +1,24 @@
+# Lengths without a unit of their own are in mm.
+name = "Radxa ZERO 3W (Rockchip RK3566)"
+type = "computer"
+version = 1
+price = "unknown"
+gaps = ["weight", "price", "reliable independent power measurement", "NPU rating (0.8 TOPS appeared only in a search summary, not on a page I opened)"]
+source = [
+    "https://radxa.com/products/zeros/zero3w/",
+    "https://dl2.radxa.com/zero3/docs/hw/3w/radxa_zero_3w_product_brief.pdf",
+    "https://www.cnx-software.com/2023/12/08/radxa-zero-3w-sbc-rockchip-rk3566-8gb-ram-wifi6-raspberry-pi-zero-2-w-form-factor/",
+    "https://site-easygoingnerd-com.pages.dev/review/radxa-zero-3w-review/",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "4x Cortex-A55, up to 1.6 GHz (maker claim)"
+"compute" = "CPU plus Mali-G52 2EE GPU with OpenCL 2.0 (maker claim)"
+"RAM" = "1, 2, 4 or 8 GB LPDDR4 (maker claim)"
+"idle power" = "about 1.8 to 2.3 W (0.35 to 0.45 A at 5 V); weak source, a review that compiles community figures (measured)"
+"CPU stress power" = "about 4.3 to 5.3 W (0.85 to 1.05 A); same weak source (measured)"
+"recommended supply" = "5 V, 2 A (maker claim)"
+"size" = "65 x 30 mm (shop claim)"
+"bench row 01" = "Weak source: with no heatsink the clock falls from 1.6 GHz to about 1.2 GHz within a couple of minutes of CPU stress"

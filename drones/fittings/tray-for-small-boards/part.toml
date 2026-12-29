@@ -1,0 +1,18 @@
+# Lengths without a unit of their own are in mm.
+name = "Tray for the small boards (ours)"
+type = "fitting"
+version = 1
+model = "models/components/drones/fittings/tray-for-small-boards.glb"
+material = "plastic"
+gaps = ["Weight"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 5, unit = "g", trust = "estimate", note = "its share of 11 g for both lights and the tray: its size at 1.25 g/cm3" }
+
+[solid]
+box = [84, 26, 1.8]
+
+[[hit]]
+box = [84, 26, 1.8]

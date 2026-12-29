@@ -1,0 +1,37 @@
+# Lengths without a unit of their own are in mm.
+name = "ARK Electronics ARK Flow MR (optical flow + Broadcom AFBR-S50LX85D 50 m rangefinder + IMU)"
+type = "optical flow"
+version = 1
+model = "models/components/sensors/flow/ark-electronics-ark-flow-mr.glb"
+material = "plastic"
+senses = ["flow", "laser"]
+price = "350.00"
+gaps = ["flow noise", "range accuracy", "current", "minimum light", "delay", "independent measurement"]
+source = [
+    "https://arkelectron.com/product/ark-flow-mr/",
+    "https://docs.px4.io/main/en/dronecan/ark_flow_mr",
+]
+
+mass = { value = 5, unit = "g", trust = "maker" }
+size = { value = [30, 30, 14], unit = "mm", trust = "maker" }
+laser_range = { value = 50, unit = "m", trust = "maker", note = "in the sun" }
+
+[solid]
+box = [30, 30, 14]
+
+[[hit]]
+box = [32, 32, 16]
+
+# As the maker, shop or bench wrote it.
+[published]
+"flow update rate" = "100 Hz (maker claim)"
+"range update rate" = "40 Hz (maker claim)"
+"flow field of view" = "42° (maker claim)"
+"max flow rate" = "7.4 rad/s (SENS_FLOW0_MAXR in the PX4 guide) (maker claim)"
+"flow working height" = "0.08 m to infinity (maker claim)"
+"range" = "up to 50 m typical, up to 200 klux (maker claim)"
+"rangefinder beam" = "2° x 2°, 850 nm (maker claim)"
+"interface" = "DroneCAN (maker claim)"
+"supply voltage" = "5 V (maker claim)"
+"size" = "30 x 30 x 14 mm (maker claim)"
+"weight" = "5 g (maker claim)"

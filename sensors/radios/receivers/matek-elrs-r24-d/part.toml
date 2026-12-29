@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+name = "Matek ELRS-R24-D, ExpressLRS 2.4 GHz antenna diversity"
+type = "receiver"
+version = 1
+price = "unknown (shop pages not opened)"
+gaps = ["price", "measured delay", "packet rate limits on the maker page", "current draw in flight with telemetry"]
+source = [
+    "https://www.mateksys.com/?portfolio=elrs-r24",
+    "https://www.expresslrs.org/info/signal-health/",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "2400 to 2480 MHz (maker claim)"
+"protocol" = "ExpressLRS radio link, CRSF output (maker claim)"
+"telemetry power" = "22.5 to 23 dBm (maker claim)"
+"receive amplifier gain" = "12.5 dB (maker claim)"
+"sensitivity by mode, not by product" = "-105 dBm at 500 Hz LoRa, -108 dBm at 250 Hz (ExpressLRS table) (maker claim)"
+"supply" = "4 to 9 V DC (maker claim)"
+"current" = "40 to 45 mA before binding, 70 to 75 mA binding, 90 to 95 mA Wi-Fi mode (maker claim)"
+"weight" = "3 g with two antennas (maker claim)"
+"size" = "21 x 15 mm (maker claim)"

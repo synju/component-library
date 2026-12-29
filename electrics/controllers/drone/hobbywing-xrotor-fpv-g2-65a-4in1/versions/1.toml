@@ -1,0 +1,40 @@
+# Version 1: never changed again.
+type = "speed controller"
+material = "plastic"
+
+[numbers.delay]
+value = 0.002
+unit = "s"
+
+[numbers.holes]
+value = 30.5
+unit = "mm"
+
+[numbers.idle]
+value = 0.055
+
+[numbers.least_cells]
+value = 3.0
+
+[numbers.mass]
+value = 15.0
+unit = "g"
+
+[numbers.most_amps]
+value = 65.0
+unit = "A"
+
+[numbers.most_cells]
+value = 6.0
+
+[numbers.size]
+value = [42.0, 52.0, 6.6]
+unit = "mm"
+
+[solid]
+box = [42.0, 52.0, 6.6]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [48.0, 59.0, 8.6]
+at = [0.0, 0.0, 0.0]

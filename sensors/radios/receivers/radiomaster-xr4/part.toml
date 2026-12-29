@@ -1,0 +1,24 @@
+# Lengths without a unit of their own are in mm.
+name = "RadioMaster XR4, Gemini Xrossband dual-band ExpressLRS"
+type = "receiver"
+version = 1
+price = "unknown"
+gaps = ["price", "measured delay", "current draw", "weight with antennas"]
+source = [
+    "https://www.readymaderc.com/products/details/86187-radiomaster-xr4-gemini-xrossband-dual-band-expresslrs-receiver",
+    "https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/",
+    "https://www.expresslrs.org/info/signal-health/",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "2.4 GHz and sub-GHz 900 MHz at the same time (shop claim)"
+"protocol" = "ExpressLRS radio link, CRSF output plus second UART (shop claim)"
+"packet rate" = "50 Hz to DK500 / K1000 (shop claim)"
+"telemetry power" = "100 mW (shop claim)"
+"sensitivity by mode, not by product" = "-112 dBm at 100 Hz and 150 Hz dual band, -103 dBm at K1000 on 2.4 GHz (ExpressLRS 4.x table) (maker claim)"
+"chips" = "ESP32D4, 2 x LR1121 (shop claim)"
+"supply" = "5.0 to 12.6 V DC (shop claim)"
+"weight" = "1.7 g without antennas (shop claim)"
+"size" = "22 x 18 x 4 mm (shop claim)"

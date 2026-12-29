@@ -1,0 +1,27 @@
+# Lengths without a unit of their own are in mm.
+# It looks down.
+name = "Belly board: VL53L5CX and a light (ours)"
+type = "rangefinder"
+version = 1
+model = "models/components/sensors/rangefinders/belly-board-vl53l5cx-light.glb"
+material = "plastic"
+gaps = ["Weight", "SimLAB does not simulate its 8 x 8 distances"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 3, unit = "g", trust = "estimate", note = "its share of 11 g for both lights and the tray, by size" }
+size = { value = [34, 18, 6], unit = "mm", trust = "estimate" }
+zones = { value = [8, 8], trust = "maker" }
+sees = { value = 45, unit = "deg", trust = "maker", note = "each way" }
+reach = { value = 4, unit = "m", trust = "maker" }
+lumens = { value = 110, unit = "lm", trust = "maker", note = "its light, Cree XQ-E" }
+amps = { value = 0.35, unit = "A", trust = "maker", note = "its light" }
+
+[solid]
+box = [34, 18, 6]
+at = [0, 0, -1.9]
+
+[[hit]]
+box = [34, 18, 6]
+at = [0, 0, -1.9]

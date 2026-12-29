@@ -1,0 +1,24 @@
+# Version 1: never changed again.
+type = "optical flow"
+material = "plastic"
+senses = ["flow", "laser"]
+
+[numbers.laser_range]
+value = 4.0
+unit = "m"
+
+[numbers.mass]
+value = 1.5
+unit = "g"
+
+[numbers.size]
+value = [21.6, 16.0, 6.5]
+unit = "mm"
+
+[solid]
+box = [21.6, 16.0, 6.5]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [23.6, 18.0, 8.5]
+at = [0.0, 0.0, 0.0]

@@ -1,0 +1,63 @@
+# Lengths without a unit of their own are in mm.
+name = "HQProp HQ Durable Prop 5X4.3X3 V1S (polycarbonate)"
+type = "propeller"
+version = 1
+model = "models/components/propellers/drone/hqprop-hq-durable-prop-5x4-3x3-v1s.glb"
+material = "polycarbonate"
+price = "$2.99 per set of 4 at hqprop.com; $2.87 at readymaderc.com"
+gaps = ["No direct torque measurement found", "No thrust data in forward flight", "Moment of inertia not published"]
+source = [
+    "https://www.hqprop.com/hq-durable-prop-5x43x3v1s-2cw2ccw-poly-carbonate-p0048.html",
+    "https://www.readymaderc.com/products/details/86455-hqprop-5x4-3x3v1s-2cw-2ccw-poly-carbonate-clear",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=242",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=287",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=282",
+]
+
+mass = { value = 3.81, unit = "g", trust = "maker" }
+across = { value = 127, unit = "mm", trust = "maker" }
+pitch = { value = 109.2, unit = "mm", trust = "maker" }
+pull = { value = 1.48e-06, unit = "g/rpm2", trust = "independent", note = "fitted to all rows of miniquadtestbench.com" }
+twist = { value = 0.011, unit = "m", trust = "independent", note = "metres of twist per newton of thrust, the most it can be" }
+turning = { value = 4e-06, unit = "kg m2", trust = "estimate", note = "4 g, about its axis" }
+
+[solid]
+rod = [38.1, 7]
+at = [0, 0, 3.5]
+
+# The whole disc that it sweeps.
+[[hit]]
+rod = [64.5, 11]
+at = [0, 0, 3.5]
+
+# The nut.
+[[hit]]
+rod = [5, 7]
+at = [0, 0, 10.5]
+
+# As the maker, shop or bench wrote it.
+[published]
+"diameter" = "5 inch (maker claim)"
+"pitch" = "4.3 inch (maker claim)"
+"blades" = "3 (maker claim)"
+"weight" = "3.81 g (readymaderc.com says approx. 3.7 g) (maker claim)"
+"material" = "polycarbonate (maker claim)"
+"hub diameter / thickness / bore" = "13.2 mm / 7 mm / 5 mm (maker claim)"
+"CT static" = "0.159 to 0.176 over three motors and 11000 to 36500 RPM; F60 Pro II run: 0.166, 0.168, 0.167, 0.164 (rho assumed 1.20 kg/m3, D 0.127 m) (calculated)"
+"CQ static, upper estimate" = "0.0135 (CP 0.085) on two motors, 0.0151 (CP 0.095) on the third; from I x 9.549/KV at 100%, losses not removed (calculated)"
+"torque to thrust ratio kQ/kT, upper estimate" = "0.0104 to 0.0115 m (calculated)"
+"bench row 01" = "MQTB, T-Motor F60 Pro II 2207 (tested 1840 KV), about 24 V:"
+"bench row 02" = "25%: 209 g, 2.86 A, 24.24 V, 11946 RPM, 69 W"
+"bench row 03" = "50%: 621 g, 8.25 A, 24.1 V, 20431 RPM, 199 W"
+"bench row 04" = "75%: 1198 g, 19.55 A, 23.83 V, 28491 RPM, 466 W"
+"bench row 05" = "100%: 1785 g avg max, 35.35 A, 23.41 V, 35103 RPM, 827 W"
+"bench row 06" = "MQTB, Five33 Headsup 2207 (tested 1845 KV), about 24 V:"
+"bench row 07" = "25%: 251 g, 3.76 A, 24.26 V, 12733 RPM"
+"bench row 08" = "50%: 720 g, 10.55 A, 24.16 V, 21541 RPM"
+"bench row 09" = "75%: 1352 g, 24.27 A, 23.94 V, 29822 RPM"
+"bench row 10" = "100%: 1960 g avg max, 42.79 A, 23.74 V, 36535 RPM"
+"bench row 11" = "MQTB, Hypetrain Cricket 2306.6 (tested 2550 KV), about 16 V:"
+"bench row 12" = "25%: 170 g, 2.63 A, 11004 RPM"
+"bench row 13" = "50%: 494 g, 9.05 A, 18326 RPM"
+"bench row 14" = "75%: 893 g, 20.16 A, 24588 RPM"
+"bench row 15" = "100%: 1309 g avg max, 35.69 A, 15.5 V, 29990 RPM"

@@ -1,0 +1,38 @@
+# Version 1: never changed again.
+type = "rangefinder"
+material = "plastic"
+
+[numbers.amps]
+value = 0.35
+unit = "A"
+
+[numbers.lumens]
+value = 110.0
+unit = "lm"
+
+[numbers.mass]
+value = 3.0
+unit = "g"
+
+[numbers.reach]
+value = 4.0
+unit = "m"
+
+[numbers.sees]
+value = 45.0
+unit = "deg"
+
+[numbers.size]
+value = [34.0, 18.0, 6.0]
+unit = "mm"
+
+[numbers.zones]
+value = [8.0, 8.0]
+
+[solid]
+box = [34.0, 18.0, 6.0]
+at = [0.0, 0.0, -1.9]
+
+[[hit]]
+box = [34.0, 18.0, 6.0]
+at = [0.0, 0.0, -1.9]

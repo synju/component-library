@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro PMW3901 optical flow sensor (SKU 19005, no rangefinder)"
+type = "optical flow"
+version = 1
+price = "24.12"
+gaps = ["flow noise", "delay", "minimum light", "needs a separate rangefinder for speed in m/s"]
+source = [
+    "https://www.readymaderc.com/products/details/87324-holybro-pmw3901-optical-flow-sensor",
+    "https://docs.px4.io/main/en/sensor/pmw3901.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"update rate" = "95 Hz (shop claim)"
+"field of view" = "42° (shop claim)"
+"max flow rate" = "7.4 rad/s (shop claim)"
+"working height" = "about 0.08 m to infinity (needs light and texture) (shop claim)"
+"interface" = "UART 19200 baud, 9 byte CX-OF protocol (shop claim)"
+"supply voltage" = "3.3 to 5.2 V (shop claim)"
+"current" = "10 mA (shop claim)"
+"size" = "14 x 11 x 5 mm (shop claim)"
+"weight" = "0.6 g (board only) (shop claim)"

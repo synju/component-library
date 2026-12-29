@@ -1,0 +1,51 @@
+# Lengths without a unit of their own are in mm.
+name = "MicoAir MicoAir743v2 (30.5x30.5, STM32H743VIT6)"
+type = "flight board"
+version = 1
+model = "models/components/drones/flight-boards/micoair-micoair743v2.glb"
+material = "plastic"
+senses = ["gyro", "barometer", "battery"]
+price = "From $53.99 in the maker store listing that includes the FC-only option; $81.99 shown on the page of that listing"
+gaps = ["BMI088 gyro range not read from an opened page", "exact price of the FC-only option", "independent weight measurement", "PX4 docs page for this exact version not found (only the board folder in the PX4 repository)"]
+source = [
+    "https://micoair.com/flightcontroller_micoair743v2/",
+    "https://ardupilot.org/copter/docs/common-MicoAir743v2.html",
+    "https://store.micoair.com/",
+    "https://store.micoair.com/product/micoair743-v2/",
+    "https://api.github.com/repos/PX4/PX4-Autopilot/contents/boards/micoair",
+    "https://www.bosch-sensortec.com/media/boschsensortec/downloads/product_flyer/bst-bmi088-fl000.pdf",
+    "https://cdn.sparkfun.com/assets/9/a/2/9/6/bst-bmi270-ds000.pdf",
+]
+
+mass = { value = 10, unit = "g", trust = "maker" }
+size = { value = [36, 36, 8], unit = "mm", trust = "maker" }
+draws = { value = 5, unit = "W", trust = "estimate", note = "with the radios and GPS" }
+holes = { value = 30.5, unit = "mm", trust = "maker" }
+least_cells = { value = 2, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [36, 36, 8]
+
+[[hit]]
+box = [38, 38, 10]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "STM32H743VIT6, 480 MHz, 2 MB flash (maker claim)"
+"IMU" = "BMI088 plus BMI270 (two IMUs) (maker claim)"
+"BMI088 gyro noise density" = "0.014 deg/s/sqrt(Hz) typical (maker claim)"
+"BMI088 accelerometer noise density" = "230 ug/sqrt(Hz) typical (maker claim)"
+"BMI088 accelerometer range" = "up to +/-24 g (maker claim)"
+"BMI270 gyro noise density" = "0.007 deg/s/sqrt(Hz) performance mode, 0.010 normal mode (maker claim)"
+"BMI270 gyro range" = "up to +/-2000 deg/s (maker claim)"
+"BMI270 accelerometer noise density" = "0.16 mg/sqrt(Hz) (maker claim)"
+"BMI270 accelerometer range" = "up to +/-16 g (maker claim)"
+"barometer" = "SPL06 (maker claim)"
+"compass" = "QMC5883L onboard (maker claim)"
+"UARTs" = "8 (UART8 is used by Bluetooth) (maker claim)"
+"blackbox" = "microSD slot (maker claim)"
+"input voltage" = "2S to 6S (6 to 27 V) (maker claim)"
+"weight" = "10 g (maker claim)"
+"size" = "36 x 36 x 8 mm, 30.5 x 30.5 mm mount (maker claim)"
+"firmware" = "ArduPilot, PX4 (micoair h743-v2), INAV, Betaflight (maker claim)"

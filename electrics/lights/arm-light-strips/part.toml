@@ -1,0 +1,17 @@
+# Lengths without a unit of their own are in mm.
+# Its middle is that of the frame: put it where the frame is. White in front, red behind.
+name = "Light strips for the arms of the SUPER frame (set of four)"
+type = "light"
+version = 1
+model = "models/components/electrics/lights/arm-light-strips.glb"
+material = "plastic"
+gaps = ["Weight", "Which product the makers use", "Light and power: ours are off"]
+source = [
+    "drone.md of drone-nn",
+]
+
+mass = { value = 8, unit = "g", trust = "estimate", note = "all four" }
+
+[solid]
+inertia = [43159.9, 43159.9, 86305.8, 0, 0, 0]    # g mm2, about its middle: xx yy zz xy xz yz
+at = [0, 0, 6.519]

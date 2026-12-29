@@ -1,0 +1,30 @@
+# Lengths without a unit of their own are in mm.
+name = "Intel NUC 12 Pro board NUC12WSBi7 (i7-1260P)"
+type = "computer"
+version = 1
+model = "models/components/electrics/computers/intel-nuc-12-pro-nuc12wsbi7.glb"
+material = "plastic"
+gaps = ["Price", "Weight with cooler, memory and disk"]
+source = [
+    "NUC12WS Technical Product Specification 1.6, dlcdnets.asus.com",
+]
+
+mass = { value = 250, unit = "g", trust = "estimate", note = "with cooler, memory and disk: it fits the 1.5 kg that the makers of the drone say" }
+size = { value = [101.6, 104.1, 27.07], unit = "mm", trust = "maker" }
+draws = { value = 28, unit = "W", trust = "maker", note = "of its processor" }
+holes = { value = [95, 90.55], unit = "mm", trust = "maker" }
+
+[solid]
+box = [101.6, 104.1, 27.07]
+at = [0, 0, 3.5]
+
+[[hit]]
+box = [101.6, 104.1, 27.07]
+at = [0, 0, 3.5]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "Core i7-1260P, 12 cores, 28 W (maker claim)"
+"memory" = "two DDR4 slots, up to 64 GB (maker claim)"
+"heights" = "15.46 mm of cooler above the board, 10.05 mm of sockets below (maker claim)"
+"input" = "12 to 20 V, 10 A at most (maker claim)"

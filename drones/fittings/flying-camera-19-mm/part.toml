@@ -1,0 +1,12 @@
+# Lengths without a unit of their own are in mm.
+name = "Flying camera 19 mm"
+type = "fitting"
+version = 1
+model = "models/components/drones/fittings/flying-camera-19-mm.glb"
+material = "plastic"
+source = []
+
+mass = { value = 9, unit = "g", trust = "estimate" }
+
+[solid]
+box = [22, 19, 19]

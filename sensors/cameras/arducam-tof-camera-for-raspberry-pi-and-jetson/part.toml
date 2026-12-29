@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+name = "Arducam ToF camera for Raspberry Pi and Jetson (240x180)"
+type = "camera"
+version = 1
+price = "50 MSRP"
+gaps = ["weight", "delay", "range in sunlight", "needs a companion computer", "independent measurement"]
+source = [
+    "https://docs.arducam.com/Raspberry-Pi-Camera/Tof-camera/TOF-Camera/",
+    "https://www.arducam.com/time-of-flight-camera-raspberry-pi/",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"resolution" = "240 x 180 (maker claim)"
+"depth update rate" = "30 Hz on Pi 4 and CM4; about 15 Hz on Pi Zero 2 W; about 10 Hz on Pi 3B (maker claim)"
+"range" = "4 m (far mode), 2 m (near mode) (maker claim)"
+"accuracy, far mode" = "±2 cm (maker claim)"
+"field of view" = "70° diagonal (maker claim)"
+"wavelength" = "940 nm (maker claim)"
+"interface" = "MIPI CSI-2, 2 lane (maker claim)"
+"power" = "3.5 W; the Pi supply must be at least 5 V, 4 A (maker claim)"
+"size" = "38 x 38 mm board (maker claim)"

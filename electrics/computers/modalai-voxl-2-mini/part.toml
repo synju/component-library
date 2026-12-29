@@ -1,0 +1,26 @@
+# Lengths without a unit of their own are in mm.
+name = "ModalAI VOXL 2 Mini (Qualcomm QRB5165), companion and flight controller on one board"
+type = "computer"
+version = 1
+price = "unknown (the shop page refused automated requests)"
+gaps = ["price (it can belong in the high range)", "independent power measurement", "delay between the Linux side and the DSP"]
+source = [
+    "https://docs.modalai.com/voxl2-mini-feature-matrix/",
+    "https://docs.modalai.com/voxl2-mini-onboard-sensors/",
+    "https://docs.modalai.com/voxl2-mini-power/",
+    "https://docs.modalai.com/voxl2-mini-external-flight-controller/",
+    "https://cdn.shopify.com/s/files/1/0101/1977/4259/files/VOXL_2_Mini_Product_Brief_Final_4_24_23.pdf",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "QRB5165, 8 cores, up to 3.091 GHz (maker claim)"
+"compute" = "15 TOPS NPU plus Adreno 650 GPU (maker claim)"
+"RAM" = "8 GB LPDDR5, 128 GB flash (maker claim)"
+"weight" = "11 g (maker claim)"
+"power" = "0.5 to 8 W (maker claim)"
+"size" = "42 x 42 mm, 30.5 x 30.5 mm mount (maker claim)"
+"input voltage" = "3.8 V regulated, from the VOXL Mini ESC or a specific power module (maker claim)"
+"onboard flight controller" = "PX4 or ArduPilot on the sensors DSP (maker claim)"
+"onboard sensors" = "2x ICM-42688-P, 1x ICP-10100 barometer (maker claim)"

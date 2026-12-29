@@ -1,0 +1,17 @@
+type = "power module"
+name = "Power module"
+help = "Powers the boards from the battery."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+help = "Length, width and height."

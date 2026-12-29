@@ -1,0 +1,41 @@
+# Lengths without a unit of their own are in mm.
+# Its model and shape are as it is mounted here, because a design cannot turn a part: faces down, with its capacitor beside it.
+name = "T-Motor F60A mini 4in1 (3-8S, BLHeli_32, 20x20)"
+type = "speed controller"
+version = 1
+model = "models/components/electrics/controllers/drone/t-motor-f60a-mini-4in1.glb"
+material = "plastic"
+gaps = ["Price", "Height", "Whether its weight is with the capacitor"]
+source = [
+    "https://www.getfpv.com/t-motor-mini-f60a-3-8s-blheli-32-4in1-esc-20x20.html",
+    "racedayquads.com",
+    "pyrodrone.com",
+]
+
+mass = { value = 14, unit = "g", trust = "shop" }
+size = { value = [47, 36, 6], unit = "mm", trust = "shop", note = "its height is an estimate" }
+most_amps = { value = 60, unit = "A", trust = "shop", note = "per motor, all the time. 70 A in bursts" }
+idle = { value = 0.055, trust = "estimate", note = "least throttle, so that propellers keep turning; as for the other controllers in here" }
+delay = { value = 0.002, unit = "s", trust = "estimate", note = "from the order to the motor; as for the other controllers in here" }
+holes = { value = 20, unit = "mm", trust = "shop" }
+least_cells = { value = 3, trust = "shop" }
+most_cells = { value = 8, trust = "shop" }
+
+[solid]
+box = [47, 36, 6]
+at = [0, 0, -1.4]
+
+[[hit]]
+box = [47, 36, 6]
+at = [0, 0, -1.4]
+
+# The capacitor.
+[[hit]]
+box = [10, 20, 10]
+at = [31.8, 0, 0]
+
+# As the maker, shop or bench wrote it.
+[published]
+"firmware" = "BLHeli_32, 16 to 96 kHz, reports back (shop claim)"
+"burst current per motor" = "70 A (shop claim)"
+"supplied" = "35 V 470 uF capacitor, XT60 plug, cable to the flight controller (shop claim)"

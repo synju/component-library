@@ -1,0 +1,29 @@
+# Lengths without a unit of their own are in mm.
+name = "NVIDIA Jetson Orin NX 16GB module, on a small carrier such as the WeAct N006"
+type = "computer"
+version = 1
+price = "Module: unknown today. WeAct N006 carrier: $110.50 plus shipping (June 2026)"
+gaps = ["current module price", "module size from an opened page", "weight of cooler and SSD", "independent power measurement"]
+source = [
+    "https://developer.nvidia.com/blog/boost-edge-ai-performance-with-the-new-nvidia-jetson-orin-nx-16gb",
+    "https://forums.developer.nvidia.com/t/jetson-orin-nx-dry-weight/232621",
+    "https://download.asrock.com/IPC/Download/e-catalog/NVIDIA%20Jetson%20Orin%20NX_Nano.pdf",
+    "https://en.wikipedia.org/wiki/Nvidia_Jetson",
+    "https://www.cnx-software.com/2026/06/30/weact-n006-a-compact-nvidia-jetson-orin-nx-carrier-board-designed-for-robots-and-uavs/",
+    "https://www.cnx-software.com/2024/06/25/ndaa-compliant-nvidia-jetson-orin-nx-and-nano-bundles-target-drones/",
+    "https://arxiv.org/html/2601.15222v1",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "up to 8x Cortex-A78AE (shop claim)"
+"compute" = "up to 157 sparse / 78 dense INT8 TOPS in Super Mode; 100 TOPS at launch (maker claim)"
+"RAM" = "16 GB (maker claim)"
+"module weight" = "28 g (NVIDIA staff on the NVIDIA forum) (maker claim)"
+"carrier weight" = "57.8 g (maker claim)"
+"module plus carrier weight" = "85.8 g without cooler or SSD (calculated)"
+"power" = "10 to 25 W at launch (NVIDIA); a 40 W mode is also listed (Wikipedia) (maker claim)"
+"carrier input voltage" = "16 to 28 V, 6S supported (maker claim)"
+"carrier size" = "90 x 60 mm (maker claim)"
+"bench row 01" = "ARK Jetson bundle with ARKV6X flight controller, SSD and heatsink: 107 to 172 g depending on options (maker figure)"

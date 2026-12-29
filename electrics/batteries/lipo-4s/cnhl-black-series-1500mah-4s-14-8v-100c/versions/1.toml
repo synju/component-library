@@ -1,0 +1,34 @@
+# Version 1: never changed again.
+type = "battery"
+material = "plastic"
+
+[numbers.amp_hours]
+value = 1.53
+unit = "Ah"
+
+[numbers.cell_ohms]
+value = 0.005
+unit = "ohm"
+
+[numbers.cell_volts]
+value = [3.33, 3.674, 3.717, 3.754, 3.785, 3.821, 3.872, 3.936, 4.016, 4.1, 4.2]
+unit = "V"
+
+[numbers.cells]
+value = 4.0
+
+[numbers.mass]
+value = 183.0
+unit = "g"
+
+[numbers.size]
+value = [73.5, 35.0, 34.0]
+unit = "mm"
+
+[solid]
+box = [73.5, 35.0, 34.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [75.5, 37.0, 36.0]
+at = [0.0, 0.0, 0.0]

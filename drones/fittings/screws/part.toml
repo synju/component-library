@@ -1,0 +1,11 @@
+# Lengths without a unit of their own are in mm.
+name = "Screws, solder and wires"
+type = "fitting"
+version = 1
+material = "aluminium"
+source = []
+
+mass = { value = 14, unit = "g", trust = "estimate" }
+
+[solid]
+rod = [40, 10]

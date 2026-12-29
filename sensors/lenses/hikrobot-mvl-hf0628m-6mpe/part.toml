@@ -1,0 +1,32 @@
+# Lengths without a unit of their own are in mm.
+# Its middle is where it is screwed to the camera. It looks ahead.
+name = "Hikrobot MVL-HF0628M-6MPE (6 mm, F2.8)"
+type = "lens"
+version = 1
+model = "models/components/sensors/lenses/hikrobot-mvl-hf0628m-6mpe.glb"
+material = "aluminium"
+gaps = ["Price"]
+source = [
+    "https://www.maxxvision.com/downloads/Objektive/Entozentrisch/Hikrobot/OE_Hikrobot_MVL-HF0628M-6MPE.pdf",
+    "https://github.com/xuankuzcr/LIV_handhold",
+]
+
+mass = { value = 65.8, unit = "g", trust = "maker" }
+size = { value = [32.5, 39, 39], unit = "mm", trust = "maker" }
+focal = { value = 6, unit = "mm", trust = "maker" }
+opening = { value = [2.8, 16], trust = "maker", note = "F2.8 to F16" }
+bends = { value = 0.103, unit = "%", trust = "maker" }
+nearest = { value = 0.1, unit = "m", trust = "maker", note = "sharp from here on" }
+sees = { value = [52.7, 43.2], unit = "deg", trust = "independent", note = "across and high, on the Hikrobot MV-CA013-21UC: from the calibration file of FAST-LIVO2, 1293.6 pixels focal length" }
+
+[solid]
+box = [32.5, 39, 39]
+at = [16.25, 0, 0]
+
+[[hit]]
+hull = [[0, 19.5, 0], [0, 16.89, 9.75], [0, 9.75, 16.89], [0, 0, 19.5], [0, -9.75, 16.89], [0, -16.89, 9.75], [0, -19.5, 0], [0, -16.89, -9.75], [0, -9.75, -16.89], [0, 0, -19.5], [0, 9.75, -16.89], [0, 16.89, -9.75], [32.5, 19.5, 0], [32.5, 16.89, 9.75], [32.5, 9.75, 16.89], [32.5, 0, 19.5], [32.5, -9.75, 16.89], [32.5, -16.89, 9.75], [32.5, -19.5, 0], [32.5, -16.89, -9.75], [32.5, -9.75, -16.89], [32.5, 0, -19.5], [32.5, 9.75, -16.89], [32.5, 16.89, -9.75]]
+
+# As the maker, shop or bench wrote it.
+[published]
+"for" = "1/1.8 inch, C-mount, 17.526 mm (maker claim)"
+"front thread" = "M37.5 x 0.5 (maker claim)"

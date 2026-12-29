@@ -1,0 +1,26 @@
+# Lengths without a unit of their own are in mm.
+name = "Benewake TF-Luna"
+type = "rangefinder"
+version = 1
+price = "24.90"
+gaps = ["delay", "noise standard deviation", "independent measurement"]
+source = [
+    "https://files.waveshare.com/upload/c/c3/SJ-GU-TF-Luna_A05_Datasheet.pdf",
+    "https://www.dfrobot.com/product-1995.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"range, 90% reflectivity" = "0.2 to 8 m (indoor and 90 klux) (maker claim)"
+"range, 10% reflectivity" = "0.2 to 2.5 m (maker claim)"
+"accuracy" = "±6 cm (0.2 to 3 m); ±2% (3 to 8 m) (maker claim)"
+"resolution" = "1 cm (maker claim)"
+"update rate" = "1 to 250 Hz, default 100 Hz (maker claim)"
+"field of view" = "2° (maker claim)"
+"interface" = "UART or I2C (shop claim)"
+"supply voltage" = "3.7 to 5.2 V (maker claim)"
+"current" = "70 mA max average, 150 mA peak (maker claim)"
+"power" = "0.35 W max (maker claim)"
+"size" = "35 x 21.25 x 12.5 mm (maker claim)"
+"weight" = "less than 5 g (maker claim)"

@@ -1,0 +1,128 @@
+# Version 1: never changed again.
+type = "motor"
+material = "aluminium"
+
+[numbers.across]
+value = 33.4
+unit = "mm"
+
+[numbers.height]
+value = 20.6
+unit = "mm"
+
+[numbers.holes]
+value = 19.0
+unit = "mm"
+
+[numbers.idle_amps]
+value = 0.95
+unit = "A"
+
+[numbers.kv]
+value = 1300.0
+unit = "rpm/V"
+
+[numbers.mass]
+value = 46.6
+unit = "g"
+
+[numbers.slows_down]
+value = [0.025, 0.025]
+unit = "s"
+
+[numbers.speeds_up]
+value = [0.025, 0.025]
+unit = "s"
+
+[numbers.turning]
+value = 0.000007
+unit = "kg m2"
+
+[numbers.winding]
+value = 76.0
+unit = "mohm"
+
+[solid]
+rod = [16.7, 20.6]
+at = [0.0, 0.0, -10.3]
+
+[[hit]]
+rod = [16.7, 34.7]
+at = [0.0, 0.0, -17.35]
+
+[[bench]]
+grams = 353.46
+rpm = 8192.0
+throttle = 0.3
+volts = 24.24
+watts = 51.97
+
+[[bench]]
+grams = 478.74
+rpm = 9342.0
+throttle = 0.35
+volts = 24.22
+watts = 80.15
+
+[[bench]]
+grams = 596.38
+rpm = 10488.0
+throttle = 0.4
+volts = 24.19
+watts = 110.13
+
+[[bench]]
+grams = 758.3
+rpm = 11716.0
+throttle = 0.45
+volts = 24.15
+watts = 162.08
+
+[[bench]]
+grams = 947.57
+rpm = 12801.0
+throttle = 0.5
+volts = 24.1
+watts = 212.9
+
+[[bench]]
+grams = 1131.8
+rpm = 13891.0
+throttle = 0.55
+volts = 24.06
+watts = 271.71
+
+[[bench]]
+grams = 1290.19
+rpm = 14807.0
+throttle = 0.6
+volts = 24.01
+watts = 342.61
+
+[[bench]]
+grams = 1585.74
+rpm = 16402.0
+throttle = 0.7
+volts = 23.9
+watts = 493.17
+
+[[bench]]
+grams = 1865.32
+rpm = 17739.0
+throttle = 0.8
+volts = 23.78
+watts = 659.4
+
+[[bench]]
+grams = 2210.2
+rpm = 18865.0
+throttle = 0.9
+volts = 23.63
+watts = 867.82
+
+[[bench]]
+grams = 2360.61
+rpm = 19617.0
+throttle = 1.0
+volts = 23.48
+watts = 1059.16

@@ -1,0 +1,20 @@
+# Version 1: never changed again.
+type = "gps"
+material = "plastic"
+senses = ["gps", "compass"]
+
+[numbers.mass]
+value = 14.0
+unit = "g"
+
+[numbers.size]
+value = [26.0, 32.0, 9.0]
+unit = "mm"
+
+[solid]
+box = [26.0, 32.0, 9.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [28.0, 34.0, 11.0]
+at = [0.0, 0.0, 0.0]

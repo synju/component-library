@@ -1,0 +1,11 @@
+# Version 1: never changed again.
+type = "fitting"
+material = "aluminium"
+
+[numbers.mass]
+value = 14.0
+unit = "g"
+
+[solid]
+rod = [40.0, 10.0]
+at = [0.0, 0.0, 0.0]

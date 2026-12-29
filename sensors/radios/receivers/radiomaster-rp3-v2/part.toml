@@ -1,0 +1,33 @@
+# Lengths without a unit of their own are in mm.
+name = "RadioMaster RP3 V2, ExpressLRS 2.4 GHz antenna diversity"
+type = "receiver"
+version = 1
+model = "models/components/sensors/radios/receivers/radiomaster-rp3-v2.glb"
+material = "plastic"
+price = "23.53 USD (readymaderc.com)"
+gaps = ["measured delay", "current draw"]
+source = [
+    "https://www.readymaderc.com/products/details/85670-radiomaster-rp3-expresslrs-2-4ghz-nano-receiver-v2",
+    "https://www.expresslrs.org/info/signal-health/",
+]
+
+mass = { value = 4.6, unit = "g", trust = "maker" }
+size = { value = [13, 22, 4], unit = "mm", trust = "maker" }
+
+[solid]
+box = [13, 22, 4]
+
+[[hit]]
+box = [15, 24, 6]
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "2.404 to 2.479 GHz (shop claim)"
+"protocol" = "ExpressLRS radio link, CRSF output (shop claim)"
+"packet rate" = "25 Hz to 500 Hz, and F1000 (shop claim)"
+"telemetry power" = "100 mW maximum (shop claim)"
+"sensitivity by mode, not by product" = "-105 dBm at 500 Hz LoRa, -108 dBm at 250 Hz, -104 dBm at F500/F1000 (ExpressLRS table) (maker claim)"
+"chips" = "ESP8285, SX1281, SE2431L amplifier (shop claim)"
+"supply" = "5 V (shop claim)"
+"weight" = "4.6 g with two antennas (shop claim)"
+"size" = "22 x 13 x 4 mm (shop claim)"

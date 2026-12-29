@@ -1,0 +1,94 @@
+# Lengths without a unit of their own are in mm.
+name = "T-Motor / T-Hobby Pacer P2207 V2 1950KV (6S)"
+type = "motor"
+version = 1
+model = "models/components/electrics/motors/drone/t-motor-pacer-p2207-v2-1950kv.glb"
+material = "aluminium"
+price = "$21.90 (ligpower.com)"
+gaps = ["bench rows below 50% throttle", "torque", "independent measurement", "magnet grade", "table is uneven: thrust jumps between some 5% steps while RPM rises smoothly"]
+source = [
+    "https://www.ligpower.com/product/p2207-v2-kv1950-fpv-motor.html",
+    "https://www.ligpower.com/images/202408/121723450284719241.jpg",
+]
+
+mass = { value = 33.7, unit = "g", trust = "maker", note = "with wires" }
+across = { value = 28.1, unit = "mm", trust = "maker" }
+height = { value = 17.5, unit = "mm", trust = "maker", note = "without the shaft" }
+kv = { value = 1950, unit = "rpm/V", trust = "maker" }
+idle_amps = { value = 1.1, unit = "A", trust = "maker", note = "without a load" }
+winding = { value = 56.5, unit = "mohm", trust = "maker", note = "of the wire" }
+turning = { value = 2e-06, unit = "kg m2", trust = "estimate", note = "the half that turns" }
+speeds_up = { value = [0.03, 0.07], unit = "s", trust = "estimate", note = "two thirds of the way takes from this to this, after RAPTOR, arXiv 2509.11481" }
+slows_down = { value = [0.04, 0.12], unit = "s", trust = "estimate", note = "as speeds_up" }
+holes = { value = 16, unit = "mm", trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+rod = [14.05, 17.5]
+at = [0, 0, 8.75]
+
+[[hit]]
+rod = [15.05, 17.5]
+at = [0, 0, 8.75]
+
+[[bench]]
+throttle = 0.5
+volts = 23.75
+grams = 672.86
+rpm = 19608
+watts = 196.98
+
+[[bench]]
+throttle = 0.6
+volts = 23.54
+grams = 812.27
+rpm = 22565
+watts = 286.05
+
+[[bench]]
+throttle = 0.75
+volts = 23.2
+grams = 1116.83
+rpm = 26264
+watts = 457.98
+
+[[bench]]
+throttle = 0.9
+volts = 22.74
+grams = 1290.41
+rpm = 28765
+watts = 686.25
+
+[[bench]]
+throttle = 1
+volts = 22.34
+grams = 1544.04
+rpm = 29506
+watts = 787.74
+celsius = 89          # its surface after a minute
+air = 8
+
+# As the maker, shop or bench wrote it.
+[published]
+"kv" = "1950 RPM/V (maker claim)"
+"stator size" = "2207 (from the model name) (maker claim)"
+"weight with wire" = "33.7 g (150 mm 20 AWG) (maker claim)"
+"weight without wire" = "30.4 g (maker claim)"
+"configuration" = "12N14P (14 magnets, 7 pole pairs) (maker claim)"
+"internal resistance" = "56.5 mOhm (maker claim)"
+"no-load current" = "1.1 A at 10 V (maker claim)"
+"max current" = "39.3 A (60 s) (maker claim)"
+"max power" = "878 W (60 s) (maker claim)"
+"rated cells" = "6S (maker claim)"
+"shaft" = "4 mm shaft, M5 prop thread (maker claim)"
+"motor size" = "28.1 x 31 mm (maker claim)"
+"mount" = "4 x M3 on a 16 mm circle (maker claim)"
+"surface temperature after 1 min at 100 %" = "84 C with T5143S, 89 C with T5146 (ambient 8 C) (maker claim)"
+"bench row 01" = "T5146 | 50% | 23.75 V | 672.86 g | 8.3 A | 19608 RPM | 196.98 W"
+"bench row 02" = "T5146 | 60% | 23.54 V | 812.27 g | 12.15 A | 22565 RPM | 286.05 W"
+"bench row 03" = "T5146 | 75% | 23.2 V | 1116.83 g | 19.74 A | 26264 RPM | 457.98 W"
+"bench row 04" = "T5146 | 90% | 22.74 V | 1290.41 g | 30.18 A | 28765 RPM | 686.25 W"
+"bench row 05" = "T5146 | 100% | 22.34 V | 1544.04 g | 35.26 A | 29506 RPM | 787.74 W | 89 C surface after 1 min"
+"bench row 06" = "T5143S | 50% | 23.75 V | 578.71 g | 7.9 A | 20113 RPM | 187.67 W"
+"bench row 07" = "T5143S | 75% | 23.49 V | 938.57 g | 17.64 A | 27051 RPM | 414.51 W"
+"bench row 08" = "T5143S | 100% | 23.1 V | 1378.61 g | 32.73 A | 31291 RPM | 755.89 W | 84 C surface after 1 min"

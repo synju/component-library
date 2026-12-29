@@ -1,0 +1,85 @@
+# Lengths without a unit of their own are in mm.
+name = "T-Motor / T-Hobby F60 PRO V 2207.5 1950KV (6S)"
+type = "motor"
+version = 1
+model = "models/components/electrics/motors/drone/t-motor-f60-pro-v-2207-5-1950kv.glb"
+material = "aluminium"
+price = "$26.90 (ligpower.com and mepsking.shop sale price, $33.90 list)"
+gaps = ["internal resistance is not published on the pages opened; measure it on the real motor", "motor temperature", "torque", "independent measurement", "magnet grade"]
+source = [
+    "https://www.ligpower.com/product/f60prov-kv1950-fpv-motor.html",
+    "https://www.ligpower.com/images/202408/091723173324612957.jpg",
+    "https://www.mepsking.shop/thobby-f60pro-v-22075-brushless-racing-motor-for-5-inch-fpv-drones.html",
+]
+
+mass = { value = 33.9, unit = "g", trust = "maker", note = "with wires" }
+across = { value = 26.8, unit = "mm", trust = "maker" }
+height = { value = 18.2, unit = "mm", trust = "maker", note = "without the shaft" }
+kv = { value = 1950, unit = "rpm/V", trust = "maker" }
+idle_amps = { value = 1.1, unit = "A", trust = "maker", note = "without a load" }
+winding = { value = 60, unit = "mohm", trust = "estimate", note = "of the wire: between those of the Pacer and the MEPS, which turn as fast" }
+turning = { value = 2e-06, unit = "kg m2", trust = "estimate", note = "the half that turns" }
+speeds_up = { value = [0.03, 0.07], unit = "s", trust = "estimate", note = "two thirds of the way takes from this to this, after RAPTOR, arXiv 2509.11481" }
+slows_down = { value = [0.04, 0.12], unit = "s", trust = "estimate", note = "as speeds_up" }
+holes = { value = 16, unit = "mm", trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+rod = [13.4, 18.2]
+at = [0, 0, 9.1]
+
+[[hit]]
+rod = [14.4, 18.2]
+at = [0, 0, 9.1]
+
+[[bench]]
+throttle = 0.4
+volts = 25.2
+grams = 639.2
+rpm = 19262
+watts = 214.1
+
+[[bench]]
+throttle = 0.6
+volts = 25.1
+grams = 981
+rpm = 23495
+watts = 404.4
+
+[[bench]]
+throttle = 0.8
+volts = 24.9
+grams = 1530.8
+rpm = 28763
+watts = 703
+
+[[bench]]
+throttle = 1
+volts = 24.7
+grams = 1958.3
+rpm = 33163
+watts = 1158.9
+
+# As the maker, shop or bench wrote it.
+[published]
+"kv" = "1950 RPM/V (maker claim)"
+"stator size" = "2207.5 (shop claim)"
+"weight with wire" = "33.9 g (150 mm 20 AWG) (maker claim)"
+"configuration" = "12N14P (14 magnets, 7 pole pairs) (maker claim)"
+"no-load current" = "1.1 A at 10 V (maker claim)"
+"max current" = "49.3 A (10 s) (maker claim)"
+"max power" = "1216 W (10 s) (maker claim)"
+"rated voltage" = "25.2 V (6S full charge) (maker claim)"
+"shaft" = "4 mm shaft, M5 prop thread; titanium alloy (shop text) (maker claim)"
+"motor size" = "26.8 x 31.7 mm (maker claim)"
+"mount" = "16 mm hole spacing, 4 x M3 (maker claim)"
+"bench row 01" = "T5147-3 | 20% | 25.2 V | 257.8 g | 2.6 A | 11979 RPM | 65.9 W"
+"bench row 02" = "T5147-3 | 40% | 25.2 V | 635.8 g | 8.6 A | 18222 RPM | 215.4 W"
+"bench row 03" = "T5147-3 | 60% | 25.1 V | 996.7 g | 17.6 A | 22540 RPM | 441.3 W"
+"bench row 04" = "T5147-3 | 80% | 24.9 V | 1559.5 g | 30.5 A | 27582 RPM | 758.4 W"
+"bench row 05" = "T5147-3 | 100% | 24.7 V | 1990.4 g | 49.3 A | 31401 RPM | 1215.8 W"
+"bench row 06" = "GF 51466-3 | 20% | 25.2 V | 254.8 g | 2.4 A | 12682 RPM | 60.6 W"
+"bench row 07" = "GF 51466-3 | 40% | 25.2 V | 639.2 g | 8.5 A | 19262 RPM | 214.1 W"
+"bench row 08" = "GF 51466-3 | 60% | 25.1 V | 981.0 g | 16.1 A | 23495 RPM | 404.4 W"
+"bench row 09" = "GF 51466-3 | 80% | 24.9 V | 1530.8 g | 28.2 A | 28763 RPM | 703.0 W"
+"bench row 10" = "GF 51466-3 | 100% | 24.7 V | 1958.3 g | 46.9 A | 33163 RPM | 1158.9 W"

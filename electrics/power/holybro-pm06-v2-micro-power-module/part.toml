@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro PM06 V2 micro power module (integrated power distribution)"
+type = "power module"
+version = 1
+price = "unknown"
+gaps = ["accuracy", "price"]
+source = [
+    "https://docs.px4.io/main/en/power_module/holybro_pm06_pixhawk4mini_power_module.html",
+    "https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup.md",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"input" = "2S to 10S standard, 2S to 14S for the 14S version (maker claim)"
+"current rating" = "120 A continuous (PCB) (maker claim)"
+"regulator output" = "5.1 to 5.3 V, 3 A maximum (maker claim)"
+"interface" = "analog (maker claim)"
+"scale" = "voltage divider 18.182, 36.364 A per volt (maker claim)"
+"full-scale current" = "120 A at 3.3 V (36.364 x 3.3) (calculated)"
+"mounting" = "30.5 x 30.5 mm (maker claim)"
+"weight" = "24 g (maker claim)"
+"size" = "35 x 35 x 5 mm (maker claim)"

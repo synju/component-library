@@ -1,0 +1,24 @@
+# Lengths without a unit of their own are in mm.
+name = "Matek I2C-INA-BM (digital current and voltage sensor, no regulator)"
+type = "power module"
+version = 1
+price = "unknown"
+gaps = ["price", "independent accuracy test"]
+source = [
+    "https://www.mateksys.com/?portfolio=i2c-ina-bm",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"voltage range" = "0 to 85 V (maker claim)"
+"current rating" = "150 A continuous, 204.8 A burst (maker claim)"
+"current sense range" = "0 to 204.8 A (maker claim)"
+"voltage accuracy" = "+/- 0.1% (maker claim)"
+"current accuracy" = "+/- 2% (maker claim)"
+"path resistance" = "200 micro-ohm typical (maker claim)"
+"heat loss at 150 A" = "4.5 W (150 squared x 0.0002) (calculated)"
+"interface" = "I2C, INA228/INA238. Maker says it works with ArduPilot firmware only (maker claim)"
+"board supply" = "4 to 9 V, 1 mA (maker claim)"
+"weight" = "4 g (maker claim)"
+"size" = "27 x 20 x 6 mm (maker claim)"

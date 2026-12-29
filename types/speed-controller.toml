@@ -1,0 +1,60 @@
+type = "speed controller"
+name = "Speed controller"
+help = "Drives the motors from the battery."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+need = true
+help = "Length, width and height."
+
+[[field]]
+key = "most_amps"
+name = "Maximum current"
+takes = "number"
+unit = "A"
+need = true
+help = "Per motor."
+
+[[field]]
+key = "idle"
+name = "Minimum throttle"
+takes = "number"
+need = true
+help = "Keeps the motors turning. 0 to 1."
+
+[[field]]
+key = "delay"
+name = "Delay"
+takes = "number"
+unit = "s"
+need = true
+help = "From command to motor."
+
+[[field]]
+key = "holes"
+name = "Holes"
+takes = "number"
+unit = "mm"
+help = "Distance between hole centres."
+
+[[field]]
+key = "least_cells"
+name = "Minimum cells"
+takes = "number"
+help = "Battery cells in series."
+
+[[field]]
+key = "most_cells"
+name = "Maximum cells"
+takes = "number"
+help = "Battery cells in series."

@@ -1,0 +1,46 @@
+type = "battery"
+name = "Battery"
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+need = true
+help = "Length, width and height."
+
+[[field]]
+key = "cells"
+name = "Cells"
+takes = "number"
+need = true
+help = "Connected in series."
+
+[[field]]
+key = "amp_hours"
+name = "Capacity"
+takes = "number"
+unit = "Ah"
+need = true
+
+[[field]]
+key = "cell_ohms"
+name = "Cell resistance"
+takes = "number"
+unit = "ohm"
+need = true
+
+[[field]]
+key = "cell_volts"
+name = "Cell voltage"
+takes = "numbers"
+unit = "V"
+need = true
+help = "At 0, 10 ... 100 % charge: eleven numbers."

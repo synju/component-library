@@ -1,0 +1,26 @@
+# Lengths without a unit of their own are in mm.
+name = "ST VL53L5CX 8x8 zone distance sensor (Pololu 3417 carrier; SparkFun Qwiic version also sold)"
+type = "camera"
+version = 1
+price = "24.95 (Pololu); 32.50 (SparkFun)"
+gaps = ["power", "max range in bright light was not read; the test light is only 5 klux, so do not assume 4 m outdoors", "board size and weight", "delay"]
+source = [
+    "https://cdn.sparkfun.com/assets/6/e/3/0/6/vl53l5cx-datasheet.pdf",
+    "https://www.pololu.com/product/3417",
+    "https://www.pololu.com/product/3417/specs",
+    "https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"resolution" = "4x4 or 8x8 zones (shop claim)"
+"update rate" = "up to 60 Hz; 15 Hz across all 64 zones (shop claim)"
+"range" = "up to 4 m (maker claim)"
+"accuracy, 20 to 200 mm, 8x8 at 15 Hz" = "±15 mm (maker claim)"
+"accuracy, 201 to 4000 mm, dark" = "±4 to ±5% (maker claim)"
+"accuracy, 201 to 4000 mm, 5 klux" = "7 to 11% (maker claim)"
+"field of view" = "63° diagonal, square (maker claim)"
+"interface" = "I2C, up to 1 Mbit/s (maker claim)"
+"supply voltage" = "2.5 to 5.5 V (Pololu carrier) (shop claim)"
+"bench row 01" = "Datasheet Table 19: accuracy figures are 2.7 sigma (99.3% of measurements); 5 klux daylight equivalent for the ambient column"

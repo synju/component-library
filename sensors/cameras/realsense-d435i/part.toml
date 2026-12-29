@@ -1,0 +1,37 @@
+# Lengths without a unit of their own are in mm.
+name = "RealSense D435i (active stereo depth + IMU)"
+type = "camera"
+version = 1
+model = "models/components/sensors/cameras/realsense-d435i.glb"
+material = "plastic"
+price = "399.00"
+gaps = ["delay in ms", "the measurement is on the D435, which has the same depth module class but no IMU", "interface not read on the opened lines"]
+source = [
+    "https://www.realsenseai.com/products/depth-camera-d435i/",
+    "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+    "https://arxiv.org/html/2501.07421v2",
+]
+
+mass = { value = 75, unit = "g", trust = "maker" }
+size = { value = [25, 90, 25], unit = "mm", trust = "maker" }
+
+[solid]
+box = [25, 90, 25]
+
+[[hit]]
+box = [27, 92, 27]
+
+# As the maker, shop or bench wrote it.
+[published]
+"depth resolution" = "up to 1280 x 720 (maker claim)"
+"depth update rate" = "up to 90 Hz (not at full resolution) (maker claim)"
+"shutter" = "global (maker claim)"
+"field of view (H/V)" = "87° / 58° (maker claim)"
+"ideal range" = "0.3 to 3 m (maker claim)"
+"depth error" = "±2% or less at up to 2 m; RMS noise 2% or less; temporal noise 1% or less (maker claim)"
+"depth standard deviation at 2 m (D435)" = "0.75% (measured)"
+"depth bias at 2 m (D435)" = "1.87% (measured)"
+"power, max operating mode" = "about 3.4 to 3.5 W (sum of parts; IR projector is 1.62 W) (maker claim)"
+"size" = "90 x 25 x 25 mm (maker claim)"
+"weight" = "75 g ±10% (maker claim)"
+"bench row 01" = "Independent paper, plane target, 848x480 at 30 Hz: D435 std 0.75% and bias 1.87% at 2 m; D455 std 3.05% and bias 0.13% at 4 m; ZED 2 std 0.17% and bias 0.22% at 2 m; OAK-D Pro std 1.47% and bias 1.65% at 4 m"

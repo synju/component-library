@@ -1,0 +1,36 @@
+# Lengths without a unit of their own are in mm.
+# Its model and shape are as it is mounted here, because a design cannot turn a part: faces down, on its four plastic posts and screws.
+name = "NxtPX4 v2 (20x20, STM32H743)"
+type = "flight board"
+version = 1
+model = "models/components/drones/flight-boards/micoair-nxtpx4-v2.glb"
+material = "plastic"
+senses = ["gyro", "barometer", "battery"]
+gaps = ["Price", "Power that it draws alone"]
+source = [
+    "micoair.com, NxtPX4v2 manual",
+]
+
+mass = { value = 6.5, unit = "g", trust = "maker" }
+size = { value = [32, 27, 8], unit = "mm", trust = "maker" }
+draws = { value = 7.3, unit = "W", trust = "estimate", note = "with all small boards and what the power module loses: 45 W for everything on board, less the computer, scanner, camera and receiver" }
+holes = { value = 20, unit = "mm", trust = "maker" }
+least_cells = { value = 3, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [32, 27, 8]
+at = [0, 0, -2.4]
+
+[[hit]]
+box = [32, 27, 8]
+at = [0, 0, -2.4]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "STM32H743, 480 MHz (maker claim)"
+"motion sensors" = "two BMI088 (maker claim)"
+"barometer" = "SPL06 (maker claim)"
+"gives" = "5 V and 12 V, 2.5 A each (maker claim)"
+"plugs" = "USB-C, microSD, 8 motor outputs, 7 serial ports (maker claim)"
+"firmware" = "PX4"

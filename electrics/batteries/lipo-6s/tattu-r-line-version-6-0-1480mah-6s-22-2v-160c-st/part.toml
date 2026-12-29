@@ -1,0 +1,53 @@
+# Lengths without a unit of their own are in mm.
+name = "Tattu R-Line Version 6.0 1480mAh 6S 22.2V 160C ST (stick), TAA14806S16ST"
+type = "battery"
+version = 1
+model = "models/components/electrics/batteries/lipo-6s/tattu-r-line-version-6-0-1480mah-6s-22-2v-160c-st.glb"
+material = "plastic"
+price = "34.19 sale, 39.99 list (genstattu.com)"
+gaps = ["Resistance of the leads and XT60 connector"]
+source = [
+    "https://genstattu.com/tattu-r-line-version-6-0-1480mah-6s-160c-22-2v-lipo-battery-pack-with-xt60-plug",
+    "https://batt.rotorama.cz/en/battery/tattu-r-line-1480mah-6s-160c-v6-st",
+    "https://batt.rotorama.cz/en/p/methodology",
+    "https://www.rotorama.com/product/tattu-r-line-1480mah-6s-160c-st",
+    "https://blog.unmanned.tech/tattu-r-line-v6-fpv-battery-performance-review/",
+]
+
+mass = { value = 213, unit = "g", trust = "maker" }
+size = { value = [77, 37.5, 36.5], unit = "mm", trust = "maker" }
+cells = { value = 6, trust = "maker" }
+amp_hours = { value = 1.423, unit = "Ah", trust = "independent" }
+cell_ohms = { value = 0.00483, unit = "ohm", trust = "independent" }
+cell_volts = { value = [3.4, 3.676, 3.724, 3.753, 3.778, 3.812, 3.859, 3.925, 4.004, 4.098, 4.2], unit = "V", trust = "independent", note = "with 0, 10 ... 100 % left, at a small current" }
+
+[solid]
+box = [77, 37.5, 36.5]
+
+[[hit]]
+box = [79, 39.5, 38.5]
+
+# As the maker, shop or bench wrote it.
+[published]
+"cells" = "6S1P LiPo, 22.2 V nominal, semi-solid electrolyte (maker claim)"
+"capacity_claimed" = "1480 mAh (maker claim)"
+"capacity_measured" = "1423 mAh at 1C (96.1 % of label), Rotorama bench (measured)"
+"capacity_measured_second_source" = "1485 mAh at 15C constant power, 24 C ambient with a fan (video test reported by unmanned.tech; 1480 V6, shape not stated) (measured)"
+"energy" = "32.9 Wh at 1C (measured)"
+"c_rate_claimed" = "160C (maker claim)"
+"continuous_current" = "60 A (40.3C). Definition: +35 K heating over a full discharge in still air. (measured)"
+"peak_current" = "168 A (113.6C). Definition: weakest cell stays at or above 3.30 V. (measured)"
+"internal_resistance_cell_average" = "4.83 mOhm (3 s pulse, 50 % charge, from the balance connector) (measured)"
+"internal_resistance_worst_cell" = "5.01 mOhm (measured)"
+"internal_resistance_pack" = "29.0 mOhm for 6 cells (6 x 4.83), no leads or connector (calculated)"
+"weight" = "213 g with leads and connector (Rotorama); 222 g in the second test (measured)"
+"weight_maker" = "212 g +/- 5 g (maker claim)"
+"size" = "77 x 37.5 x 36.5 mm (+/- 5 mm) (maker claim)"
+"size_measured" = "about 78 x 38 x 37 mm (measured)"
+"connector" = "XT60, balance JST-XHR-7P, 12 AWG leads, 45 mm long (maker claim)"
+"cell_temperature" = "49 C at the end of a 15C discharge, 24 C ambient with a fan (measured)"
+"bench row 01" = "Rotorama bench, average V per cell at 90/80/70/60/50/40/30/20/10 % of delivered charge left in each run"
+"bench row 02" = "1.49 A: 4.098 4.004 3.925 3.859 3.812 3.778 3.753 3.724 3.676, end 3.399 V at 1419 mAh"
+"bench row 03" = "22.07 A: 3.956 3.862 3.793 3.739 3.697 3.664 3.643 3.618 3.575, end 3.152 V at 1447 mAh"
+"bench row 04" = "44.27 A: 3.829 3.752 3.692 3.645 3.608 3.581 3.560 3.533 3.491, end 2.961 V at 1448 mAh"
+"bench row 05" = "67.72 A: 3.695 3.643 3.594 3.556 3.526 3.502 3.480 3.454 3.410, end 2.911 V at 1445 mAh"

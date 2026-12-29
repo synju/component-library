@@ -1,0 +1,34 @@
+# Version 1: never changed again.
+type = "flight board"
+material = "plastic"
+senses = ["gyro", "barometer", "battery"]
+
+[numbers.draws]
+value = 5.0
+unit = "W"
+
+[numbers.holes]
+value = 30.5
+unit = "mm"
+
+[numbers.least_cells]
+value = 3.0
+
+[numbers.mass]
+value = 8.1
+unit = "g"
+
+[numbers.most_cells]
+value = 6.0
+
+[numbers.size]
+value = [39.0, 39.0, 4.9]
+unit = "mm"
+
+[solid]
+box = [39.0, 39.0, 4.9]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [41.0, 41.0, 6.9]
+at = [0.0, 0.0, 0.0]

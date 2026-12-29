@@ -1,0 +1,21 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro PM02D (digital, INA228, XT60)"
+type = "power module"
+version = 1
+price = "unknown"
+gaps = ["size", "price"]
+source = [
+    "https://docs.px4.io/main/en/power_module/holybro_pm02d",
+    "https://docs.holybro.com/power-module-and-pdb/power-module/digital-power-module-pm-setup.md",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"input" = "36 V maximum, up to 6S (maker claim)"
+"current rating" = "60 A rated, 120 A for less than 60 s (maker claim)"
+"current sense range" = "164 A (maker claim)"
+"regulator output" = "5.2 V, 3 A maximum (maker claim)"
+"interface" = "I2C, TI INA228. Not for flight controllers that need an analog module (maker claim)"
+"accuracy with default values" = "within 5% (maker claim)"
+"weight" = "20 g (maker claim)"

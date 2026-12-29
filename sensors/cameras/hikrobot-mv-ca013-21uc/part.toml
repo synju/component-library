@@ -1,0 +1,31 @@
+# Lengths without a unit of their own are in mm.
+name = "Hikrobot MV-CA013-21UC (USB 3, colour)"
+type = "camera"
+version = 1
+model = "models/components/sensors/cameras/hikrobot-mv-ca013-21uc.glb"
+material = "aluminium"
+gaps = ["Price"]
+source = [
+    "https://www.maxxvision.com/downloads/Cameras/USB30/Hikrobot/Hikrobot_MV-CA013-21UMUC.pdf",
+]
+
+mass = { value = 56, unit = "g", trust = "maker", note = "without a lens" }
+size = { value = [30, 29, 29], unit = "mm", trust = "maker" }
+draws = { value = 3, unit = "W", trust = "maker" }
+pixels = { value = [1280, 1024], trust = "maker" }
+pixel = { value = 4.8, unit = "um", trust = "maker" }
+pictures = { value = 210, unit = "1/s", trust = "maker", note = "at most" }
+
+[solid]
+box = [30, 29, 29]
+
+[[hit]]
+box = [30, 29, 29]
+
+# As the maker, shop or bench wrote it.
+[published]
+"sensor" = "PYTHON 1300, 1/2 inch, colour, global shutter (maker claim)"
+"exposure" = "65 us to 10 s, gain 0 to 15 dB (maker claim)"
+"range" = "59.6 dB, at best 39.8 dB over its noise (maker claim)"
+"mount" = "C-mount (maker claim)"
+"screw holes" = "3 x M3 and 4 x M2, 3 mm deep (maker claim)"

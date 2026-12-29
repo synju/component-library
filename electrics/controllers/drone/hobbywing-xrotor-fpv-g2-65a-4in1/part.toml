@@ -1,0 +1,50 @@
+# Lengths without a unit of their own are in mm.
+name = "Hobbywing XRotor FPV G2 65A 4in1 (AM32 version, target AM32_XROTOR65_F421, part 30902064)"
+type = "speed controller"
+version = 1
+model = "models/components/electrics/controllers/drone/hobbywing-xrotor-fpv-g2-65a-4in1.glb"
+material = "plastic"
+price = "89.99 USD (Team BlackSheep)"
+gaps = ["Betaflight current sensor scale", "peak current duration", "MOSFET on-resistance and efficiency", "independent measurements"]
+source = [
+    "https://hobbywing.com/en/products/xrotor-fpv-g2-65a-4in1-esc268",
+    "https://hobbywing.com/en/uploads/file/20250324/715cf619a357b18a11761e3bb13e4f6d.pdf",
+    "https://team-blacksheep.com/products/product:7010",
+    "https://oscarliang.com/hobbywing-xrotor-g2-4in1-esc-45a-65a",
+    "https://raw.githubusercontent.com/am32-firmware/AM32/main/Inc/targets.h",
+    "https://raw.githubusercontent.com/am32-firmware/AM32/main/README.md",
+]
+
+mass = { value = 15, unit = "g", trust = "maker" }
+size = { value = [42, 52, 6.6], unit = "mm", trust = "maker" }
+most_amps = { value = 65, unit = "A", trust = "maker", note = "per motor, all the time" }
+idle = { value = 0.055, trust = "estimate", note = "least throttle, so that propellers keep turning; the default of Betaflight" }
+delay = { value = 0.002, unit = "s", trust = "estimate", note = "from the order to the motor" }
+holes = { value = 30.5, unit = "mm", trust = "shop" }
+least_cells = { value = 3, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [42, 52, 6.6]
+
+[[hit]]
+box = [48, 59, 8.6]
+
+# As the maker, shop or bench wrote it.
+[published]
+"continuous current per motor" = "65 A (manual). The maker's product page says 60 A (maker claim)"
+"burst current per motor" = "80 A peak, no duration given (maker claim)"
+"rated cells" = "3-6S LiPo (maker claim)"
+"firmware" = "AM32 on current units. Units reviewed in 2023 ran BLHeli_32 (maker claim)"
+"protocols" = "DShot300/600, PWM (TBS also lists DShot150/1200, OneShot, MultiShot) (maker claim)"
+"bidirectional DShot (RPM)" = "yes, as a feature of AM32; the board page does not state it (maker claim)"
+"PWM frequency" = "48-96 kHz dynamic (manual); page also gives 24-96 kHz and fixed steps of 1 kHz. TBS lists 24-128 kHz (maker claim)"
+"telemetry" = "TELEMETRY port shown in the current manual. The 2023 Oscar Liang review found no telemetry output on the 65A board, so check the revision (maker claim)"
+"current sensor" = "yes, the board lets the FC monitor current and voltage (maker claim)"
+"BEC" = "5 V, 0.6 A (maker claim)"
+"weight" = "15 g (not stated if wires are included) (maker claim)"
+"size" = "52 x 42 x 6.6 mm (maker claim)"
+"mount pattern" = "30.5 x 30.5 mm (shop claim)"
+"supplied wires and capacitor" = "12 AWG, 130 mm leads; 680 uF 35 V capacitor (seen by the reviewer in 2023) (shop claim)"
+"AM32 firmware current gain" = "20 mV/A, the AM32 default, because this target sets no value. It is not proof of the real sensor gain (calculated)"
+"dead time setting in AM32 target" = "80 (firmware units, not converted) (maker claim)"

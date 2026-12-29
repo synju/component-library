@@ -1,0 +1,29 @@
+# Lengths without a unit of their own are in mm.
+name = "Gemfan Hurricane X 51455-4 (4 blade, polycarbonate)"
+type = "propeller"
+version = 1
+price = "$1.60 (sale, was $3.99) per set at myfpvstore.com"
+gaps = ["No 6S bench rows found", "True pitch: naming and shop tables disagree", "Hub outer diameter", "No direct torque measurement", "Moment of inertia"]
+source = [
+    "https://myfpvstore.com/iul8",
+    "https://www.thingbits.in/products/gemfan-hurricane-51455-4-5-inch-quad-blade-fpv-propeller",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=282",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"diameter" = "129.75 mm (5.1 inch) (shop claim)"
+"pitch" = "3.86 inch in shop tables; the bench test calls it 4.55 (shop claim)"
+"blades" = "4 (shop claim)"
+"weight" = "5.3 g (shop claim)"
+"material" = "polycarbonate (shop claim)"
+"hub thickness / bore" = "7 mm / 5 mm (shop claim)"
+"maximum blade width" = "12.55 mm (shop claim)"
+"CT static" = "0.204 (10475 RPM), 0.223 (16717), 0.230 (21620), 0.235 (25483); rho assumed 1.20 kg/m3, D assumed 0.12954 m (calculated)"
+"CQ static, upper estimate" = "0.0228 (CP 0.143) at 25483 RPM; losses not removed (calculated)"
+"bench row 01" = "MQTB, Hypetrain Cricket 2306.6 (tested 2550 KV), about 16 V, prop 'Gemfan Hurricane 5.1x4.55x4':"
+"bench row 02" = "25%: 214 g, 3.37 A, 16.05 V, 10475 RPM, 54 W"
+"bench row 03" = "50%: 597 g, 11.99 A, 15.91 V, 16717 RPM, 191 W"
+"bench row 04" = "75%: 1027 g, 26.8 A, 15.65 V, 21620 RPM, 419 W"
+"bench row 05" = "100%: 1458 g avg max, 47.97 A, 15.28 V, 25483 RPM, 733 W"

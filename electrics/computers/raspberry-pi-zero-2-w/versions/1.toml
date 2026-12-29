@@ -1,0 +1,23 @@
+# Version 1: never changed again.
+type = "computer"
+material = "plastic"
+
+[numbers.draws]
+value = 6.0
+unit = "W"
+
+[numbers.mass]
+value = 10.0
+unit = "g"
+
+[numbers.size]
+value = [65.0, 30.0, 5.3]
+unit = "mm"
+
+[solid]
+box = [65.0, 30.0, 5.3]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [67.0, 32.0, 7.3]
+at = [0.0, 0.0, 0.0]

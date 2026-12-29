@@ -1,0 +1,52 @@
+# Lengths without a unit of their own are in mm.
+name = "SpeedyBee BLS 55A 3-6S 4-in-1 (from the F405 V4 stack, 30.5x30.5)"
+type = "speed controller"
+version = 1
+model = "models/components/electrics/controllers/drone/speedybee-bls-55a-3-6s-4-in-1.glb"
+material = "plastic"
+price = "65.99 USD for the FC and ESC stack at speedybee.com; 35.40 GBP for the ESC alone at HobbyRC"
+gaps = ["PWM frequency of the shipped BLHeli_S firmware", "temperature telemetry", "Bluejay test on the 55A board itself", "MOSFET on-resistance and efficiency", "measured weight or current", "confirmed in-stock seller"]
+source = [
+    "https://www.speedybee.com/speedybee-f405-v4-bls-55a-30x30-fc-esc-stack/",
+    "https://oscarliang.com/speedybee-f405-v4/",
+    "https://www.hobbyrc.co.uk/speedybee-bls-55a-4in1-esc",
+    "https://betaflight.com/docs/wiki/boards/current/SPEEDYBEEF405V4",
+    "https://www.rcscomponents.kiev.ua/datasheets/20240119-F405_V4_Stack_Manual_EN.pdf",
+    "https://raw.githubusercontent.com/wiki/bird-sanctuary/bluejay/Tested-Hardware.md",
+    "https://raw.githubusercontent.com/bird-sanctuary/bluejay/main/README.md",
+    "https://docs.holybro.com/esc/current-sensor-scale",
+]
+
+mass = { value = 23.5, unit = "g", trust = "maker" }
+size = { value = [44, 45.6, 8], unit = "mm", trust = "maker" }
+most_amps = { value = 55, unit = "A", trust = "maker", note = "per motor, all the time" }
+idle = { value = 0.055, trust = "estimate", note = "least throttle, so that propellers keep turning; the default of Betaflight" }
+delay = { value = 0.002, unit = "s", trust = "estimate", note = "from the order to the motor" }
+holes = { value = 30.5, unit = "mm", trust = "maker" }
+least_cells = { value = 3, trust = "maker" }
+most_cells = { value = 6, trust = "maker" }
+
+[solid]
+box = [44, 45.6, 8]
+
+[[hit]]
+box = [50, 52.6, 10]
+
+# As the maker, shop or bench wrote it.
+[published]
+"continuous current per motor" = "55 A (maker claim)"
+"burst current per motor" = "70 A for 10 s (maker claim)"
+"rated cells" = "3-6S LiPo (maker claim)"
+"firmware as shipped" = "BLHeli_S J-H-40 (maker page). HobbyRC lists JH50, so read the target from the board before you flash (maker claim)"
+"firmware option" = "Bluejay. The maker's manual for the sister BLS 60A board states Bluejay support; the 55A page itself does not (calculated)"
+"protocols as shipped" = "DShot300/600 (maker claim)"
+"bidirectional DShot (RPM)" = "needs Bluejay (calculated)"
+"PWM frequency with Bluejay" = "24, 48 or 96 kHz selectable (maker claim)"
+"ESC serial telemetry" = "not supported (maker claim)"
+"current sensor scale" = "Betaflight scale 400, offset 0 (maker claim)"
+"current sensor gain" = "25 A/V (40 mV/A), from 10000 / Betaflight scale (calculated)"
+"weight" = "23.5 g (maker claim)"
+"size" = "45.6 x 44 x 8 mm (maker claim)"
+"mount pattern" = "30.5 x 30.5 mm, 4 mm holes (maker claim)"
+"supplied capacitor" = "1000 uF low ESR; TVS diode on board (maker claim)"
+"bench row 01" = "Sister board only, not the 55A: Bluejay wiki tested-hardware entry for the SpeedyBee F405 V3 stack (BLS 50A), Bluejay 0.21.0, 4S, target J-H-50, 48 kHz PWM, bidirectional DShot300, Betaflight 4.4.2, Emax RS2205 2300KV 14 poles: RPM telemetry on all 4 motors, 0% error"

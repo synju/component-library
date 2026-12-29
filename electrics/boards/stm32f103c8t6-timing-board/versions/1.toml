@@ -1,0 +1,19 @@
+# Version 1: never changed again.
+type = "small board"
+material = "plastic"
+
+[numbers.mass]
+value = 9.0
+unit = "g"
+
+[numbers.size]
+value = [53.0, 23.0, 10.0]
+unit = "mm"
+
+[solid]
+box = [53.0, 23.0, 10.0]
+at = [0.0, 0.0, 2.6]
+
+[[hit]]
+box = [53.0, 23.0, 10.0]
+at = [0.0, 0.0, 2.6]

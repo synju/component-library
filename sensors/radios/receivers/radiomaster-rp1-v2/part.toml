@@ -1,0 +1,34 @@
+# Lengths without a unit of their own are in mm.
+name = "RadioMaster RP1 V2, ExpressLRS 2.4 GHz nano"
+type = "receiver"
+version = 1
+model = "models/components/sensors/radios/receivers/radiomaster-rp1-v2.glb"
+material = "plastic"
+price = "21.68 USD (readymaderc.com)"
+gaps = ["measured delay", "current draw", "maker page refused automated requests"]
+source = [
+    "https://www.readymaderc.com/products/details/85669-radiomaster-rp1-2-4ghz-expresslrs-elrs-nano-receiver-v2",
+    "https://amainhobbies.com/radiomaster-rp1-v2-expresslrs-elrs-2.4ghz-nano-receiver-rm-hp0157.rx-rp1-v2/p1587084",
+    "https://www.expresslrs.org/info/signal-health/",
+]
+
+mass = { value = 2.2, unit = "g", trust = "maker" }
+size = { value = [11, 13, 3], unit = "mm", trust = "maker" }
+
+[solid]
+box = [11, 13, 3]
+
+[[hit]]
+box = [13, 15, 5]
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "2.404 to 2.479 GHz (shop claim)"
+"protocol" = "ExpressLRS radio link, CRSF serial output (shop claim)"
+"packet rate" = "25 Hz to 500 Hz, and F1000 (shop claim)"
+"telemetry power" = "10 mW (shop claim)"
+"sensitivity by mode, not by product" = "-105 dBm at 500 Hz LoRa, -108 dBm at 250 Hz, -104 dBm at F500/F1000 (ExpressLRS table) (maker claim)"
+"chips" = "ESP8285; SX1281 in the table, SX1280 in the text of the same page (shop claim)"
+"supply" = "5 V (shop claim)"
+"weight" = "2.2 g with antenna (shop claim)"
+"size" = "13 x 11 x 3 mm (shop claim)"

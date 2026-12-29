@@ -1,0 +1,34 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro Micro M9N, no case, with IST8310 compass (SKU 12045)"
+type = "gps"
+version = 1
+model = "models/components/sensors/gps/holybro-micro-m9n.glb"
+material = "plastic"
+senses = ["gps", "compass"]
+price = "47.62"
+gaps = ["update rate with 4 constellations is in doubt: a search summary said the Holybro page gives 10 Hz for 4 and 25 Hz for 1; holybro.com refused automated requests, so not checked", "speed accuracy", "delay from the maker", "independent measurement"]
+source = [
+    "https://www.readymaderc.com/products/details/87358-holybro-micro-m9n-gps-without-case-ist8310",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/master/libraries/AP_GPS/AP_GPS_UBLOX.cpp",
+]
+
+mass = { value = 14, unit = "g", trust = "maker" }
+size = { value = [26, 32, 9], unit = "mm", trust = "maker" }
+
+[solid]
+box = [26, 32, 9]
+
+[[hit]]
+box = [28, 34, 11]
+
+# As the maker, shop or bench wrote it.
+[published]
+"update rate" = "up to 25 Hz (4 constellations, as this shop states) (shop claim)"
+"horizontal accuracy" = "1.5 m CEP (shop claim)"
+"compass" = "iSentek IST8310, I2C (shop claim)"
+"interface" = "UART (UBX, NMEA) + I2C, JST-GH 6 pin (shop claim)"
+"supply voltage" = "4.7 to 5.2 V (shop claim)"
+"current" = "less than 200 mA at 5 V (shop claim)"
+"antenna" = "25 x 25 x 4 mm ceramic patch (shop claim)"
+"size" = "32 x 26 x 9 mm (shop claim)"
+"weight" = "14 g (shop claim)"

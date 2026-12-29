@@ -1,0 +1,30 @@
+# Lengths without a unit of their own are in mm.
+name = "ARK Electronics ARK SAM GPS (u-blox SAM-M10Q + industrial magnetometer)"
+type = "gps"
+version = 1
+model = "models/components/sensors/gps/ark-electronics-ark-sam-gps.glb"
+material = "plastic"
+senses = ["gps", "compass"]
+price = "75.00"
+gaps = ["update rate", "position and speed accuracy", "exact interface", "total module current", "delay from the maker", "independent measurement"]
+source = [
+    "https://arkelectron.com/product/ark-sam-gps/",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/master/libraries/AP_GPS/AP_GPS_UBLOX.cpp",
+]
+
+mass = { value = 11, unit = "g", trust = "maker" }
+size = { value = [36, 36, 8], unit = "mm", trust = "maker" }
+
+[solid]
+box = [36, 36, 8]
+
+[[hit]]
+box = [38, 38, 10]
+
+# As the maker, shop or bench wrote it.
+[published]
+"receiver power" = "less than 38 mW (maker claim)"
+"constellations" = "4 at the same time (maker claim)"
+"supply voltage" = "5 V (maker claim)"
+"size" = "36 x 36 x 8 mm (maker claim)"
+"weight" = "11 g (maker claim)"

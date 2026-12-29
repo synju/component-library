@@ -1,0 +1,7 @@
+# Version 1: never changed again.
+type = "fitting"
+material = "plastic"
+
+[numbers.mass]
+value = 10.0
+unit = "g"

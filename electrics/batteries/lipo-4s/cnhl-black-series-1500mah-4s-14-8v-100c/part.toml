@@ -1,0 +1,38 @@
+# Lengths without a unit of their own are in mm.
+name = "CNHL Black Series 1500mAh 4S 14.8V 100C (SKU 1501004BK, first version, not V2.0)"
+type = "battery"
+version = 1
+model = "models/components/electrics/batteries/lipo-4s/cnhl-black-series-1500mah-4s-14-8v-100c.glb"
+material = "plastic"
+price = "20.29 sale, 28.99 list (MyFPV)"
+gaps = ["Discharge curve at high current from an independent bench", "Measured continuous and peak current", "Internal resistance with a stated pulse length and temperature. Do not compare 3.01 mOhm directly with the Rotorama 3 s pulse figures.", "Independent weight on a scale"]
+source = [
+    "https://myfpvstore.com/tpus",
+    "https://diydrones.com/forum/topics/best-4-inch-fpv-lipo-battery-cnhl-1500mah-4s-14-8v-black-vs-minis",
+]
+
+mass = { value = 183, unit = "g", trust = "maker" }
+size = { value = [73.5, 35, 34], unit = "mm", trust = "maker" }
+cells = { value = 4, trust = "maker" }
+amp_hours = { value = 1.53, unit = "Ah", trust = "independent" }
+cell_ohms = { value = 0.005, unit = "ohm", trust = "estimate", note = "the careful end of what others measured on such packs" }
+cell_volts = { value = [3.33, 3.674, 3.717, 3.754, 3.785, 3.821, 3.872, 3.936, 4.016, 4.1, 4.2], unit = "V", trust = "estimate", note = "with 0, 10 ... 100 % left, at a small current; of the 6S pack from the same series" }
+
+[solid]
+box = [73.5, 35, 34]
+
+[[hit]]
+box = [75.5, 37, 36]
+
+# As the maker, shop or bench wrote it.
+[published]
+"cells" = "4S1P LiPo, 14.8 V nominal (shop claim)"
+"capacity_claimed" = "1500 mAh (shop claim)"
+"capacity_measured" = "1530 or 1539 mAh at 1C (1.5 A) down to 3.5 V. The source gives the two values for this pack and the MiniStar and does not say which is which. (measured)"
+"c_rate_claimed" = "100C continuous, 200C burst (shop claim)"
+"max_charge_rate" = "5C (shop claim)"
+"internal_resistance" = "3.01 mOhm per cell (method, temperature and charge state not given; source text says 'milliamps', an evident slip) (measured)"
+"internal_resistance_pack" = "12.0 mOhm for 4 cells (4 x 3.01), no leads or connector (calculated)"
+"weight" = "183 g (shop claim)"
+"size" = "34 x 35 x 73.5 mm (shop claim)"
+"connector" = "XT60, balance JST-XH (shop claim)"

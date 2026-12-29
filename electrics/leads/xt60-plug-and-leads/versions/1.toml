@@ -1,0 +1,19 @@
+# Version 1: never changed again.
+type = "leads"
+material = "plastic"
+
+[numbers.mass]
+value = 14.0
+unit = "g"
+
+[numbers.ohms]
+value = 0.004
+unit = "ohm"
+
+[solid]
+box = [16.0, 30.0, 9.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [18.0, 32.0, 11.0]
+at = [0.0, 0.0, 0.0]

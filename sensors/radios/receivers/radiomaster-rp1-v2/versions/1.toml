@@ -1,0 +1,19 @@
+# Version 1: never changed again.
+type = "receiver"
+material = "plastic"
+
+[numbers.mass]
+value = 2.2
+unit = "g"
+
+[numbers.size]
+value = [11.0, 13.0, 3.0]
+unit = "mm"
+
+[solid]
+box = [11.0, 13.0, 3.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [13.0, 15.0, 5.0]
+at = [0.0, 0.0, 0.0]

@@ -1,0 +1,24 @@
+# Lengths without a unit of their own are in mm.
+name = "Benewake TF02-Pro"
+type = "rangefinder"
+version = 1
+price = "unknown"
+gaps = ["price", "size (not on the lines read)", "delay", "independent measurement"]
+source = [
+    "https://en.benewake.com/uploadfiles/2024/04/20240426135509321.pdf",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"range, 90% reflectivity" = "0.1 to 40 m (indoor and 100 klux) (maker claim)"
+"range, 10% reflectivity" = "0.1 to 13.5 m (maker claim)"
+"accuracy" = "±5 cm (0.1 to 5 m); ±1% (5 to 40 m) (maker claim)"
+"repeatability" = "less than 2 cm 1 sigma (0.1 to 35 m, 90% reflectivity) (maker claim)"
+"resolution" = "1 cm (maker claim)"
+"update rate" = "1 to 1000 Hz, default 100 Hz (maker claim)"
+"field of view" = "3° (maker claim)"
+"interface" = "UART 115200 baud or I2C 400 kbps (maker claim)"
+"supply voltage" = "5 to 12 V (maker claim)"
+"current" = "200 mA max average, 300 mA peak (maker claim)"
+"weight" = "50 g with cables (maker claim)"

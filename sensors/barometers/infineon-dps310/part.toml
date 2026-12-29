@@ -1,0 +1,27 @@
+# Lengths without a unit of their own are in mm.
+name = "Infineon DPS310 (Adafruit 4494 breakout; also an option on GEPRC GEP-M10 modules)"
+type = "barometer"
+version = 1
+price = "6.95"
+gaps = ["breakout weight", "independent noise measurement", "column alignment of the noise table was read from extracted text; the 5 values are taken as 1x to 16x", "datasheet copy is an old revision from a third-party host"]
+source = [
+    "https://www.zeuthen.desy.de/~sulanke/Projects/ICECUBE/mDOM/mainboard/datasheets/sensor_pressure_prec_Infineon-DPS310.pdf",
+    "https://www.adafruit.com/product/4494",
+    "https://geprc.com/product/gep-m10-series-gps/",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"pressure noise RMS" = "5 Pa (1x), 2.5 Pa (2x), 1.2 Pa (4x), 0.9 Pa (8x), 0.5 Pa (16x) (maker claim)"
+"measurement time" = "3.6 ms (1x), 5.2 ms (2x), 8.4 ms (4x), 14.8 ms (8x), 27.6 ms (16x), 53.2 ms (32x), 104.4 ms (64x), 206.8 ms (128x) (maker claim)"
+"update rate" = "1 to 128 Hz; high rates only with low oversampling (maker claim)"
+"max rate at 16x, pressure only" = "about 36 Hz (1 / 27.6 ms); the nearest selectable rate below it is 32 Hz (calculated)"
+"relative accuracy" = "±0.06 hPa (±0.5 m) (maker claim)"
+"absolute accuracy" = "±1 hPa (±8 m) (maker claim)"
+"interface" = "I2C or SPI (shop claim)"
+"supply voltage (chip)" = "1.7 to 3.6 V (maker claim)"
+"current" = "11 uA at 1 Hz standard precision; peak 345 uA (maker claim)"
+"chip size" = "2.0 x 2.5 x 1.0 mm (maker claim)"
+"breakout size" = "25.5 x 17.7 x 4.6 mm (shop claim)"
+"bench row 01" = "Datasheet Table 16, oversampling: time ms / noise Pa RMS: 1x 3.6/5; 2x 5.2/2.5; 4x 8.4/1.2; 8x 14.8/0.9; 16x 27.6/0.5; 32x 53.2/not read; 64x 104.4/not read; 128x 206.8/not read"

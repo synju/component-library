@@ -1,0 +1,27 @@
+# Lengths without a unit of their own are in mm.
+name = "RFDesign RFD900x (RFD900x-US, 902 to 928 MHz; ArduPilot also lists an 868 MHz radio for the EU)"
+type = "telemetry radio"
+version = 1
+price = "unknown"
+gaps = ["measured delay", "price", "separate data for the 868 MHz version", "antenna weight"]
+source = [
+    "https://cdn.hackaday.io/files/276031180966752/RFD900x%20DataSheet.pdf",
+    "https://docs.freeflysystems.com/products/products/alta-x/untitled-5/uxv-navtab-w-rfd900-legacy/uxv-rfd900-radio-tech-specs",
+    "https://ardupilot.org/copter/docs/common-rfd900.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"frequency band" = "902 to 928 MHz (maker claim)"
+"protocol" = "SiK-based firmware, FHSS, up to 50 hop channels, AES-128 option (maker claim)"
+"RF data rate" = "4, 64, 125, 250 and 500 kbps (maker claim)"
+"serial rate" = "2.4 to 460 kbps (maker claim)"
+"output power" = "0 to 30 dBm in 1 dB steps (maker claim)"
+"sensitivity" = "-111 dBm at 12 kbps, -105 dBm at 64 kbps, -98 dBm at 200 kbps (Freefly page). The 2017 data sheet says better than 121 dBm at low rates (maker claim)"
+"range" = "40 km or more line of sight, antenna dependent (maker claim)"
+"interface" = "3.3 V UART, 2 x RP-SMA with diversity switching (maker claim)"
+"supply" = "5 V nominal, 5.5 V maximum (maker claim)"
+"current" = "about 1 A peak at 30 dBm, about 60 mA receive (maker claim)"
+"weight" = "14 g (the data sheet does not say if antennas are included) (maker claim)"
+"size" = "30 x 57.7 x 12.8 mm (maker claim)"

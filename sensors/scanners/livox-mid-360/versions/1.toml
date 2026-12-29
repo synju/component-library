@@ -1,0 +1,68 @@
+# Version 1: never changed again.
+type = "laser scanner"
+material = "aluminium"
+shape_from = "our own model, made after its maker's CAD file"
+
+[numbers.around]
+value = 360.0
+unit = "deg"
+
+[numbers.blind]
+value = 0.1
+unit = "m"
+
+[numbers.draws]
+value = 6.5
+unit = "W"
+
+[numbers.error]
+value = 0.02
+unit = "m"
+
+[numbers.eye]
+value = [0.0, 0.0, 39.5]
+unit = "mm"
+
+[numbers.highest]
+value = 52.0
+unit = "deg"
+
+[numbers.lowest]
+value = -7.0
+unit = "deg"
+
+[numbers.mass]
+value = 265.0
+unit = "g"
+
+[numbers.points]
+value = 200000.0
+unit = "1/s"
+
+[numbers.reach]
+value = 40.0
+unit = "m"
+
+[numbers.rounds]
+value = 10.0
+unit = "1/s"
+
+[numbers.size]
+value = [65.0, 65.0, 60.0]
+unit = "mm"
+
+[solid]
+box = [65.0, 65.0, 60.0]
+at = [0.0, 0.0, 30.0]
+
+[[hit]]
+box = [65.0, 65.0, 34.0]
+at = [0.0, 0.0, 17.0]
+
+[[hit]]
+rod = [25.5, 27.0]
+at = [0.0, 0.0, 46.5]
+
+[[hit]]
+box = [36.0, 16.0, 16.0]
+at = [-50.0, 0.0, 14.7]

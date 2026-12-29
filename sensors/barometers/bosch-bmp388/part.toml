@@ -1,0 +1,24 @@
+# Lengths without a unit of their own are in mm.
+name = "Bosch BMP388 (Adafruit 3966 breakout)"
+type = "barometer"
+version = 1
+price = "9.95"
+gaps = ["breakout size and weight", "independent noise measurement", "the 1x to 32x labels are taken from the usual order of the six modes"]
+source = [
+    "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp388-ds001.pdf",
+    "https://www.adafruit.com/product/3966",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"pressure noise RMS, no filter" = "6.6 Pa (1x), 4.3 (2x), 3.2 (4x), 2.3 (8x), 1.6 (16x), 1.2 (32x) (maker claim)"
+"drone setting (8x, filter 2, 50 Hz)" = "11 cm RMS height noise, 570 uA (maker claim)"
+"max update rate" = "200 Hz (1x oversampling) (maker claim)"
+"relative accuracy" = "±8 Pa (±0.66 m) (maker claim)"
+"absolute accuracy" = "±50 Pa typical (maker claim)"
+"temperature offset" = "±0.75 Pa/K typical (maker claim)"
+"interface" = "I2C or SPI (shop claim)"
+"supply voltage (chip)" = "1.65 to 3.6 V (maker claim)"
+"chip size" = "2.0 x 2.0 x 0.75 mm (maker claim)"
+"bench row 01" = "Datasheet Table 8 noise [Pa RMS], filter off/1/3/7/15: 1x 6.6/3.8/2.5/1.7/1.2; 2x 4.3/2.5/1.6/1.1/0.8; 4x 3.2/1.8/1.2/0.8/0.6; 8x 2.3/1.3/0.9/0.6/0.4; 16x 1.6/0.9/0.6/0.4/0.2; 32x 1.2/0.7/0.4/0.3/0.3"

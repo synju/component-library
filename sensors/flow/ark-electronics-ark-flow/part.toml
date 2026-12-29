@@ -1,0 +1,26 @@
+# Lengths without a unit of their own are in mm.
+name = "ARK Electronics ARK Flow (PAW3902 + Broadcom AFBR-S50LV85D rangefinder + ICM-42688-P)"
+type = "optical flow"
+version = 1
+price = "250.00"
+gaps = ["flow noise", "range accuracy", "flow field of view", "delay", "independent measurement"]
+source = [
+    "https://arkelectron.com/product/ark-flow/",
+    "https://docs.px4.io/main/en/dronecan/ark_flow",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"flow update rate" = "100 Hz (maker claim)"
+"range update rate" = "40 Hz (maker claim)"
+"max flow rate" = "7.4 rad/s (maker claim)"
+"minimum light for flow" = "more than 9 lux; 40 mW IR LED on board (maker claim)"
+"flow working height" = "0.08 m to infinity (maker page); up to 30 m (PX4 guide) (maker claim)"
+"range" = "up to 30 m typical, up to 200 klux (maker claim)"
+"rangefinder beam and field of view" = "beam 2° x 2°; 12.4° x 6.2°, 32 pixels (maker claim)"
+"interface" = "DroneCAN (maker claim)"
+"supply voltage" = "5 V (maker claim)"
+"current" = "71 mA average, 76 mA max (maker claim)"
+"size" = "30 x 30 x 14 mm (maker claim)"
+"weight" = "5 g (maker claim)"

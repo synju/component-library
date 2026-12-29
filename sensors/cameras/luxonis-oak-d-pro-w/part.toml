@@ -1,0 +1,30 @@
+# Lengths without a unit of their own are in mm.
+name = "Luxonis OAK-D Pro W (wide field, active stereo depth, computed on board, USB)"
+type = "camera"
+version = 1
+price = "unknown"
+gaps = ["price: a search summary showed 499 to 529 USD, pages not readable", "depth error measured on the wide version", "it is not clear if the forum delay is for the depth map or for the stereo image pair"]
+source = [
+    "https://docs.luxonis.com/hardware/products/OAK-D%20Pro%20W",
+    "https://cdn.shopify.com/s/files/1/0630/8950/8583/files/OAK-D-PRO-W_Spec_Sheet.pdf",
+    "https://www.cnx-software.com/2022/09/18/luxonis-oak-d-series-2-usb-and-poe-cameras-integrate-3d-depth-and-ai-for-robotics-applications/",
+    "https://discuss.luxonis.com/d/6963-higher-stereo-latency-on-depthai-v3",
+    "https://arxiv.org/html/2501.07421v2",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"stereo update rate" = "up to 120 Hz (800P), global shutter (maker claim)"
+"stereo field of view (D/H/V)" = "150° / 127° / 79.5° raw; 106° / 97° / 70° rectified depth (maker claim)"
+"baseline" = "75 mm (maker claim)"
+"ideal depth range" = "0.7 to 12 m (docs); 0.7 to 8 m (older spec sheet) (maker claim)"
+"median depth error" = "below 2% (under 3.5 m); below 4% (3.5 to 6.5 m); below 6% (6.5 to 9 m) (maker claim)"
+"depth standard deviation at 4 m (OAK-D Pro, narrow lens)" = "1.47% (measured)"
+"depth bias at 4 m (OAK-D Pro, narrow lens)" = "1.65% (measured)"
+"stereo stream delay (OAK-D Pro, 720p at 75 Hz, one user)" = "19.58 ms average, std 0.28 (measured)"
+"interface" = "USB 2 or 3 (USB-C) (maker claim)"
+"power" = "2.5 to 3 W base + 0.5 W stereo + up to 1 W AI + up to 2 W projector and LED; up to 15 W possible (maker claim)"
+"size" = "97 x 29.5 x 23.1 mm (shop claim)"
+"weight" = "91 g (maker claim)"
+"bench row 01" = "Luxonis forum user, OAK-D Pro stereo: 720p 75 Hz 19.58 ms std 0.28; cropped 100 Hz 14.02 ms std 0.11 (DepthAI v2; the user reports a higher delay on v3)"

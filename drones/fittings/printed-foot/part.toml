@@ -1,0 +1,8 @@
+# Lengths without a unit of their own are in mm.
+name = "Printed foot"
+type = "fitting"
+version = 1
+material = "tpu"
+source = []
+
+mass = { value = 3, unit = "g", trust = "estimate" }

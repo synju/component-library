@@ -1,0 +1,27 @@
+# Lengths without a unit of their own are in mm.
+name = "HQProp HQ Durable Prop 5X4X3 V1S (polycarbonate)"
+type = "propeller"
+version = 1
+price = "$2.99 per set of 4 (2CW+2CCW) at hqprop.com"
+gaps = ["No direct torque measurement found", "No thrust data in forward flight (CT versus advance ratio)", "Moment of inertia not published"]
+source = [
+    "https://www.hqprop.com/hq-durable-prop-5x4x3v1s-2cw2ccw-poly-carbonate-p0078.html",
+    "https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=282",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"diameter" = "5 inch (maker claim)"
+"pitch" = "4 inch (maker claim)"
+"blades" = "3 (maker claim)"
+"weight" = "4.74 g (maker claim)"
+"material" = "polycarbonate (maker claim)"
+"hub diameter / thickness / bore" = "13.2 mm / 7.2 mm / 5 mm (maker claim)"
+"CT static, T/(rho n^2 D^4)" = "0.136 (11119 RPM), 0.143 (18879 RPM), 0.139 (25729 RPM), 0.138 (31750 RPM); rho assumed 1.20 kg/m3, D 0.127 m (calculated)"
+"CQ static, upper estimate" = "0.0104 (CP 0.065) at 31750 RPM; from I x 9.549/KV, no-load current and iron loss not removed (calculated)"
+"bench row 01" = "MQTB, Hypetrain Cricket 2306.6 (tested 2550 KV), about 16 V:"
+"bench row 02" = "25%: 149 g, 2.4 A, 16.06 V, 11119 RPM, 38 W"
+"bench row 03" = "50%: 449 g, 8.07 A, 15.96 V, 18879 RPM, 129 W"
+"bench row 04" = "75%: 816 g, 17.5 A, 15.8 V, 25729 RPM, 277 W"
+"bench row 05" = "100%: 1228 g avg max, 30.75 A, 15.57 V, 31750 RPM, 479 W"

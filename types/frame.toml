@@ -1,0 +1,32 @@
+type = "frame"
+name = "Frame"
+help = "Holds all other parts."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "motor_places"
+name = "Motor positions"
+takes = "numbers"
+unit = "mm"
+need = true
+help = "Front right, rear right, rear left, front left: x and y of each, from the centre."
+
+[[field]]
+key = "stack_holes"
+name = "Holes for the boards"
+takes = "numbers"
+unit = "mm"
+help = "Distance between hole centres, for each size that fits."
+
+[[field]]
+key = "motor_holes"
+name = "Holes for the motors"
+takes = "numbers"
+unit = "mm"
+help = "Each size that fits."

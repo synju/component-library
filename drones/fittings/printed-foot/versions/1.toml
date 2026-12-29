@@ -1,0 +1,7 @@
+# Version 1: never changed again.
+type = "fitting"
+material = "tpu"
+
+[numbers.mass]
+value = 3.0
+unit = "g"

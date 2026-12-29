@@ -1,0 +1,23 @@
+# Lengths without a unit of their own are in mm.
+name = "GEPRC GEP-M10 (u-blox M10050, 18x18 mm antenna; compass and baro are options of the series)"
+type = "gps"
+version = 1
+price = "18.99 to 25.99 (range for the whole GEP-M10 series, maker shop)"
+gaps = ["current draw", "delay from the maker (see the GPS delay note)", "vertical accuracy", "independent measurement", "price and weight of the compass variant"]
+source = [
+    "https://geprc.com/product/gep-m10-series-gps/",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/master/libraries/AP_GPS/AP_GPS_UBLOX.cpp",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"update rate" = "10 Hz (maker claim)"
+"horizontal accuracy" = "1.5 m (2D ACC) (maker claim)"
+"speed accuracy" = "0.05 m/s (maker claim)"
+"max acceleration" = "4 g (maker claim)"
+"interface" = "UART (u-blox); I2C for the optional baro and compass (maker claim)"
+"supply voltage" = "3.3 to 5 V (maker claim)"
+"size" = "22 x 22 x 8.2 mm (maker claim)"
+"weight" = "7.8 g (maker claim)"
+"options in series" = "QMC5883L or IST8310 compass, DPS310 or DPS368 baro (maker claim)"

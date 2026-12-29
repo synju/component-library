@@ -1,0 +1,19 @@
+# Version 1: never changed again.
+type = "camera"
+material = "plastic"
+
+[numbers.mass]
+value = 75.0
+unit = "g"
+
+[numbers.size]
+value = [25.0, 90.0, 25.0]
+unit = "mm"
+
+[solid]
+box = [25.0, 90.0, 25.0]
+at = [0.0, 0.0, 0.0]
+
+[[hit]]
+box = [27.0, 92.0, 27.0]
+at = [0.0, 0.0, 0.0]

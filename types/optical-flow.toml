@@ -1,0 +1,32 @@
+type = "optical flow"
+name = "Optical flow"
+help = "Measures speed over the ground."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+need = true
+help = "Length, width and height."
+
+[[field]]
+key = "laser_range"
+name = "Range of its laser"
+takes = "number"
+unit = "m"
+need = true
+help = "In sunlight."
+
+[[field]]
+key = "senses"
+name = "Measures"
+takes = "text"
+help = "The quantities it can measure, as names that SimLAB knows, such as gyro, barometer, battery, gps, compass, flow or laser."

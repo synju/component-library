@@ -1,0 +1,19 @@
+# Lengths without a unit of their own are in mm.
+name = "ARK 12S PAB Power Module (digital, INA238)"
+type = "power module"
+version = 1
+price = "unknown"
+gaps = ["continuous battery current rating", "accuracy", "price"]
+source = [
+    "https://ardupilot.org/copter/docs/common-ark-power-modules.html",
+]
+
+
+# As the maker, shop or bench wrote it.
+[published]
+"input" = "66 V maximum, 10 V minimum at 6 A output (maker claim)"
+"shunt" = "0.0001 ohm (maker claim)"
+"regulator output" = "5.2 V, 6 A (maker claim)"
+"interface" = "I2C, TI INA238, 6-pin Molex CLIK-Mate, solder pads for battery (maker claim)"
+"weight" = "15.5 g (maker claim)"
+"size" = "37 x 22 x 13 mm (maker claim)"

@@ -1,0 +1,49 @@
+# Lengths without a unit of their own are in mm.
+name = "ARK Electronics ARK FPV (30.5x30.5, STM32H743IIK6, IIM-42653 variant)"
+type = "flight board"
+version = 1
+model = "models/components/drones/flight-boards/ark-electronics-ark-fpv.glb"
+material = "plastic"
+senses = ["gyro", "barometer", "battery"]
+price = "$194.99"
+gaps = ["a stated total UART count", "independent weight measurement"]
+source = [
+    "https://arkelectron.com/product/ark-fpv-flight-controller/",
+    "https://docs.px4.io/main/en/flight_controller/ark_fpv",
+    "https://docs.arkelectron.com/flight-controller/ark-fpv",
+    "https://betaflight.com/docs/wiki/boards/current/ARK_FPV",
+    "https://www.endrich.com/Datenbl%C3%A4tter/Sensoren/Inertialsensoren/IIM-42653.pdf",
+]
+
+mass = { value = 7.5, unit = "g", trust = "maker" }
+size = { value = [36, 36, 8], unit = "mm", trust = "maker" }
+draws = { value = 5, unit = "W", trust = "estimate", note = "with the radios and GPS" }
+holes = { value = 30.5, unit = "mm", trust = "maker" }
+least_cells = { value = 3, trust = "maker" }
+most_cells = { value = 12, trust = "maker" }
+
+[solid]
+box = [36, 36, 8]
+
+[[hit]]
+box = [38, 38, 10]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "STM32H743IIK6, 480 MHz, 2 MB flash, 1 MB RAM (maker claim)"
+"IMU" = "IIM-42653, 1 off, with a 1 W heater (maker claim)"
+"gyro noise density" = "0.005 deg/s/sqrt(Hz) at 10 Hz (maker claim)"
+"gyro RMS noise" = "0.05 deg/s at 100 Hz bandwidth (datasheet calculates it from the noise density) (calculated)"
+"gyro range" = "up to +/-4000 deg/s (maker claim)"
+"accelerometer noise density" = "65 ug/sqrt(Hz) X and Y, 70 ug/sqrt(Hz) Z (maker claim)"
+"accelerometer range" = "up to +/-32 g (maker claim)"
+"barometer" = "BMP390 (maker claim)"
+"compass" = "IIS2MDC onboard (maker claim)"
+"serial connectors" = "RC, TELEM (flow control), GPS, VTX, DEBUG and an ESC telemetry RX; also CAN and SPI (maker claim)"
+"blackbox" = "microSD card (included) (maker claim)"
+"input voltage" = "5.5 to 54 V (3S to 12S) (maker claim)"
+"current use" = "500 mA (300 mA system, 200 mA heater) (maker claim)"
+"weight" = "7.5 g with microSD card (maker claim)"
+"size" = "36 x 36 x 8 mm, 30.5 mm mount (maker claim)"
+"motor outputs" = "9 PWM (4 on the main connector, 5 extra) (maker claim)"
+"firmware" = "PX4 (preinstalled), ArduPilot, Betaflight. INAV is not in the list. (maker claim)"

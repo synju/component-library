@@ -1,0 +1,12 @@
+# Version 1: never changed again.
+type = "leads"
+material = "plastic"
+shape_from = "our 3D model, as if all of it were equally dense"
+
+[numbers.mass]
+value = 70.0
+unit = "g"
+
+[solid]
+inertia = [182871.3, 242437.2, 358338.6, -31171.5, -15766.3, -5482.2]
+at = [-5.997, -1.618, 10.182]

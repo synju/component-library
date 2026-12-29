@@ -1,0 +1,39 @@
+# Version 1: never changed again.
+type = "propeller"
+material = "polycarbonate"
+
+[numbers.across]
+value = 131.8
+unit = "mm"
+
+[numbers.mass]
+value = 4.2
+unit = "g"
+
+[numbers.pitch]
+value = 118.4
+unit = "mm"
+
+[numbers.pull]
+value = 0.00000165
+unit = "g/rpm2"
+
+[numbers.turning]
+value = 0.000004
+unit = "kg m2"
+
+[numbers.twist]
+value = 0.012
+unit = "m"
+
+[solid]
+rod = [39.54, 6.8]
+at = [0.0, 0.0, 3.4]
+
+[[hit]]
+rod = [66.9, 10.8]
+at = [0.0, 0.0, 3.4]
+
+[[hit]]
+rod = [5.0, 7.2]
+at = [0.0, 0.0, 10.4]

@@ -1,0 +1,38 @@
+# Lengths without a unit of their own are in mm.
+name = "MicoAir MTF-02P (optical flow + 6 m rangefinder)"
+type = "optical flow"
+version = 1
+model = "models/components/sensors/flow/micoair-mtf-02p.glb"
+material = "plastic"
+senses = ["flow", "laser"]
+price = "29.99 at rotorvillage.ca (Canadian shop, probably CAD; currency not shown)"
+gaps = ["flow noise", "delay", "USD price", "independent measurement"]
+source = [
+    "https://micoair.com/optical_range_sensor_mtf-02p/",
+    "https://rotorvillage.ca/micoair-mtf-02p-optical-flow-6m-range-lidar/",
+]
+
+mass = { value = 1.5, unit = "g", trust = "maker" }
+size = { value = [21.6, 16, 6.5], unit = "mm", trust = "maker" }
+laser_range = { value = 4, unit = "m", trust = "maker", note = "in the sun" }
+
+[solid]
+box = [21.6, 16, 6.5]
+
+[[hit]]
+box = [23.6, 18, 8.5]
+
+# As the maker, shop or bench wrote it.
+[published]
+"update rate" = "50 Hz (maker claim)"
+"flow field of view" = "42° (maker claim)"
+"max speed" = "7 m/s at 1 m height (maker claim)"
+"minimum light for flow" = "more than 60 lux (maker claim)"
+"range" = "6 m (90% reflectivity, 1 klux); 4 m (70 klux) (maker claim)"
+"range accuracy" = "2 cm (below 2 m); 1.5% (above 2 m) (maker claim)"
+"range beam angle" = "2° (maker claim)"
+"interface" = "UART 115200 baud (Micolink, Mavlink, MSP) (maker claim)"
+"supply voltage" = "5 V (maker claim)"
+"power" = "200 mW (40 mA at 5 V) (maker claim)"
+"size" = "21.6 x 16 x 6.5 mm (maker claim)"
+"weight" = "1.5 g (maker claim)"

@@ -1,0 +1,18 @@
+type = "telemetry radio"
+name = "Telemetry radio"
+help = "Sends status data to the ground."
+
+[[field]]
+key = "mass"
+name = "Weight"
+takes = "number"
+unit = "g"
+need = true
+
+[[field]]
+key = "size"
+name = "Size"
+takes = "numbers"
+unit = "mm"
+need = true
+help = "Length, width and height."

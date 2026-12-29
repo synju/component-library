@@ -1,0 +1,45 @@
+# Lengths without a unit of their own are in mm.
+name = "Holybro Kakute H7 V2 (30.5x30.5, STM32H743)"
+type = "flight board"
+version = 1
+model = "models/components/drones/flight-boards/holybro-kakute-h7-v2.glb"
+material = "plastic"
+senses = ["gyro", "barometer", "battery"]
+price = "unknown"
+gaps = ["price", "confirmed stock", "height", "independent weight measurement"]
+source = [
+    "https://docs.px4.io/main/en/flight_controller/kakuteh7v2",
+    "https://ardupilot.org/copter/docs/common-holybro-kakuteh7-v2.html",
+    "https://raw.githubusercontent.com/iNavFlight/inav/master/src/main/target/KAKUTEH7/CMakeLists.txt",
+    "https://cdn.sparkfun.com/assets/9/a/2/9/6/bst-bmi270-ds000.pdf",
+]
+
+mass = { value = 8, unit = "g", trust = "maker" }
+size = { value = [35, 35, 6], unit = "mm", trust = "estimate", note = "the height is a guess" }
+draws = { value = 5, unit = "W", trust = "estimate", note = "with the radios and GPS" }
+holes = { value = 30.5, unit = "mm", trust = "maker" }
+least_cells = { value = 2, trust = "maker" }
+most_cells = { value = 8, trust = "maker" }
+
+[solid]
+box = [35, 35, 6]
+
+[[hit]]
+box = [37, 37, 8]
+
+# As the maker, shop or bench wrote it.
+[published]
+"processor" = "STM32H743, 480 MHz (maker claim)"
+"IMU" = "BMI270, 1 off (maker claim)"
+"gyro noise density" = "0.007 deg/s/sqrt(Hz) performance mode, 0.010 normal mode (maker claim)"
+"gyro range" = "up to +/-2000 deg/s (maker claim)"
+"accelerometer noise density" = "0.16 mg/sqrt(Hz) (maker claim)"
+"accelerometer range" = "up to +/-16 g (maker claim)"
+"barometer" = "BMP280 (maker claim)"
+"compass" = "none; I2C pads for an external one (maker claim)"
+"UARTs" = "6 (maker claim)"
+"blackbox" = "128 MB flash (the PX4 page says PX4 does not support it yet) (maker claim)"
+"input voltage" = "2S to 8S (maker claim)"
+"weight" = "8 g (maker claim)"
+"size" = "35 x 35 mm, 30.5 x 30.5 mm mount (maker claim)"
+"firmware" = "Betaflight (preinstalled), PX4 v1.14 or newer, ArduPilot (KakuteH7v2), INAV (KAKUTEH7V2 target) (maker claim)"
