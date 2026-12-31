@@ -18,13 +18,13 @@ Nothing in here changes then.
 
 - Every number says its unit and how far to trust it: `measured`, `independent`, `maker`, `shop` or `estimate`.
 - A number that nobody published is an estimate and says so, or it is in `gaps`.
-- The version goes up when a number, a shape or the material changes, not for a new model or note. The Components tab of
+- The version goes up when a number, a shape or the material changes, not for a new model or note. The panel Component library of
   SimLAB makes one with "Create version 2". Projects choose which version they use.
 - `model` is a file in the asset library, such as `models/components/<its place in here>.glb`. A component works without it.
 
 ## Adding one
 
-Use "Import" in the Components tab of SimLAB, and choose its folder, or a folder with many of them.
+Use "Import" in the panel Component library of SimLAB, and choose its folder, or a folder with many of them.
 
 - A `model.glb` beside its `part.toml` goes to the asset library.
 - When nothing is missing, it gets version 1. Else SimLAB says what is missing, and no design can use it yet.
@@ -36,7 +36,7 @@ You can also put its folder in here yourself. SimLAB shows it within a second or
 
 This library can stay where it is, for example on another disk, while SimLAB lists what is in it:
 
-1. Choose its folder with "Import" in the Components tab, and then "Only list them". `"libraries": { "from": "..." }` in `config.json` of SimLAB does the same.
+1. Choose its folder with "Import" in the panel Component library, and then "Only list them". `"libraries": { "from": "..." }` in `config.json` of SimLAB does the same.
 2. Press "Get" beside a component. SimLAB copies it with its versions, its type and its 3D model, and checks each file.
 
 The models come from `models/` in that folder, or from `asset-library` beside it. For now this works with a folder, not with an address.
@@ -61,7 +61,7 @@ takes = "number"          # text, number, numbers, table, material or shape
 unit = "rpm/V"
 need = true               # without it no design can use the component
 
-[[filter]]                # "at most so much" in the Components tab
+[[filter]]                # "at most so much" in the panel Component library
 name = "Weight"
 unit = "g"
 of = ["mass"]
